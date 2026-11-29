@@ -15,7 +15,6 @@ Next.js 14 (App Router, JavaScript), plain CSS, no database. Deploys on Vercel w
 | `/journal`, `/journal/[slug]` | Articles (Article schema) |
 | `/quote` | 4-step quote form, sends to WhatsApp (and email if a Web3Forms key is set) |
 | `/studio` | Notebook Studio: live 3D notebook builder (cover, colour, foil/deboss, closure, edges, packaging, own-logo preview), sends the brief to WhatsApp. Also embedded on the home page |
-| `/concepts/batok`, `/concepts/vitafoam` | Pitch demos for prospective clients (static HTML in `public/concepts`, noindex, blocked in robots) |
 | `/sitemap.xml`, `/robots.txt` | Generated |
 
 Old Blogger URLs (`/p/our-portfolio.html`, `/p/about-us.html`) redirect to the new pages.

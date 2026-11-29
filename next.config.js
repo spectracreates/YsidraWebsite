@@ -17,8 +17,6 @@ module.exports = {
       { source: "/p/impact.html", destination: "/about", permanent: true },
       { source: "/p/contact.html", destination: "/quote", permanent: true },
       { source: "/books", destination: "/collections", permanent: true },
-      { source: "/concepts/batok", destination: "/concepts/batok.html", permanent: false },
-      { source: "/concepts/vitafoam", destination: "/concepts/vitafoam.html", permanent: false },
       { source: "/books/:slug", destination: "/collections", permanent: true },
       { source: "/cart", destination: "https://ysidra-shop.vercel.app", permanent: false },
       { source: "/checkout", destination: "https://ysidra-shop.vercel.app", permanent: false },
