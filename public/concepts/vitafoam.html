@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vitafoam | Sleep, made in Nigeria since 1962</title>
+<meta name="description" content="Vitafoam mattresses, pillows, bedding and furniture. Made in Nigeria since 1962. Free delivery in Lagos on orders over N50,000.">
+<meta name="theme-color" content="#14234A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#14234A;--night2:#0C1733;--coral:#E8553D;--sky:#DCE6F5;--cream:#FAF7F2;--sand:#F1EBE1;--ink:#14182B;--mute:#687089;--line:#E6E1D8;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1260px;margin:0 auto;padding:0 28px}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+.kick{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--coral)}
+h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(40px,5vw,68px);line-height:1;letter-spacing:-.02em;margin-top:12px;color:var(--night)}
+h2 i{color:var(--coral)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:99px;font:600 15px "Plus Jakarta Sans",sans-serif;border:0;cursor:pointer;transition:transform .2s var(--ease),background .25s,box-shadow .25s}
+.btn:active{transform:scale(.97)}
+.btn.c{background:var(--coral);color:#fff;box-shadow:0 14px 30px -14px rgba(232,85,61,.8)}
+.btn.c:hover{background:#D7442C}
+.btn.n{background:var(--night);color:#fff}
+.btn.o{border:1.5px solid var(--night);color:var(--night);background:transparent}
+.btn.o:hover{background:var(--night);color:#fff}
+/* top */
+.promo{background:var(--night2);color:#C8D2EA;font-size:13px;text-align:center;padding:9px 16px}
+.promo b{color:#fff}
+nav{position:sticky;top:0;z-index:40;background:rgba(250,247,242,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{height:74px;display:flex;align-items:center;gap:36px}
+.wm{font-weight:800;font-size:25px;letter-spacing:-.04em;color:var(--night)}
+.wm span{color:var(--coral)}
+.links{display:flex;gap:26px;font-size:14.5px;font-weight:500;flex:1}
+.links a{color:#3B4260;transition:color .2s}.links a:hover{color:var(--coral)}
+.icons{display:flex;gap:10px;align-items:center}
+.ib{white-space:nowrap;height:42px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:#fff;display:inline-flex;align-items:center;gap:8px;font:600 13.5px "Plus Jakarta Sans",sans-serif;cursor:pointer;color:var(--night)}
+.ib b{background:var(--coral);color:#fff;border-radius:99px;font-size:11px;padding:1px 7px}
+/* hero */
+.hero{padding:70px 0 90px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(54px,7.4vw,112px);line-height:.92;letter-spacing:-.03em;color:var(--night)}
+h1 i{color:var(--coral)}
+.hero p{font-size:19px;color:#4A5170;max-width:500px;margin:26px 0 34px}
+.trust{display:flex;gap:26px;margin-top:44px;flex-wrap:wrap}
+.trust div{font-size:13px;color:var(--mute);display:flex;gap:10px;align-items:center}
+.trust svg{width:22px;height:22px;stroke:var(--night);fill:none;stroke-width:1.7}
+.trust b{display:block;color:var(--ink);font-size:14px}
+/* mattress stack */
+.stack{position:relative;height:520px;perspective:1400px}
+.moon{position:absolute;width:420px;height:420px;border-radius:50%;right:2%;top:0;background:radial-gradient(circle at 35% 35%,#fff,var(--sky) 55%,#C9D6EE);filter:blur(.3px)}
+.layers{position:absolute;left:50%;top:56%;transform-style:preserve-3d;transform:translate(-50%,-50%) rotateX(58deg) rotateZ(-32deg)}
+.ly{position:absolute;left:-210px;width:420px;height:300px;border-radius:18px;transition:transform 1.2s var(--ease),box-shadow .6s;box-shadow:0 0 0 1px rgba(0,0,0,.05)}
+.ly:after{display:none;content:attr(data-l);position:absolute;right:-180px;top:50%;font:600 13px "Plus Jakarta Sans",sans-serif;color:var(--night);transform:rotateZ(32deg) rotateX(-58deg);white-space:nowrap;opacity:0;transition:opacity .6s .4s}
+.stack.open .ly:after{opacity:1}
+.l1{background:repeating-linear-gradient(45deg,#fff 0 22px,#F3F0EA 22px 24px),#fff;transform:translateZ(60px);box-shadow:0 0 0 1px #E8E3DA,0 6px 0 #E3DDD2}
+.l2{background:linear-gradient(135deg,#F7D9CF,#F1BBA9);transform:translateZ(40px);box-shadow:0 8px 0 #E5A58F}
+.l3{background:radial-gradient(#9BB1DA 1.2px,transparent 1.6px) 0 0/9px 9px,#B9CBEA;transform:translateZ(20px);box-shadow:0 10px 0 #92A8D2}
+.l4{background:var(--night);transform:translateZ(0);box-shadow:0 12px 0 var(--night2),0 60px 60px -20px rgba(12,23,51,.45)}
+.stack.open .l1{transform:translateZ(190px)}.stack.open .l2{transform:translateZ(125px)}.stack.open .l3{transform:translateZ(62px)}
+.legend{position:absolute;left:4%;bottom:0;display:grid;gap:8px;font-size:13px;color:var(--night);font-weight:600}.legend span{display:flex;align-items:center;gap:10px}.legend i{width:14px;height:14px;border-radius:4px;display:inline-block;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.zz{position:absolute;left:8%;top:12%;font-family:"Instrument Serif";font-style:italic;font-size:30px;color:var(--night);opacity:.55;animation:zz 4s ease-in-out infinite}
+@keyframes zz{50%{transform:translateY(-10px);opacity:.25}}
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:-20px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 18px;transition:transform .35s var(--ease),box-shadow .35s;cursor:pointer}
+.cat:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(20,35,74,.45)}
+.cat .ic{width:52px;height:52px;border-radius:16px;background:var(--sand);display:grid;place-items:center;margin-bottom:18px}
+.cat svg{width:28px;height:28px;stroke:var(--night);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cat b{display:block;font-size:15.5px}.cat span{font-size:13px;color:var(--mute)}
+/* match */
+.match{padding:120px 0}
+.mgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.quiz{background:#fff;border:1px solid var(--line);border-radius:28px;padding:36px;box-shadow:0 40px 80px -50px rgba(20,35,74,.4);min-height:470px;display:flex;flex-direction:column}
+.prog{display:flex;gap:6px;margin-bottom:28px}.prog i{flex:1;height:4px;border-radius:99px;background:var(--sand);transition:background .4s}.prog i.on{background:var(--coral)}
+.q h3{font-family:"Instrument Serif";font-weight:400;font-size:34px;color:var(--night);line-height:1.1;margin-bottom:6px}
+.q p{color:var(--mute);font-size:14.5px;margin-bottom:22px}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.an{border:1.5px solid var(--line);background:var(--cream);border-radius:16px;padding:16px 18px;text-align:left;cursor:pointer;font:600 15px "Plus Jakarta Sans",sans-serif;color:var(--ink);transition:all .25s var(--ease)}
+.an small{display:block;font-weight:400;color:var(--mute);font-size:12.5px;margin-top:3px}
+.an:hover{border-color:var(--night);transform:translateY(-2px)}
+.an.sel{background:var(--night);color:#fff;border-color:var(--night)}.an.sel small{color:#B8C3E0}
+.qnav{margin-top:auto;padding-top:24px;display:flex;justify-content:space-between}
+.back{background:none;border:0;font:600 14px "Plus Jakarta Sans",sans-serif;color:var(--mute);cursor:pointer}
+.result{animation:up .6s var(--ease)}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+.pick{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center;background:var(--cream);border-radius:20px;padding:18px;margin:14px 0}
+.pick .art{height:110px;border-radius:14px}
+.pick h4{font-size:20px}.pick .pr{font-size:15px;color:var(--coral);font-weight:700;margin:4px 0}
+.pick p{font-size:13.5px;color:var(--mute)}
+/* products */
+.shelf{padding:30px 0 120px}
+.shead{display:flex;justify-content:space-between;align-items:end;margin-bottom:40px;gap:30px}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.prod{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s}
+.prod:hover{transform:translateY(-5px);box-shadow:0 30px 50px -34px rgba(20,35,74,.5)}
+.prod .art{height:210px;display:grid;place-items:center;position:relative}
+.prod .info{padding:18px 20px 22px}
+.prod .cat2{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.12em;font-weight:600}
+.prod h4{font-size:18px;margin:4px 0 8px}
+.prod .pr{font-weight:700;color:var(--night)}.prod .pr small{font-weight:500;color:var(--mute);font-size:12.5px}
+.prod .add{margin-top:14px;width:100%;height:44px;border-radius:12px;border:1.5px solid var(--night);background:#fff;color:var(--night);font:600 14px "Plus Jakarta Sans",sans-serif;cursor:pointer;transition:all .2s}
+.prod .add:hover{background:var(--night);color:#fff}
+.badge{position:absolute;left:14px;top:14px;background:#fff;font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:99px;color:var(--night)}
+.mat{width:72%;height:46px;border-radius:12px;position:relative;transform:perspective(500px) rotateX(48deg);box-shadow:0 26px 30px -16px rgba(0,0,0,.35)}
+.pil{width:46%;height:70px;border-radius:40px/32px;box-shadow:0 22px 26px -14px rgba(0,0,0,.3)}
+/* finder */
+.finder{padding:110px 0;background:var(--night);color:#fff;position:relative;overflow:hidden}
+.finder h2{color:#fff}
+.fgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}
+.search{display:flex;gap:10px;margin:28px 0 18px}
+.search select{flex:1;height:54px;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff;padding:0 16px;font:500 15px "Plus Jakarta Sans",sans-serif}
+.search select option{color:#000}
+.stores{display:grid;gap:10px;max-height:380px;overflow:auto}
+.store{border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;transition:background .2s;cursor:pointer}
+.store:hover,.store.on{background:rgba(255,255,255,.07)}
+.store b{font-size:15.5px}.store p{font-size:13px;color:#A9B5D6}
+.store .t{font-size:11.5px;font-weight:700;letter-spacing:.08em;padding:4px 9px;border-radius:99px;background:rgba(232,85,61,.18);color:#FF9B88}
+.map{height:470px;border-radius:24px;background:#0E1B3D;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;width:16px;height:16px;margin:-8px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 6px rgba(232,85,61,.22);transition:transform .3s var(--ease)}
+.pin.on{transform:scale(1.6);box-shadow:0 0 0 10px rgba(232,85,61,.25)}
+.pin span{position:absolute;left:22px;top:-4px;font-size:12px;white-space:nowrap;color:#fff;font-weight:600;opacity:.85}
+/* dealer portal */
+.portal{padding:120px 0;background:linear-gradient(180deg,var(--sand),var(--cream))}
+.app{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 60px 100px -60px rgba(20,35,74,.55)}
+.atop{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;border-bottom:1px solid var(--line)}
+.atop .who{display:flex;gap:12px;align-items:center}
+.av{width:38px;height:38px;border-radius:50%;background:var(--night);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.atop small{display:block;color:var(--mute);font-size:12.5px}
+.demo{background:#FFF6E3;color:#7C5A08;font-size:13px;padding:9px 24px;border-bottom:1px solid #F2E3BC}
+.abody{display:grid;grid-template-columns:1.35fr .65fr}
+.inv{border-right:1px solid var(--line)}
+.inv table{width:100%;border-collapse:collapse}
+.inv th{text-align:left;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);font-weight:600;padding:14px 22px;border-bottom:1px solid var(--line);background:#FCFBF8}
+.inv td{padding:15px 22px;border-bottom:1px solid var(--line);font-size:14.5px;font-variant-numeric:tabular-nums}
+.lvl{width:110px;height:7px;border-radius:99px;background:var(--sand);display:inline-block;vertical-align:middle;margin-right:8px;overflow:hidden}
+.lvl i{display:block;height:100%;border-radius:99px}
+.step{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.step button{width:30px;height:32px;border:0;background:#fff;font:600 16px "Plus Jakarta Sans",sans-serif;cursor:pointer;color:var(--night)}
+.step button:hover{background:var(--sand)}
+.step output{min-width:34px;text-align:center;font-weight:700}
+.sug{font-size:11.5px;color:var(--coral);font-weight:700;margin-left:6px}
+.side{padding:22px 24px;display:flex;flex-direction:column;gap:18px}
+.side h5{font-size:12px;letter-spacing:.14em;color:var(--mute);text-transform:uppercase}
+.sum{display:flex;justify-content:space-between;font-size:15px;padding:6px 0}
+.sum.tot{border-top:1px solid var(--line);padding-top:14px;font-weight:800;font-size:19px}
+.tl{list-style:none;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:22px 1fr;gap:12px;font-size:14px;padding-bottom:16px;position:relative}
+.tl li:before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid var(--line);background:#fff;margin-top:4px;z-index:1}
+.tl li:after{content:"";position:absolute;left:6px;top:16px;bottom:0;width:2px;background:var(--line)}
+.tl li:last-child:after{display:none}
+.tl li.done:before{background:var(--coral);border-color:var(--coral)}
+.tl li.done:after{background:var(--coral)}
+.tl small{display:block;color:var(--mute);font-size:12.5px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,120px);background:var(--night);color:#fff;padding:14px 22px;border-radius:14px;font-size:14px;box-shadow:0 20px 40px -14px rgba(0,0,0,.5);transition:transform .45s var(--ease);z-index:80}
+.toast.show{transform:translate(-50%,0)}
+footer{background:var(--night2);color:#9AA6C8;padding:70px 0 34px;font-size:14px}
+.fcols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
+footer h6{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+footer a{display:block;padding:3px 0}footer a:hover{color:#fff}
+.legal{border-top:1px solid rgba(255,255,255,.08);margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;font-size:12.5px}
+.concept{position:fixed;right:14px;bottom:14px;z-index:70;font-size:11.5px;background:#fff;border:1px solid var(--line);color:var(--mute);padding:7px 12px;border-radius:99px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}.reveal.in{opacity:1;transform:none}
+@media(max-width:980px){.links{display:none}.hero .wrap,.mgrid,.fgrid,.abody{grid-template-columns:1fr}.cats{grid-template-columns:repeat(3,1fr)}.pgrid{grid-template-columns:1fr 1fr}.stack{height:420px}.layers{transform:translate(-50%,-50%) rotateX(58deg) rotateZ(-32deg) scale(.7)}.ly:after{display:none}.inv{overflow-x:auto;border-right:0}.inv table{min-width:640px}.fcols{grid-template-columns:1fr 1fr}.ans{grid-template-columns:1fr}.shead{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="promo"><b>Free delivery in Lagos</b> on orders over &#8358;50,000 &nbsp;&middot;&nbsp; Delivered in 3 to 5 working days &nbsp;&middot;&nbsp; Toll free 0800 VITAFOAM</div>
+<nav><div class="wrap">
+ <a href="#" class="wm">vita<span>foam</span></a>
+ <div class="links"><a href="#shop">Mattresses</a><a href="#shop">Pillows</a><a href="#shop">Bedding</a><a href="#shop">Furniture</a><a href="#shop">Mother &amp; Child</a><a href="#stores">Find a store</a><a href="#dealers">Dealers</a></div>
+ <div class="icons"><a href="#match" class="ib">Sleep Match</a><button class="ib" id="cartBtn">Cart <b id="cartN">0</b></button></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+ <div>
+  <div class="kick reveal">Made in Nigeria since 1962</div>
+  <h1 class="reveal">Better sleep,<br><i>built layer</i><br>by layer.</h1>
+  <p class="reveal">Mattresses, pillows and bedding made for Nigerian homes and Nigerian heat. Find yours in under a minute, then sleep on it.</p>
+  <div class="reveal" style="display:flex;gap:12px;flex-wrap:wrap"><a href="#match" class="btn c">Find my mattress</a><a href="#shop" class="btn o">Shop bestsellers</a></div>
+  <div class="trust reveal">
+   <div><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7.5-7 9-4-1.5-7-5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg><div><b>SON quality system</b>Standards Organisation of Nigeria</div></div>
+   <div><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg><div><b>3 to 5 day delivery</b>Free in Lagos over &#8358;50k</div></div>
+   <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>64 years</b>Nigeria's foam pioneer</div></div>
+  </div>
+ </div>
+ <div class="stack" id="stack"><div class="moon"></div><span class="zz">z z z</span>
+  <div class="layers"><div class="ly l4" data-l="Support base"></div><div class="ly l3" data-l="High-density support foam"></div><div class="ly l2" data-l="Comfort foam"></div><div class="ly l1" data-l="Quilted cool-touch cover"></div></div>
+  <div class="legend"><span><i style="background:#fff"></i>Quilted cover</span><span><i style="background:#F1BBA9"></i>Comfort foam</span><span><i style="background:#B9CBEA"></i>Support foam</span><span><i style="background:#14234A"></i>Base</span></div>
+ </div>
+</div></header>
+
+<div class="wrap"><div class="cats reveal" id="cats"></div></div>
+
+<section class="match" id="match"><div class="wrap mgrid">
+ <div class="reveal"><div class="kick">Sleep Match</div><h2>Four questions.<br><i>One</i> good night.</h2>
+  <p style="color:#4A5170;font-size:17.5px;margin-top:20px;max-width:440px">Vitafoam already sorts mattresses by body weight. Sleep Match turns that into a guided choice, so customers land on the right product instead of the whole catalogue.</p></div>
+ <div class="quiz reveal" id="quiz"></div>
+</div></section>
+
+<section class="shelf" id="shop"><div class="wrap">
+ <div class="shead reveal"><div><div class="kick">Bestsellers</div><h2>Loved in <i>Nigerian</i> homes.</h2></div><p style="color:var(--mute);max-width:420px">Prices as listed on vitafoamng.com, November 2026. Every product page carries specs, weight rating and reviews.</p></div>
+ <div class="pgrid" id="pgrid"></div>
+</div></section>
+
+<section class="finder" id="stores"><div class="wrap fgrid">
+ <div class="reveal"><div class="kick">Find a store</div><h2>Lie on it<br><i>before</i> you buy.</h2>
+  <p style="color:#A9B5D6;margin-top:18px;max-width:440px">Every Comfort Centre and accredited distributor, with address, hours and directions. Pick your state.</p>
+  <div class="search"><select id="state" aria-label="State"></select></div>
+  <div class="stores" id="stores-list"></div>
+  <p style="font-size:12.5px;color:#7D8AB0;margin-top:14px">Demo locations. The live version loads Vitafoam's distributor list.</p></div>
+ <div class="map reveal" id="map"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><defs><pattern id="g" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M5 0H0V5" fill="none" stroke="rgba(255,255,255,.05)" stroke-width=".3"/></pattern></defs><rect width="100" height="100" fill="url(#g)"/><path d="M8 70 C25 66 30 80 48 74 S75 60 92 66" stroke="rgba(120,160,230,.25)" stroke-width="5" fill="none"/><path d="M20 10 L35 40 L30 95 M60 5 L55 50 L70 95 M5 45 L95 38" stroke="rgba(255,255,255,.07)" stroke-width="1.2" fill="none"/></svg></div>
+</div></section>
+
+<section class="portal" id="dealers"><div class="wrap">
+ <div class="shead reveal"><div><div class="kick">Dealer Portal</div><h2>Restock in <i>three</i> taps.</h2></div><p style="color:var(--mute);max-width:460px">For accredited distributors and Comfort Centres. Live stock, suggested reorders from sell-through, one-click orders and delivery tracking from factory to shop.</p></div>
+ <div class="app reveal">
+  <div class="atop"><div class="who"><div class="av">AD</div><div><b>Adeola Distributors, Ikeja</b><small>Accredited distributor &middot; Account 0000</small></div></div><button class="btn c" id="place" style="height:44px">Place order</button></div>
+  <div class="demo">Demo data. Distributor, stock levels and order numbers are illustrative.</div>
+  <div class="abody">
+   <div class="inv"><table><thead><tr><th>Product</th><th>In shop</th><th>Weekly sales</th><th>Order</th></tr></thead><tbody id="inv"></tbody></table></div>
+   <div class="side">
+    <div><h5>This order</h5><div id="sum"></div></div>
+    <div><h5>Last order &middot; <span id="ono">VF-24817</span></h5><ul class="tl" id="tl"></ul></div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><div class="fcols">
+ <div><div class="wm" style="color:#fff">vita<span>foam</span></div><p style="margin-top:14px;max-width:300px">Vitafoam Nigeria Plc. Mattresses, pillows, bedding and furniture, made in Nigeria since 1962.</p></div>
+ <div><h6>Shop</h6><a href="#shop">Mattresses</a><a href="#shop">Pillows</a><a href="#shop">Bedding</a><a href="#shop">Furniture</a></div>
+ <div><h6>Help</h6><a href="#">Warranty</a><a href="#">Returns</a><a href="#">Delivery</a><a href="#stores">Find a store</a></div>
+ <div><h6>Contact</h6><a href="tel:+2348174589640">+234 817 458 9640</a><a href="tel:+2348129982143">+234 812 998 2143</a><a href="mailto:info@vitafoamng.com">info@vitafoamng.com</a><a href="https://instagram.com/vitafoam.ng">Instagram</a></div>
+ </div><div class="legal"><span>&copy; 2026 Vitafoam Nigeria Plc</span><span>Toll free 0800 VITAFOAM</span></div></div></footer>
+<div class="toast" id="toast"></div>
+<div class="concept">Concept by YSIDRA</div>
+
+<script>
+const N=n=>'₦'+Math.round(n).toLocaleString('en-NG');
+const toast=t=>{const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2200)};
+let cart=0;const addCart=n=>{cart++;document.getElementById('cartN').textContent=cart;toast(n+' added to cart')};
+/* categories */
+const ICON={m:'<path d="M3 15h18v4H3zM4 15V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6"/><path d="M7 11h4v4H7z"/>',p:'<path d="M4 9c0-2 2-3 8-3s8 1 8 3v6c0 2-2 3-8 3s-8-1-8-3z"/>',b:'<path d="M4 6h16v12H4z"/><path d="M4 10h16"/>',f:'<path d="M5 10h14v7H5zM7 17v3M17 17v3M5 10V7h14v3"/>',c:'<circle cx="12" cy="8" r="3"/><path d="M6 20c0-4 3-6 6-6s6 2 6 6"/>',l:'<circle cx="12" cy="12" r="8"/><path d="M8 12h8M12 8v8"/>'};
+const C=[["m","Mattresses","By weight"],["p","Pillows","Fibre, memory"],["b","Bedding","Duvets, sheets"],["f","Furniture","Home, office, school"],["c","Mother & Child","Baby, maternity"],["l","Lifestyle","Mats, accessories"]];
+document.getElementById('cats').innerHTML=C.map(([i,b,s])=>`<a href="#shop" class="cat"><div class="ic"><svg viewBox="0 0 24 24">${ICON[i]}</svg></div><b>${b}</b><span>${s}</span></a>`).join('');
+/* products (listed prices, Nov 2026) */
+const P=[["Restora","Mattress",667624.85,"from","mat","linear-gradient(#fff,#EDE7DC)","#F1EBE1","Premium"],["Compresso","Mattress in a box",526365.81,"from","mat","linear-gradient(#F4F7FC,#D9E3F3)","#E7EEF9","Ships rolled"],["Vita Shine","Mattress",29535.36,"from","mat","linear-gradient(#FFE9E2,#F7C9BA)","#FCEFEA","Best value"],["Cool Plus","Pillow",54080.85,"","pil","linear-gradient(#EAF3FF,#C7DBF6)","#EDF3FB","Cooling"],["Flamingo","Pillow",11249.04,"","pil","linear-gradient(#FFE6EC,#F6BACB)","#FCEEF1",""],["Vita Quilted","Pillow",10490.64,"","pil","repeating-linear-gradient(45deg,#fff 0 10px,#EFEAE2 10px 11px)","#F6F2EC",""],["Wedge Pillow","Lifestyle",63355.14,"","pil","linear-gradient(#E9EEF6,#CBD6E8)","#EEF1F7","Support"],["Tubular Bunk Bed","Furniture",213206.23,"","mat","linear-gradient(#5A6479,#3A4256)","#EEF0F4","Space saver"]];
+document.getElementById('pgrid').innerHTML=P.map(([n,c,p,f,sh,bg,tile,badge],i)=>`<article class="prod reveal"><div class="art" style="background:${tile}">${badge?`<span class="badge">${badge}</span>`:''}<div class="${sh}" style="background:${bg}"></div></div><div class="info"><div class="cat2">${c}</div><h4>${n}</h4><div class="pr">${f?'<small>from </small>':''}${N(p)}</div><button class="add" data-n="${n}">Add to cart</button></div></article>`).join('');
+document.getElementById('pgrid').onclick=e=>{const b=e.target.closest('.add');if(b)addCart(b.dataset.n)};
+document.getElementById('cartBtn').onclick=()=>toast(cart?`${cart} item${cart>1?'s':''} in your cart`:'Your cart is empty');
+/* sleep match */
+const Q=[{k:"w",h:"How much do you weigh?",p:"Vitafoam mattresses are rated by body weight.",a:[["Under 50kg","Light"],["Up to 70kg","Average"],["Up to 100kg","Heavier"],["Above 100kg","Heaviest"]]},
+ {k:"s",h:"How do you usually sleep?",p:"This shapes the pillow we suggest.",a:[["On my side",""],["On my back",""],["On my stomach",""],["I move around",""]]},
+ {k:"h",h:"Do you sleep hot?",p:"Lagos nights are warm. Some covers breathe better.",a:[["Yes, always","Cooling first"],["Sometimes",""],["Not really",""]]},
+ {k:"b",h:"What's your mattress budget?",p:"We'll show the best fit in your range.",a:[["Under ₦100k","Great value"],["₦100k to ₦550k","Mid range"],["₦550k and above","Premium"]]}];
+let step=0,ans={};const quiz=document.getElementById('quiz');
+function drawQ(){const prog=`<div class="prog">${Q.map((_,i)=>`<i class="${i<=step?'on':''}"></i>`).join('')}</div>`;
+ if(step<Q.length){const q=Q[step];quiz.innerHTML=prog+`<div class="q result"><h3>${q.h}</h3><p>${q.p}</p><div class="ans">${q.a.map(([t,s],i)=>`<button class="an ${ans[q.k]==i?'sel':''}" data-i="${i}">${t}${s?`<small>${s}</small>`:''}</button>`).join('')}</div></div><div class="qnav">${step?'<button class="back" id="bk">Back</button>':'<span></span>'}<span style="font-size:13px;color:var(--mute)">${step+1} of ${Q.length}</span></div>`;
+  quiz.querySelectorAll('.an').forEach(b=>b.onclick=()=>{ans[q.k]=+b.dataset.i;b.classList.add('sel');setTimeout(()=>{step++;drawQ()},220)});
+  const bk=document.getElementById('bk');if(bk)bk.onclick=()=>{step--;drawQ()};return}
+ const wt=Q[0].a[ans.w][0],mat=[P[2],P[1],P[0]][ans.b];const pil=ans.h==0?P[3]:(ans.s==0?P[6]:P[4]);
+ const card=(p,why)=>`<div class="pick"><div class="art" style="background:${p[6]};display:grid;place-items:center"><div class="${p[4]}" style="background:${p[5]};width:78%"></div></div><div><h4>${p[0]}</h4><div class="pr">${p[3]?'from ':''}${N(p[2])}</div><p>${why}</p></div></div>`;
+ quiz.innerHTML=prog+`<div class="result"><div class="kick">Your Sleep Match</div><h3 class="serif" style="font-size:34px;color:var(--night);margin:6px 0 4px">Here's your shortlist.</h3><p style="color:var(--mute);font-size:14px">Filtered to the <b style="color:var(--ink)">${wt}</b> weight category.</p>${card(mat,'Best fit in your budget. Choose the '+wt+' size option at checkout.')}${card(pil,ans.h==0?'Cooling pick for warm nights.':'Suggested for how you sleep.')}<div style="display:flex;gap:10px;margin-top:8px"><button class="btn c" id="addBoth">Add both to cart</button><button class="btn o" id="again">Start over</button></div></div>`;
+ document.getElementById('again').onclick=()=>{step=0;ans={};drawQ()};document.getElementById('addBoth').onclick=()=>{addCart(mat[0]);setTimeout(()=>addCart(pil[0]),500)}}
+drawQ();
+/* stores (demo) */
+const ST={"Lagos":[["Comfort Centre, Ikeja","Obafemi Awolowo Way","Comfort Centre",[58,62]],["Comfort Centre, Lekki","Admiralty Way","Comfort Centre",[78,72]],["Adeola Distributors","Allen Avenue, Ikeja","Distributor",[52,55]],["Mainland Sleep Hub","Herbert Macaulay Way, Yaba","Distributor",[45,68]]],"FCT Abuja":[["Comfort Centre, Wuse II","Aminu Kano Crescent","Comfort Centre",[50,40]],["Capital Sleep Ltd","Garki Area 11","Distributor",[60,55]]],"Rivers":[["Comfort Centre, GRA","Aba Road, Port Harcourt","Comfort Centre",[55,60]],["Garden City Bedding","Trans-Amadi","Distributor",[66,50]]],"Oyo":[["Comfort Centre, Ring Road","Ibadan","Comfort Centre",[48,52]]]};
+const sel=document.getElementById('state');Object.keys(ST).forEach(s=>sel.add(new Option(s,s)));
+function drawS(){const L=ST[sel.value],map=document.getElementById('map');map.querySelectorAll('.pin').forEach(p=>p.remove());
+ document.getElementById('stores-list').innerHTML=L.map(([n,a,t],i)=>`<div class="store" data-i="${i}"><div><b>${n}</b><p>${a} &middot; Mon&ndash;Sat 9:00 to 18:00</p></div><span class="t">${t.toUpperCase()}</span></div>`).join('');
+ L.forEach(([n,,,[x,y]],i)=>{const p=document.createElement('div');p.className='pin';p.style.left=x+'%';p.style.top=y+'%';p.innerHTML=`<span>${n}</span>`;p.dataset.i=i;map.appendChild(p)});
+ const act=i=>{document.querySelectorAll('.store').forEach(s=>s.classList.toggle('on',s.dataset.i==i));map.querySelectorAll('.pin').forEach(p=>p.classList.toggle('on',p.dataset.i==i))};
+ document.querySelectorAll('.store').forEach(s=>s.onmouseenter=()=>act(s.dataset.i));act(0)}
+sel.onchange=drawS;drawS();
+/* dealer portal (demo) */
+const I=[["Vita Shine, 6x6",29535.36,4,9],["Compresso, 6x6",526365.81,6,3],["Restora, 6x6",667624.85,2,2],["Cool Plus pillow",54080.85,18,11],["Flamingo pillow",11249.04,7,14],["Vita Quilted pillow",10490.64,25,8]].map(([n,p,s,w])=>({n,p,s,w,q:Math.max(0,w*2-s)}));
+function drawI(){document.getElementById('inv').innerHTML=I.map((r,i)=>{const cover=r.s/r.w,col=cover<1?'#E8553D':cover<2?'#E8A317':'#1FA36D';
+ return `<tr><td><b>${r.n}</b><div style="font-size:12.5px;color:var(--mute)">${N(r.p)}</div></td><td><span class="lvl"><i style="width:${Math.min(100,cover/3*100)}%;background:${col}"></i></span>${r.s}</td><td>${r.w}/wk</td><td><span class="step"><button data-i="${i}" data-d="-1" aria-label="Less">&minus;</button><output>${r.q}</output><button data-i="${i}" data-d="1" aria-label="More">+</button></span>${r.q&&r.q==Math.max(0,r.w*2-r.s)?'<span class="sug">Suggested</span>':''}</td></tr>`}).join('');
+ const units=I.reduce((a,r)=>a+r.q,0),tot=I.reduce((a,r)=>a+r.q*r.p,0);
+ document.getElementById('sum').innerHTML=`<div class="sum"><span>Units</span><b>${units}</b></div><div class="sum"><span>Lines</span><b>${I.filter(r=>r.q).length}</b></div><div class="sum tot"><span>Total</span><span>${N(tot)}</span></div><p style="font-size:12px;color:var(--mute);margin-top:6px">Suggested quantities cover two weeks of sales. Retail prices shown. Dealer terms apply.</p>`}
+document.getElementById('inv').onclick=e=>{const b=e.target.closest('button');if(!b)return;const r=I[b.dataset.i];r.q=Math.max(0,r.q+ +b.dataset.d);drawI()};
+let stage=2;const TL=[["Order received","Mon 23 Nov, 10:12"],["In production","Ikeja factory"],["Dispatched","Truck LAG-482"],["Delivered","Expected Fri 4 Dec"]];
+const drawT=()=>document.getElementById('tl').innerHTML=TL.map(([a,b],i)=>`<li class="${i<stage?'done':''}"><div><b>${a}</b><small>${b}</small></div></li>`).join('');
+document.getElementById('place').onclick=()=>{const u=I.reduce((a,r)=>a+r.q,0);if(!u)return toast('Add at least one item');const no='VF-'+(24818+Math.floor(Math.random()*80));document.getElementById('ono').textContent=no;stage=1;TL[0][1]='Today, just now';TL[3][1]='Expected in 3 to 5 working days';drawT();I.forEach(r=>{r.s+=r.q;r.q=0});drawI();toast(`Order ${no} placed. ${u} units.`)};
+drawI();drawT();
+/* misc */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+const stack=document.getElementById('stack');setTimeout(()=>stack.classList.add('open'),900);stack.onmouseenter=()=>stack.classList.toggle('open');
+</script></body></html>

@@ -3,6 +3,7 @@ import Pic from "@/components/Pic";
 import HeroMedia from "@/components/HeroMedia";
 import GalleryGrid from "@/components/GalleryGrid";
 import Testimonials from "@/components/Testimonials";
+import NotebookStudio from "@/components/NotebookStudio";
 import { ProductCard, CtaBand, ClientMarquee, CoverMarquee } from "@/components/Blocks";
 import { bimg } from "@/lib/util";
 import blur from "@/lib/blur.json";
@@ -139,6 +140,16 @@ export default function Home() {
               </article>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="band white" aria-labelledby="nbs">
+        <div className="wrap">
+          <div className="head" data-reveal>
+            <div><h2 id="nbs">Design yours in a minute</h2><p className="lede">Pick a cover, a finish and the packaging, try your own logo on it, and send the brief straight to our team.</p></div>
+            <Link href="/studio" className="btn btn-line">Open the studio</Link>
+          </div>
+          <NotebookStudio />
         </div>
       </section>
 

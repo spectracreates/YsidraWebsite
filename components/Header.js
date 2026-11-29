@@ -33,6 +33,7 @@ export default function Header() {
             Call or WhatsApp <a href={`https://wa.me/${site.whatsapp}`}>{site.phone}</a>
           </span>
           <nav aria-label="Quick links">
+            <Link href="/studio">Design your notebook</Link>
             <Link href="/solutions/gifting">Corporate gifts</Link>
             <Link href="/solutions/keepsakes">Keepsakes</Link>
             <a href={site.shop}>Shop online</a>

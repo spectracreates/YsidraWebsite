@@ -394,3 +394,72 @@ html.js [data-reveal] { transform: translateY(16px); transition-duration: 0.55s;
 .ccard { border: 0; padding: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; }
 .ccard:hover { transform: translateY(-4px); box-shadow: 0 24px 48px -28px rgba(27, 28, 77, 0.45); }
 .lb { grid-template-rows: 1fr auto auto; }
+
+/* ---------- Notebook Studio (live builder) ---------- */
+.nbs { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.nbs-preview { position: sticky; top: 110px; height: min(640px, 78vh); border-radius: 18px; border: 1px solid var(--line); background: radial-gradient(120% 90% at 50% 18%, #fff, var(--cream) 62%, #efe6d4); overflow: hidden; display: grid; place-items: center; touch-action: pan-y; }
+.nbs-stage { position: relative; width: 100%; height: 100%; display: grid; place-items: center; perspective: 1600px; }
+.nbs-book { --c: #2f3080; --c2: #1f2066; position: relative; width: clamp(210px, 24vw, 300px); aspect-ratio: 300 / 416; transform-style: preserve-3d; transition: transform .6s var(--ease), margin .6s var(--ease); }
+.nbs-book .f { position: absolute; inset: 0; border-radius: 5px 12px 12px 5px; }
+.nbs-book .front { background: linear-gradient(135deg, rgba(255,255,255,.12), rgba(255,255,255,0) 42%, rgba(0,0,0,.2)), var(--tex), var(--c); transform: translateZ(17px); box-shadow: inset 6px 0 10px -4px rgba(0,0,0,.35); display: grid; place-items: center; overflow: hidden; transition: background-color .4s; }
+.nbs-book .back { background: var(--c2); transform: translateZ(-17px); box-shadow: 0 50px 60px -30px rgba(18,19,53,.55); }
+.nbs-book .spine { width: 34px; left: -17px; background: linear-gradient(90deg, var(--c2), var(--c) 60%, var(--c2)); transform: rotateY(-90deg); border-radius: 5px; }
+.nbs-book .pages { width: 32px; left: auto; right: -16px; top: 5px; bottom: 5px; background: repeating-linear-gradient(90deg, #f6f1e6 0 1px, #e3dccb 1px 2px); transform: rotateY(90deg); }
+.nbs-book .pages.bottom { width: auto; height: 32px; top: auto; bottom: -16px; left: 5px; right: 5px; background: repeating-linear-gradient(0deg, #f6f1e6 0 1px, #e3dccb 1px 2px); transform: rotateX(-90deg); }
+.nbs-book.gilt .pages { background: repeating-linear-gradient(90deg, #f3d27a 0 1px, #c99a3a 1px 2px); }
+.nbs-book.gilt .pages.bottom { background: repeating-linear-gradient(0deg, #f3d27a 0 1px, #c99a3a 1px 2px); }
+.nbs-book .mk { width: 44%; max-height: 44%; object-fit: contain; transition: filter .4s, opacity .4s; }
+.nbs-book.fin-foil .mk { filter: brightness(0) saturate(100%) invert(79%) sepia(38%) saturate(620%) hue-rotate(358deg) brightness(96%) drop-shadow(0 1px 0 rgba(0,0,0,.3)); }
+.nbs-book.fin-silver .mk { filter: brightness(0) invert(1) brightness(.86) drop-shadow(0 1px 0 rgba(0,0,0,.35)); }
+.nbs-book.fin-deboss .mk { filter: brightness(0) drop-shadow(0 1px 0 rgba(255,255,255,.25)); opacity: .28; }
+.nbs-book .nbs-elastic { position: absolute; right: 34px; top: -2px; bottom: -2px; width: 10px; background: linear-gradient(90deg, rgba(0,0,0,.4), rgba(0,0,0,.12)); transform: translateZ(18px); border-radius: 2px; }
+.nbs-book .nbs-clasp { position: absolute; right: -6px; top: 50%; width: 64px; height: 42px; margin-top: -21px; transform: translateZ(19px); border-radius: 8px 0 0 8px; background: var(--c2); box-shadow: -2px 2px 6px rgba(0,0,0,.25); display: grid; place-items: center; }
+.nbs-book .nbs-clasp i { width: 34px; height: 9px; border-radius: 3px; background: linear-gradient(90deg, #c9cbd2, #f5f6f8, #9da0a8); }
+.nbs-book .nbs-ribbon { position: absolute; left: 38%; bottom: -46px; width: 9px; height: 64px; background: linear-gradient(90deg, #c96603, var(--orange)); transform: translateZ(-4px); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 86%, 0 100%); }
+.nbs-box, .nbs-pen { position: absolute; opacity: 0; transition: opacity .5s, transform .6s var(--ease); pointer-events: none; }
+.nbs-box { width: min(78%, 460px); height: 82%; border-radius: 16px; background: linear-gradient(160deg, #fff, #efe8da); box-shadow: inset 0 0 0 10px #f8f4ea, inset 0 0 0 11px rgba(47,48,128,.08), 0 40px 60px -30px rgba(18,19,53,.45); transform: scale(.94); }
+.nbs-pen { left: calc(50% + clamp(130px, 14vw, 175px)); top: 50%; width: 12px; height: 62%; transform: translateY(-50%) translateX(30px) rotate(4deg); border-radius: 7px; background: linear-gradient(90deg, #14141d, #5a5b70 45%, #14141d); box-shadow: 6px 10px 16px -6px rgba(0,0,0,.4); }
+.nbs-pen::after { content: ""; position: absolute; top: 8%; left: 3px; width: 5px; height: 24%; border-radius: 3px; background: linear-gradient(90deg, #b98a2e, #f3d27a, #b98a2e); }
+.pack-giftbox .nbs-box, .pack-pouch .nbs-box { opacity: 1; transform: none; }
+.pack-pouch .nbs-box { background: radial-gradient(circle at 25% 25%, rgba(255,255,255,.22) 0 9%, transparent 10%) 0 0/40px 40px, linear-gradient(160deg, #d9771e, #a9550e); box-shadow: 0 40px 60px -30px rgba(18,19,53,.45); border-radius: 24px 24px 18px 18px; }
+.pack-giftbox .nbs-pen { opacity: 1; transform: translateY(-50%) rotate(4deg); }
+.pack-giftbox .nbs-book { margin-left: -40px; }
+.nbs-specs { position: absolute; left: 18px; right: 18px; bottom: 16px; display: flex; flex-wrap: wrap; gap: 6px; }
+.nbs-specs span { font: 600 12px var(--display); background: #fff; border: 1px solid var(--line); color: var(--navy); padding: 5px 10px; border-radius: 999px; }
+.nbs-controls { display: grid; gap: 26px; }
+.nbs-controls fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.nbs-controls legend { font: 700 13px var(--display); color: var(--ink); margin-bottom: 12px; padding: 0; }
+.nbs-controls legend span { font-weight: 600; color: var(--soft); margin-left: 8px; }
+.nbs-covers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.nbs-cover { text-align: left; background: #fff; border: 2px solid var(--line); border-radius: 10px; padding: 0 0 10px; overflow: hidden; cursor: pointer; transition: border-color .25s, transform .25s var(--ease); font-family: var(--body); color: var(--ink); }
+.nbs-cover:hover { transform: translateY(-2px); }
+.nbs-cover[aria-pressed="true"] { border-color: var(--navy); box-shadow: 0 10px 24px -14px rgba(47,48,128,.6); }
+.nbs-cover img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; margin-bottom: 8px; }
+.nbs-cover b { display: block; font: 700 13px var(--display); padding: 0 10px; }
+.nbs-cover small { display: block; font-size: 11.5px; color: var(--soft); padding: 2px 10px 0; line-height: 1.35; }
+.nbs-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.nbs-opt { border: 2px solid var(--line); background: #fff; border-radius: 999px; padding: 10px 16px; font: 700 13.5px var(--display); color: var(--ink); cursor: pointer; transition: all .2s var(--ease); }
+.nbs-opt:hover { border-color: var(--navy); }
+.nbs-opt[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.nbs-sw { width: 40px; height: 40px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 1.5px var(--line); cursor: pointer; transition: transform .2s, box-shadow .2s; }
+.nbs-sw:hover { transform: scale(1.08); }
+.nbs-sw[aria-pressed="true"] { box-shadow: 0 0 0 2.5px var(--navy); }
+.nbs-upload { display: block; margin-top: 12px; border: 2px dashed var(--line); border-radius: 10px; padding: 12px 14px; font-size: 14px; color: var(--soft); cursor: pointer; transition: border-color .2s; }
+.nbs-upload:hover { border-color: var(--orange); color: var(--ink); }
+.nbs-upload input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.nbs-two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.nbs-qty { display: flex; align-items: center; gap: 18px; }
+.nbs-qty input { flex: 1; accent-color: var(--navy); }
+.nbs-qty output { font: 800 28px var(--display); color: var(--navy); min-width: 96px; text-align: right; font-variant-numeric: tabular-nums; }
+.nbs-in { height: 50px; border: 2px solid var(--line); border-radius: 10px; padding: 0 14px; font: 400 15px var(--body); color: var(--ink); background: #fff; width: 100%; }
+.nbs-in:focus { outline: none; border-color: var(--navy); }
+.nbs-note { font-size: 13.5px; color: var(--soft); }
+@media (max-width: 920px) {
+  .nbs { grid-template-columns: 1fr; }
+  .nbs-preview { position: relative; top: 0; height: 480px; }
+  .nbs-book { width: 176px; margin-top: -40px; }
+  .nbs-covers { grid-template-columns: repeat(2, 1fr); }
+  .nbs-two { grid-template-columns: 1fr; }
+  .pack-giftbox .nbs-book { margin-left: -24px; }
+}
+@media (prefers-reduced-motion: reduce) { .nbs-book, .nbs-box, .nbs-pen { transition: none; } }
