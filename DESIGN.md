@@ -50,3 +50,6 @@ Content max 1240px, bands full width. Sticky stacked use-case cards on desktop, 
 - Do keep prices off the site; every product routes to a quote or WhatsApp.
 - Don't add emojis, arrow glyphs, eyebrow labels or invented testimonials.
 - Don't use Twitter/X; Instagram and LinkedIn only.
+
+## Home page (2026 redesign)
+The home page is a scroll story on a night ground with cream interludes. One signature move: the cover opens (a real product photo grows from an object to full screen while the headline parts). Then a manifesto whose words light as you read, Strategy/Design/Books as giant rows with a cursor-follow photo, a pinned horizontal reel of named client work, one counted number (2,000,000+), studio clocks (Lagos, London, Dubai, New York), the Notebook Studio, founder note and impact. All motion is driven by one --p variable per section and switches off under prefers-reduced-motion.
