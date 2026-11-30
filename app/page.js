@@ -9,8 +9,8 @@ const MANIFESTO =
   "We help organisations think clearly, look like they mean it, and put something in people's hands they will keep. Strategy finds the position. Design gives it a face. Our books carry it into boardrooms, summits and homes, long after the meeting ends.";
 
 const DISCIPLINES = [
-  { name: "Strategy", href: "/about", image: "co-nlng-folio", text: "Brand audits, positioning and communication systems that make an organisation easy to understand and easy to choose.", tags: ["Brand audits", "Positioning", "Messaging"] },
-  { name: "Design", href: "/customisation", image: "ys-5637", text: "Identity, print and packaging with the discipline of a system and the finish of a gift.", tags: ["Identity", "Print", "Packaging"] },
+  { name: "Strategy", href: "/services#strategy", image: "co-nlng-folio", text: "Brand audits, positioning and communication systems that make an organisation easy to understand and easy to choose.", tags: ["Brand audits", "Positioning", "Messaging"] },
+  { name: "Design", href: "/services#design", image: "ys-5637", text: "Identity, print and packaging with the discipline of a system and the finish of a gift.", tags: ["Identity", "Print", "Packaging"] },
   { name: "Books", href: "/collections", image: "hc-stack", text: "Corporate notebooks, diaries, keepsake journals and gift sets, made and bound in Lagos.", tags: ["Notebooks", "Diaries", "Gift sets"] },
 ];
 
@@ -21,11 +21,13 @@ export default function Home() {
 
       <Manifesto text={MANIFESTO} />
 
-      <section className="band white tight" aria-label="Clients"><ClientMarquee title="Trusted by banks, energy companies, insurers and institutions" /></section>
-
       <Disciplines items={DISCIPLINES} />
 
       <WorkReel items={work} />
+
+      <Clocks />
+
+      <section className="band white tight" aria-label="Clients"><ClientMarquee title="Trusted by banks, energy companies, manufacturers, insurers and institutions" /></section>
 
       <Scale />
 
@@ -44,8 +46,6 @@ export default function Home() {
           <NotebookStudio />
         </div>
       </section>
-
-      <Clocks />
 
       <section className="band" aria-labelledby="fnd">
         <div className="wrap founder">

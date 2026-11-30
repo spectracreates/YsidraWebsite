@@ -43,10 +43,10 @@ export function HeroCover({ image = "hc-stack", alt = "Hand-stitched YSIDRA jour
         </div>
         <h1 className="hx-title">
           <span className="hx-l1"><span>Brands that work.</span></span>
-          <span className="hx-l2"><span>Books that last.</span></span>
+          <span className="hx-l2"><span>Anywhere in the world.</span></span>
         </h1>
         <div className="hx-foot">
-          <p>A strategy, design and bookmaking studio in Lagos. Over two million notebooks made for the organisations people trust.</p>
+          <p>Strategy, design and books from Lagos, for organisations everywhere. We position brands, design how they show up, and put something in people’s hands they keep. Over two million notebooks made since 2017.</p>
           <div className="btn-row">
             <Link href="/quote" className="btn btn-o">Start a project</Link>
             <Link href="/work" className="btn btn-ghost">See the work</Link>
@@ -192,7 +192,7 @@ export function Clocks() {
         <div>
           <h2 id="ck-h">Made in Lagos. Made for the world.</h2>
           <p>We brief, design and proof remotely, and ship finished work wherever your teams and guests are. Tell us your deadline and your time zone. We work to both.</p>
-          <div className="btn-row" style={{ marginTop: 28 }}><Link href="/quote" className="btn btn-o">Brief us</Link></div>
+          <div className="btn-row" style={{ marginTop: 28 }}><Link href="/quote" className="btn btn-o">Brief us</Link><Link href="/worldwide" className="btn btn-ghost">Working with us from abroad</Link></div>
         </div>
         <ul className="ck-zones">
           {ZONES.map(([city, tz, tag]) => (
