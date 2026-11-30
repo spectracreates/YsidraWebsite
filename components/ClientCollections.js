@@ -36,7 +36,7 @@ export default function ClientCollections({ items }) {
           const c = by[id];
           return (
             <button key={id} className="card ccard" onClick={(e) => { last.current = e.currentTarget; setK(0); setOpen(id); }} aria-label={`View ${c.photos.length} photos for ${c.name}`}>
-              <div className="ph wide"><img src={bimg(c.photos[0].url, 600)} alt="" loading="lazy" decoding="async" /></div>
+              <div className="ph wide"><img src={bimg(c.photos[0].url, 1000)} srcSet={`${bimg(c.photos[0].url, 600)} 600w, ${bimg(c.photos[0].url, 1000)} 1000w, ${bimg(c.photos[0].url, 1600)} 1600w`} sizes="(max-width: 620px) 100vw, (max-width: 1000px) 50vw, 25vw" alt="" loading="lazy" decoding="async" /></div>
               <div className="bd"><h3>{c.name}</h3><p>{c.photos.length} {c.photos.length === 1 ? "photo" : "photos"}</p></div>
             </button>
           );
@@ -44,7 +44,7 @@ export default function ClientCollections({ items }) {
       </div>
       {g && (
         <div className="lb" role="dialog" aria-modal="true" aria-label={`${g.name} photos`} onClick={(e) => e.target === e.currentTarget && close()}>
-          <img src={bimg(g.photos[k].url, 1280)} alt={`${g.name} notebooks by YSIDRA, photo ${k + 1}`} />
+          <img src={bimg(g.photos[k].url, 2000)} alt={`${g.name} notebooks by YSIDRA, photo ${k + 1}`} />
           <div className="bar">
             <span style={{ color: "#fff", fontFamily: "var(--display)", fontWeight: 700, alignSelf: "center" }}>{g.name} / {k + 1} of {g.photos.length}</span>
           </div>

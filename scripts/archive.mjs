@@ -20,7 +20,7 @@ const CLIENTS = {
   nmdc: "NMDC", iogc: "IOGC", "iogc-grey": "IOGC",
 };
 const RANGES = { mansa: "The Mansa range", zaba: "The Zaba range", tai: "The Tai range", toni: "The Toni range", ajala: "The Ajala range", devo: "The Devo range" };
-const SKIP = /^(about|logo|fav|banner|og)/;
+const SKIP = /^(about|logo|fav|banner|og|nmdc)/; // nmdc: taken off the site (Yeye, Nov 2026)
 
 export function parse(json) {
   const seen = new Set();
