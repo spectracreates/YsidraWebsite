@@ -4,304 +4,264 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mainstreet Capital website upgrade concept by YSIDRA</title>
+<title>Mainstreet Capital · Website redesign by YSIDRA</title>
 <style>
-:root{--p:#3d2466;--p2:#26143f;--p3:#f1edf7;--gold:#c9a24c;--gold2:#a8842f;--ink:#1b1426;--mute:#655d72;--line:#e4dfec;--paper:#faf8f5;
---serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--f:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+:root{--g:#3d2466;--g2:#24123d;--gl:#f1edf7;--o:#c9a24c;--o2:#a8842f;--ink:#1b1426;--mute:#655d72;--line:#e6e0ee;--bg:#faf8f5;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--f:"Inter","Helvetica Neue",Arial,system-ui,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:16px/1.6 var(--f);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
-a{color:inherit}.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
-.concept{background:#120a1f;color:#bdb3cc;font-size:12.5px;text-align:center;padding:7px 12px}.concept b{color:#fff}.concept span{color:var(--gold)}
-header.nav{position:sticky;top:0;z-index:20;background:rgba(250,248,245,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:30px;height:70px}
-.logo{text-decoration:none;display:flex;flex-direction:column;line-height:1}
-.logo b{font:600 21px var(--serif);color:var(--p);letter-spacing:.01em}
-.logo small{font-size:9.5px;letter-spacing:.34em;color:var(--gold2);font-weight:700;margin-top:4px}
-.nav nav{display:flex;gap:24px;font-size:14px;color:#4a4257}.nav nav a{text-decoration:none}.nav nav a:hover{color:var(--p)}
-.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:600 15px var(--f);padding:12px 20px;border-radius:6px;text-decoration:none;transition:transform .15s,background .2s}
-.btn:active{transform:scale(.97)}.btn.p{background:var(--p);color:#fff}.btn.p:hover{background:var(--p2)}
-.btn.g{background:var(--gold);color:#1b1426}.btn.g:hover{background:#d8b25d}
-.btn.line{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
-.nav .btn{margin-left:auto;padding:10px 16px;font-size:14px;white-space:nowrap}@media(max-width:420px){.nav .btn{padding:9px 12px;font-size:13px}.logo b{font-size:18px}}
-@media(max-width:940px){.nav nav{display:none}}
-.hero{background:radial-gradient(900px 500px at 85% 0%,#5a3a8f 0%,transparent 60%),linear-gradient(160deg,var(--p) 0%,var(--p2) 70%);color:#fff;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:90px;padding-bottom:90px;position:relative}
-.eyebrow{font:700 12.5px var(--f);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-.hero h1{font:500 clamp(40px,5.8vw,72px)/1.02 var(--serif);letter-spacing:-.015em;margin:16px 0 22px}
-.hero h1 i{color:var(--gold)}
-.hero p{color:#d6cbe6;font-size:18px;max-width:50ch;margin:0 0 28px}
+body{margin:0;font:16px/1.6 var(--f);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 24px}
+.cbar{background:#0b0b0b;color:#aaa;font-size:12px;padding:6px 12px;text-align:center}.cbar b{color:#fff}.cbar i{font-style:normal;color:var(--o)}
+/* header */
+.top{background:var(--g2);color:#cdbfe0;font-size:13px}.top .w{display:flex;gap:22px;height:36px;align-items:center}.top .w span:last-child{margin-left:auto}
+header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:34px;height:74px}
+.logo img{height:38px;width:auto}
+.logo .fb{display:none;font-weight:800;color:#fff;background:var(--g);padding:6px 14px;border-radius:99px}
+nav.main{display:flex;gap:4px;font-size:14.5px;font-weight:500}
+nav.main a{text-decoration:none;padding:8px 12px;border-radius:8px;color:#2c3a31}
+nav.main a:hover,nav.main a.on{background:var(--gl);color:var(--g)}
+.hbtn{margin-left:auto;display:flex;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:600 15px var(--f);padding:12px 20px;border-radius:8px;text-decoration:none;transition:background .2s,transform .12s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.bo{background:var(--o);color:#1b1426}.bo:hover{background:var(--o2)}
+.bg{background:var(--g);color:#fff}.bg:hover{background:var(--g2)}
+.bl{background:#fff;color:var(--g);box-shadow:inset 0 0 0 1.5px var(--g)}
+.bw{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.burger{display:none;margin-left:auto;background:none;border:0;padding:8px;cursor:pointer}
+@media(max-width:1000px){nav.main,.hbtn .bl{display:none}.burger{display:block}.hbtn{margin-left:0}.top .w span:not(:first-child){display:none}}
+.drawer{display:none;position:fixed;inset:110px 0 0 0;background:#fff;z-index:29;padding:16px 24px;overflow:auto}
+.drawer.on{display:block}.drawer a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:18px;font-weight:600}
+/* common */
+section{padding:88px 0}
+.k{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--o)}
+h1,h2,h3{letter-spacing:-.02em;margin:0}
+.h2{font-size:clamp(30px,3.8vw,46px);line-height:1.06;color:var(--g2);margin:10px 0 14px}
+.lead{font-size:18px;color:var(--mute);max-width:60ch;margin:0}
+.crumb{font-size:13px;color:#bfb0d4}.crumb a{text-decoration:none}
+.ph{background:#e6e0ee center/cover no-repeat;position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+/* hero */
+.hero{position:relative;min-height:640px;display:flex;align-items:flex-end;color:#fff;background:var(--g2)}
+.hero .bgi{position:absolute;inset:0}
+.hero .bgi img{width:100%;height:100%;object-fit:cover}
+.hero .bgi:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(25,12,45,.94) 8%,rgba(25,12,45,.55) 55%,rgba(25,12,45,.25))}
+.hero .w{position:relative;padding-bottom:70px;padding-top:120px;width:100%}
+.hero h1{font-size:clamp(42px,6.4vw,84px);line-height:.98;max-width:13ch;letter-spacing:-.035em}
+.hero p{font-size:19px;color:#ddd2ea;max-width:54ch;margin:22px 0 30px}
 .hero .row{display:flex;gap:12px;flex-wrap:wrap}
-.award{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:26px;backdrop-filter:blur(6px)}
-.award small{color:var(--gold);font-weight:700;letter-spacing:.14em;font-size:11.5px;text-transform:uppercase}
-.award h3{font:500 24px/1.2 var(--serif);margin:10px 0 8px}
-.award p{font-size:14.5px;color:#cfc3e0;margin:0}
-.ticker{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
-.ticker div{background:rgba(0,0,0,.18);border-radius:10px;padding:14px}
-.ticker b{font:500 26px var(--serif);display:block}.ticker span{font-size:12.5px;color:#bfb2d3}
-.lines{position:absolute;inset:auto 0 0 0;height:140px;opacity:.35}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-top:60px}}
-section{padding:92px 0}
-.h2{font:500 clamp(32px,4.2vw,50px)/1.05 var(--serif);letter-spacing:-.01em;margin:12px 0 14px;color:var(--p2)}
-.lede{color:var(--mute);font-size:17.5px;max-width:62ch;margin:0}
-.lines3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-.ln{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:12px}
-.ln .n{font:500 14px var(--serif);color:var(--gold2)}
-.ln h3{margin:0;font:500 26px var(--serif);color:var(--p2)}
-.ln p{margin:0;color:var(--mute);font-size:15px}
-.ln ul{margin:0;padding:0;list-style:none;font-size:14.5px;display:grid;gap:6px}
-.ln li{border-top:1px solid var(--line);padding-top:6px}
-@media(max-width:900px){.lines3{grid-template-columns:1fr}}
-/* planner */
-.plan{background:var(--p3)}
-.pg{display:grid;grid-template-columns:.95fr 1.05fr;gap:26px;margin-top:40px}
-@media(max-width:900px){.pg{grid-template-columns:1fr}}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
-.goal{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:18px}
-.goal button{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:10px 6px;font:600 13px var(--f);color:#4a4257;cursor:pointer}
-.goal button[aria-pressed=true]{border-color:var(--p);background:var(--p3);color:var(--p)}
-@media(max-width:520px){.goal{grid-template-columns:1fr 1fr}}
-.sl{margin:16px 0}
-.sl .t{display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:var(--mute)}
-.sl .t b{color:var(--ink);font-size:15px}
-.sl input{width:100%;accent-color:var(--p);margin-top:8px}
-.risk{display:flex;background:var(--p3);border-radius:10px;padding:4px;gap:4px}
-.risk button{flex:1;border:0;background:none;padding:9px 4px;border-radius:7px;font:600 13px var(--f);color:var(--p);cursor:pointer}
-.risk button[aria-pressed=true]{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.1)}
-.out{display:flex;flex-direction:column;gap:14px}
-.out .big{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.kp{background:var(--p3);border-radius:12px;padding:16px}
-.kp small{display:block;font-size:12.5px;color:var(--mute);font-weight:600}
-.kp b{font:500 28px var(--serif);color:var(--p2)}
-svg.chart{width:100%;height:220px}
-.disc{font-size:12px;color:var(--mute)}
-/* mandate */
-.md .g{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;margin-top:40px}
-@media(max-width:900px){.md .g{grid-template-columns:1fr}}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:600 13.5px var(--f);color:#4a4257;cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--p);border-color:var(--p);color:#fff}
-.k{font-size:12.5px;font-weight:600;color:var(--mute);margin-bottom:8px}
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:26px 22px;border-left:1px solid var(--line)}.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font-size:30px;letter-spacing:-.03em;color:var(--g)}.facts span{font-size:14px;color:var(--mute)}
+@media(max-width:800px){.facts .w{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-left:0;padding-left:0}.facts div{border-top:1px solid var(--line)}}
+/* product grid */
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.pc{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+.pc:hover{box-shadow:0 18px 40px rgba(36,18,61,.12);transform:translateY(-3px)}
+.pc .ph{aspect-ratio:4/3}
+.pc .b{padding:20px 22px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc h3{font-size:20px;color:var(--g2)}.pc p{margin:0;color:var(--mute);font-size:14.5px}
+.pc .more{margin-top:auto;padding-top:10px;font-weight:700;font-size:14px;color:var(--o2)}
+@media(max-width:900px){.pg{grid-template-columns:1fr 1fr}}@media(max-width:560px){.pg{grid-template-columns:1fr}}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split .ph{aspect-ratio:5/4;border-radius:16px}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:30px}}
+.ticks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;font-size:16px}.ticks li:before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--o) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10l3 3 7-7' stroke='white' stroke-width='2' fill='none'/%3E%3C/svg%3E")}
+/* sectors */
+.sec{background:var(--g2);color:#fff}
+.sec .h2{color:#fff}.sec .lead{color:#c3b6d6}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.1);margin-top:44px;border-radius:14px;overflow:hidden}
+.sg div{background:var(--g2);padding:28px 24px}
+.sg b{font-size:18px;display:block;margin-bottom:6px}.sg span{font-size:14.5px;color:#c3b6d6}
+@media(max-width:900px){.sg{grid-template-columns:1fr 1fr}}
+/* logos */
+.logos{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.logos .tr{display:flex;gap:56px;align-items:center;width:max-content;animation:mq 40s linear infinite}
+.logos img{height:46px;width:auto;filter:grayscale(1);opacity:.75;transition:.2s}.logos img:hover{filter:none;opacity:1}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.logos .tr{animation:none;flex-wrap:wrap}}
+/* page hero */
+.phero{background:var(--g2);color:#fff;padding:70px 0 60px}
+.phero h1{font-size:clamp(36px,5vw,62px);line-height:1.02;max-width:18ch;margin-top:12px}
+.phero p{color:#cdbfe0;font-size:18px;max-width:60ch;margin:16px 0 0}
+/* product page */
+.pp{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.pp .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.pp .gal .ph{border-radius:10px;aspect-ratio:1;cursor:zoom-in}
+.pp .gal .ph:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.spec{width:100%;border-collapse:collapse;margin:22px 0;font-size:15px}
+.spec th,.spec td{text-align:left;padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.spec th{width:42%;color:var(--mute);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.tag{background:var(--gl);color:var(--g);border-radius:99px;padding:5px 12px;font-size:13px;font-weight:600}
+.qbox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;position:sticky;top:96px}
+@media(max-width:900px){.pp{grid-template-columns:1fr}.qbox{position:static}}
+/* estimator */
+.est{display:grid;grid-template-columns:1.05fr .95fr;gap:24px}
+@media(max-width:900px){.est{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.types{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px}
+.types button{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:11px 8px;font:600 13.5px var(--f);color:#2c3a31;cursor:pointer;text-align:left}
+.types button[aria-pressed=true]{border-color:var(--g);background:var(--gl);color:var(--g)}
+.fl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.fl .full{grid-column:1/-1}
+@media(max-width:560px){.types{grid-template-columns:1fr 1fr}.fl{grid-template-columns:1fr 1fr}}
 label.f{display:flex;flex-direction:column;gap:6px;font-size:12.5px;font-weight:600;color:var(--mute)}
-label.f input,label.f select{font:500 15px var(--f);padding:11px 12px;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);width:100%}
-label.f :focus{outline:none;border-color:var(--p)}
-.r2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
-.chk{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#4a4257;margin-top:14px}
-.chk input{margin-top:4px;accent-color:var(--p)}
-.desk{background:var(--p2);color:#fff;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px}
-.desk h4{margin:0;font:500 22px var(--serif)}
-.desk .ref{font:600 13px ui-monospace,Menlo,monospace;color:var(--gold)}
-.desk ol{margin:0;padding:0;list-style:none;display:grid;gap:10px;counter-reset:s}
-.desk li{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:#d6cbe6}
-.desk li:before{counter-increment:s;content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid rgba(201,162,76,.6);display:grid;place-items:center;font-size:12.5px;color:var(--gold)}
-.desk li.done{color:#fff}.desk li.done:before{background:var(--gold);color:var(--p2);content:"✓"}
-/* record */
-.rec{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-.tomb{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;text-align:center;display:flex;flex-direction:column;gap:6px;position:relative}
-.tomb:before{content:"";position:absolute;inset:8px;border:1px solid var(--line);border-radius:9px;pointer-events:none}
-.tomb small{color:var(--gold2);font-weight:700;letter-spacing:.12em;font-size:11px;text-transform:uppercase}
-.tomb h4{margin:6px 0 2px;font:500 22px var(--serif);color:var(--p2)}
-.tomb b{font:500 30px var(--serif);color:var(--p)}
-.tomb span{color:var(--mute);font-size:13.5px}
-@media(max-width:900px){.rec{grid-template-columns:1fr}}
-/* insights */
-.ins{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;margin-top:40px}
-.pod{background:linear-gradient(150deg,var(--p) 0%,var(--p2) 100%);color:#fff;border-radius:16px;padding:30px;display:flex;flex-direction:column;gap:14px;min-height:280px;position:relative;overflow:hidden}
-.pod h3{margin:0;font:500 30px var(--serif)}
-.pod p{margin:0;color:#d6cbe6;max-width:44ch}
-.wave{display:flex;gap:3px;align-items:center;height:46px;margin-top:auto}
-.wave i{display:block;width:4px;border-radius:2px;background:var(--gold);opacity:.85;animation:w 1.2s ease-in-out infinite}
-@keyframes w{50%{transform:scaleY(.35)}}
-@media(prefers-reduced-motion:reduce){.wave i{animation:none}}
-.brief{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px}
-.brief h3{margin:0;font:500 24px var(--serif);color:var(--p2)}
-.brief form{display:flex;gap:8px}
-.brief input{flex:1;font:500 15px var(--f);padding:11px 12px;border:1.5px solid var(--line);border-radius:8px}
-@media(max-width:900px){.ins{grid-template-columns:1fr}}
-.fix{margin-top:36px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
-.fix .r{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
-.fix .r:first-child{border-top:0;background:var(--p3);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--p)}
-.fix .r>div{padding:14px 20px;font-size:14.5px}.fix .r>div:first-child{border-right:1px solid var(--line);color:#6a4a1a}
-.fix .r:first-child>div:first-child{color:var(--p)}
-@media(max-width:640px){.fix .r{grid-template-columns:1fr}.fix .r>div:first-child{border-right:0;padding-bottom:2px}.fix .r>div:last-child{padding-top:4px}}
-.band{background:var(--p2);color:#fff;border-radius:20px;padding:54px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.band h3{margin:0;font:500 clamp(28px,3.6vw,42px)/1.08 var(--serif);max-width:20ch}
-footer{background:var(--p2);color:#b4a7c8;padding:56px 0 28px;margin-top:92px;font-size:14px}
-footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:26px}
-footer h6{color:#fff;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 12px}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-footer .base{border-top:1px solid rgba(255,255,255,.08);margin-top:36px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px}
-@media(max-width:760px){footer .cols{grid-template-columns:1fr 1fr}}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);visibility:hidden;background:#120a1f;color:#fff;padding:14px 18px;border-radius:12px;font-size:14px;max-width:min(560px,92vw);box-shadow:0 10px 40px rgba(0,0,0,.35);transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:50}
+label.f input,label.f select,label.f textarea{font:500 15.5px var(--f);padding:11px 12px;border:1.5px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);width:100%}
+label.f :focus{outline:none;border-color:var(--g)}
+.seg{display:flex;background:var(--gl);border-radius:10px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:none;padding:9px 4px;border-radius:7px;font:600 13px var(--f);color:var(--g);cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.res{background:var(--g2);color:#fff;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:16px}
+.res .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.res .kp{background:rgba(255,255,255,.07);border-radius:12px;padding:16px}
+.res small{display:block;color:#bfb0d4;font-size:12.5px;font-weight:600}.res .kp b{font-size:30px;letter-spacing:-.02em}
+.res ul{list-style:none;margin:0;padding:0;font-size:14.5px}.res li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.14)}.res li b{text-align:right}
+.res .n{font-size:12.5px;color:#bfb0d4;margin:0}
+/* desk */
+.board{display:grid;grid-template-columns:repeat(4,minmax(230px,1fr));gap:14px;overflow-x:auto;padding-bottom:6px}
+.col{background:#f3f0f7;border-radius:12px;padding:12px}
+.col h5{margin:2px 4px 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}
+.lc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px;font-size:13.5px}
+.lc b{display:block;color:var(--g2)}.lc .m{display:flex;justify-content:space-between;color:var(--mute);font-size:12px;margin-top:6px}
+.lc .due{color:#b42318;font-weight:700}
+.lc.new{border-color:var(--o);box-shadow:0 0 0 3px rgba(201,162,76,.16)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kpis div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.kpis b{font-size:26px;color:var(--g)}.kpis span{display:block;font-size:13px;color:var(--mute)}
+@media(max-width:800px){.kpis{grid-template-columns:1fr 1fr}}
+/* about */
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.tl div{border-top:3px solid var(--o);padding-top:16px}.tl b{font-size:28px;color:var(--g)}.tl p{margin:6px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:800px){.tl{grid-template-columns:1fr 1fr}}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.vm div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}.vm h3{color:var(--g2);font-size:22px;margin-bottom:8px}.vm p{margin:0;color:var(--mute)}
+@media(max-width:700px){.vm{grid-template-columns:1fr}}
+/* contact */
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:800px){.cg{grid-template-columns:1fr}}
+.ci{display:grid;gap:18px}.ci div{display:flex;gap:14px}.ci b{display:block;color:var(--g2)}
+.ci svg{flex:none;width:22px;height:22px;stroke:var(--o);margin-top:3px}
+.map{border-radius:14px;overflow:hidden;border:1px solid var(--line);min-height:320px;background:#ece7f2}
+.map iframe{width:100%;height:100%;min-height:320px;border:0}
+/* cta + footer */
+.cta{background:var(--o);color:#fff;border-radius:20px;padding:52px;display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.cta h3{font-size:clamp(26px,3.2vw,40px);line-height:1.05;max-width:20ch}
+footer{background:var(--g2);color:#b4a7c8;padding:64px 0 28px;font-size:14px;margin-top:88px}
+footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:28px}
+footer h6{color:#fff;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 14px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}footer a{text-decoration:none}footer a:hover{color:#fff}
+footer .base{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12.5px}
+@media(max-width:800px){footer .cols{grid-template-columns:1fr 1fr}}
+.wa{position:fixed;right:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,150%);visibility:hidden;background:#101a14;color:#fff;padding:14px 18px;border-radius:12px;font-size:14px;max-width:min(560px,92vw);transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:50}
 .toast.on{transform:translate(-50%,0);visibility:visible}
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;place-items:center;z-index:60;cursor:zoom-out}.lb.on{display:grid}.lb img{max-width:94vw;max-height:90vh}
+.page{animation:fi .35s ease}@keyframes fi{from{opacity:0;transform:translateY(8px)}}
+
+.h2,.hero h1,.phero h1,.pc h3,.vm h3,.cta h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em}
+.hero{background:radial-gradient(900px 500px at 85% 0%,#5a3a8f 0%,transparent 60%),linear-gradient(160deg,#3d2466 0%,#24123d 70%)}
+.award{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:26px;max-width:460px}
+.award small{color:var(--o);font-weight:700;letter-spacing:.14em;font-size:11.5px;text-transform:uppercase}.award h3{font:500 23px/1.25 var(--serif);margin:10px 0 8px}.award p{font-size:14.5px;color:#cfc3e0;margin:0}
+.hg{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}@media(max-width:900px){.hg{grid-template-columns:1fr}}
+.svc li{border-top:1px solid var(--line);padding:12px 0;font-size:15.5px}.svc{list-style:none;padding:0;margin:20px 0 0}
+.goal{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}.goal button{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:10px 6px;font:600 13px var(--f);cursor:pointer;color:#4a4257}.goal button[aria-pressed=true]{border-color:var(--g);background:var(--gl);color:var(--g)}
+.sl{margin:14px 0}.sl .t{display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:var(--mute)}.sl .t b{color:var(--ink);font-size:15px}.sl input{width:100%;accent-color:var(--g);margin-top:8px}
+svg.chart{width:100%;height:200px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:8px 13px;font:600 13px var(--f);color:#4a4257;cursor:pointer}.chips button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#fff}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:10px;counter-reset:s}.steps li{display:flex;gap:12px;font-size:14.5px;color:#ddd2ea}.steps li:before{counter-increment:s;content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid rgba(201,162,76,.6);display:grid;place-items:center;font-size:12.5px;color:var(--o)}.steps li.done{color:#fff}.steps li.done:before{background:var(--o);color:#24123d;content:"✓"}
+.tomb{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;text-align:center;display:flex;flex-direction:column;gap:6px;position:relative}.tomb:before{content:"";position:absolute;inset:8px;border:1px solid var(--line);border-radius:9px;pointer-events:none}.tomb small{color:var(--o2);font-weight:700;letter-spacing:.12em;font-size:11px;text-transform:uppercase}.tomb h4{margin:6px 0 2px;font:500 22px var(--serif);color:var(--g2)}.tomb b{font:500 30px var(--serif);color:var(--g)}.tomb span{color:var(--mute);font-size:13.5px}
+.pod{background:linear-gradient(150deg,#3d2466,#24123d);color:#fff;border-radius:16px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;text-decoration:none}.pod img{width:100%;height:100%;object-fit:cover}.pod div.t{padding:30px}@media(max-width:800px){.pod{grid-template-columns:1fr}}
+.logo img{height:40px;filter:brightness(0) saturate(100%) invert(16%) sepia(29%) saturate(2400%) hue-rotate(245deg)}
+
+.ci{display:grid;gap:18px}.ci b{display:block;color:var(--g2)}
+.hero .w{padding-top:90px;padding-bottom:80px}
+@media(max-width:560px){.hbtn{display:none}.logo img{height:34px}}
+.sg.s3{grid-template-columns:repeat(3,1fr)}@media(max-width:900px){.sg.s3{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="concept"><b>Website upgrade concept</b> prepared by <span>YSIDRA</span> for Mainstreet Capital Limited · Not the live site · Tools on this page are a working demo</div>
-
-<header class="nav"><div class="wrap">
-  <a class="logo" href="#top"><b>Mainstreet Capital</b><small>LIMITED</small></a>
-  <nav><a href="#what">What we do</a><a href="#plan">Plan your wealth</a><a href="#mandate">Start a mandate</a><a href="#record">Track record</a><a href="#insights">Insights</a></nav>
-  <a class="btn p" href="#plan">Speak to an adviser</a>
+<div class="cbar"><b>Website redesign concept</b> by <i>YSIDRA</i> for Mainstreet Capital Limited · Copy and links are Mainstreet's own · Not the live site</div>
+<div class="top"><div class="w"><span>Plot 954A Idejo Street, Victoria Island, Lagos</span><span>Mon–Fri, 9am–4pm</span><span>0201 229 6722</span><span>customerservice@mainstreetcapltd.com</span></div></div>
+<header><div class="w">
+  <a class="logo" href="#/"><img src="https://mainstreetcapltd.com/storage/2025/11/mainstreetCapitalLogoWhite-02.svg" alt="Mainstreet Capital" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-block'"><span class="fb" style="background:#3d2466">Mainstreet Capital</span></a>
+  <nav class="main" id="nav"><a href="#/wealth">Wealth</a><a href="#/banking">Investment banking</a><a href="#/treasury">Treasury</a><a href="#/insights">Insights</a><a href="#/about">About</a><a href="#/contact">Contact</a></nav>
+  <div class="hbtn"><a class="btn bl" href="https://mainstreetcapitalportal.com/ords/f?p=9400:LOGIN_DESKTOP" target="_blank" rel="noopener">Client login</a><a class="btn bg" href="#/plan">Plan with an adviser</a></div>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('dr').classList.toggle('on')"><svg width="26" height="26" viewBox="0 0 24 24" stroke="#3d2466" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 </div></header>
-
-<section class="hero" id="top" style="padding:0">
-  <div class="wrap">
-    <div>
-      <div class="eyebrow">Investment banking · Asset management · Treasury</div>
-      <h1>People, ideas and capital, <i>working for you.</i></h1>
-      <p>We help families build lasting wealth and help companies raise capital, list, merge and grow. SEC-licensed as an Issuing House and Fund/Portfolio Manager, in Lagos and Abuja.</p>
-      <div class="row"><a class="btn g" href="#plan">Plan your wealth</a><a class="btn line" href="#mandate">Raise capital</a></div>
-    </div>
-    <div class="award reveal">
-      <small>NGX Made of Africa Awards 2026</small>
-      <h3>Issuing House with the Highest Number of Primary Market Equity Transactions</h3>
-      <p>Joint winner. A record built deal by deal through Nigeria's recapitalisation wave.</p>
-      <div class="ticker"><div><b>₦11.28bn</b><span>added to NGX market cap by the Legend Internet listing we advised, 2025</span></div><div><b>2bn</b><span>shares listed: the first NGX listing of 2025</span></div></div>
-    </div>
-  </div>
-  <svg class="lines" viewBox="0 0 1440 140" preserveAspectRatio="none" fill="none" stroke="#c9a24c" stroke-width="1"><path d="M0 120 L160 110 L300 116 L420 90 L560 98 L700 70 L860 80 L980 52 L1120 60 L1260 30 L1440 22"/><path d="M0 132 L180 126 L320 128 L460 110 L600 116 L760 96 L900 102 L1040 82 L1180 88 L1320 64 L1440 60" opacity=".5"/></svg>
-</section>
-
-<section id="what"><div class="wrap">
-  <div class="eyebrow">What we do</div>
-  <h2 class="h2 reveal">Three businesses, one relationship</h2>
-  <p class="lede reveal">Each line has its own page, its own experts and its own next step, so a family office and a CFO each find their way in two clicks.</p>
-  <div class="lines3">
-    <article class="ln reveal"><span class="n">01</span><h3>Asset management</h3><p>Portfolios built around your goals, from retirement to legacy.</p><ul><li>Private wealth and high net worth advisory</li><li>Retirement planning</li><li>Institutional portfolios</li></ul></article>
-    <article class="ln reveal"><span class="n">02</span><h3>Investment banking</h3><p>Advice and execution for companies at their biggest moments.</p><ul><li>Capital raising and listings</li><li>Mergers and acquisitions</li><li>Restructuring, project finance, valuation</li></ul></article>
-    <article class="ln reveal"><span class="n">03</span><h3>Treasury management</h3><p>Putting idle cash to work with the right balance of safety and return.</p><ul><li>Money market placements</li><li>Fixed income</li><li>Liquidity planning</li></ul></article>
-  </div>
-</div></section>
-
-<section class="plan" id="plan"><div class="wrap">
-  <div class="eyebrow">Plan your wealth</div>
-  <h2 class="h2 reveal">See your goal. Then talk to the person who'll help you reach it.</h2>
-  <p class="lede reveal">A planner for clients who'd rather see the numbers first. It ends in a booked call with an adviser, not a contact form.</p>
-  <div class="pg">
-    <div class="card">
-      <div class="goal" role="group" aria-label="Goal">
-        <button aria-pressed="true" data-g="Retirement">Retirement</button><button aria-pressed="false" data-g="Children's education">Education</button><button aria-pressed="false" data-g="Property">Property</button><button aria-pressed="false" data-g="Legacy">Legacy</button>
-      </div>
-      <div class="sl"><div class="t"><span>Starting amount</span><b id="s0v"></b></div><input id="s0" type="range" min="0" max="100000000" step="500000" value="5000000"></div>
-      <div class="sl"><div class="t"><span>Monthly contribution</span><b id="s1v"></b></div><input id="s1" type="range" min="0" max="5000000" step="50000" value="300000"></div>
-      <div class="sl"><div class="t"><span>Years</span><b id="s2v"></b></div><input id="s2" type="range" min="1" max="30" step="1" value="10"></div>
-      <div class="k" style="margin-top:6px">Risk profile</div>
-      <div class="risk" role="group" aria-label="Risk profile"><button data-r="cons" aria-pressed="false">Conservative</button><button data-r="bal" aria-pressed="true">Balanced</button><button data-r="gro" aria-pressed="false">Growth</button></div>
-      <div class="sl"><div class="t"><span>Assumed yearly return (illustration)</span><b id="s3v"></b></div><input id="s3" type="range" min="4" max="30" step="0.5" value="15"></div>
-    </div>
-    <div class="card out" aria-live="polite">
-      <div class="big"><div class="kp"><small>Projected value</small><b id="fv">—</b></div><div class="kp"><small>You put in</small><b id="pi">—</b></div></div>
-      <svg class="chart" id="chart" viewBox="0 0 520 220" preserveAspectRatio="none" role="img" aria-label="Projected growth chart"></svg>
-      <p class="disc">Illustration only, in nominal naira, using the return you set. It is not a forecast or advice. Your adviser will set real assumptions with you.</p>
-      <button class="btn p" id="book" style="align-self:flex-start">Book a call with an adviser</button>
-    </div>
-  </div>
-</div></section>
-
-<section class="md" id="mandate"><div class="wrap">
-  <div class="eyebrow">For companies</div>
-  <h2 class="h2 reveal">Start a mandate in confidence</h2>
-  <p class="lede reveal">CFOs and founders can open a conversation about capital, listings or a deal without a cold email. Every enquiry gets a reference and a named banker within one working day.</p>
-  <div class="g">
-    <div class="card">
-      <div class="k">What do you need?</div>
-      <div class="chips" id="chips"><button aria-pressed="true">Raise capital</button><button aria-pressed="false">List on NGX</button><button aria-pressed="false">Merger or acquisition</button><button aria-pressed="false">Restructuring</button><button aria-pressed="false">Project finance</button><button aria-pressed="false">Valuation</button></div>
-      <div class="r2"><label class="f">Company<input id="co" placeholder="Company name" autocomplete="organization"></label><label class="f">Sector<select id="sec"><option>Financial services</option><option>Technology</option><option>Energy</option><option>Manufacturing</option><option>Real estate</option><option>Agriculture</option><option>Other</option></select></label></div>
-      <div class="r2"><label class="f">Size of transaction<select id="sz"><option>Under ₦2bn</option><option>₦2bn – ₦10bn</option><option>₦10bn – ₦50bn</option><option>Above ₦50bn</option></select></label><label class="f">Timeline<select id="tl"><option>Next 3 months</option><option>3 – 6 months</option><option>Before June 2027</option><option>Exploring</option></select></label></div>
-      <label class="chk"><input type="checkbox" id="nda" checked> Treat this as confidential. We'll send our NDA before any detail is shared.</label>
-      <button class="btn p" id="go" style="margin-top:16px">Open a confidential conversation</button>
-    </div>
-    <aside class="desk" aria-live="polite">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><h4>What happens next</h4><span class="ref" id="ref">No reference yet</span></div>
-      <ol id="steps"><li>Your enquiry is logged with a reference</li><li>A named banker for your sector is assigned</li><li>NDA sent the same day if you asked for one</li><li>First call within one working day</li><li>A written view of your options within a week</li></ol>
-    </aside>
-  </div>
-</div></section>
-
-<section id="record" style="padding-top:0"><div class="wrap">
-  <div class="eyebrow">Track record</div>
-  <h2 class="h2 reveal">Our deals, kept current</h2>
-  <p class="lede reveal">Your transactions list stops at 2021, but the record since then is your strongest selling point. Each deal gets a tombstone, a short story and its date, updated every month.</p>
-  <div class="rec">
-    <div class="tomb reveal"><small>Listing · April 2025</small><h4>Legend Internet Plc</h4><b>2bn shares</b><span>First NGX listing of 2025, adding ₦11.28bn to market capitalisation</span></div>
-    <div class="tomb reveal"><small>Recognition · February 2026</small><h4>NGX Made of Africa Awards</h4><b>Issuing House</b><span>Highest number of primary market equity transactions (joint)</span></div>
-    <a class="tomb reveal" href="#mandate" style="text-decoration:none;background:var(--p2);border-color:var(--p2)"><small style="color:var(--gold)">2027</small><h4 style="color:#fff">Your company</h4><b style="color:var(--gold)">Next listing</b><span style="color:#cfc3e0">Start a confidential conversation →</span></a>
-  </div>
-</div></section>
-
-<section id="insights" style="padding-top:0"><div class="wrap">
-  <div class="eyebrow">Insights</div>
-  <h2 class="h2 reveal">Your thinking, travelling further</h2>
-  <p class="lede reveal">The Market Lens and the Morning Market Brief are already strong. The upgrade gives them a home: episodes, transcripts and briefs that search engines and clients can find.</p>
-  <div class="ins">
-    <div class="pod reveal"><span class="eyebrow">Podcast · Season 2</span><h3>The Market Lens</h3><p>Conversations on markets, capital and the Nigerian economy, with notes and clips for every episode.</p><div class="wave" id="wave"></div></div>
-    <div class="brief reveal"><span class="eyebrow" style="color:var(--gold2)">Daily</span><h3>Morning Market Brief</h3><p style="margin:0;color:var(--mute);font-size:15px">The day's markets in a five-minute read, in your inbox before 8am.</p><form onsubmit="return false"><input type="email" placeholder="you@company.com" aria-label="Email address" autocomplete="email"><button class="btn p" id="sub" type="button">Subscribe</button></form></div>
-  </div>
-</div></section>
-
-<section style="padding-top:0"><div class="wrap">
-  <div class="eyebrow">What the upgrade delivers</div>
-  <h2 class="h2 reveal">From today's site to this one</h2>
-  <div class="fix reveal">
-    <div class="r"><div>Today</div><div>After the YSIDRA upgrade</div></div>
-    <div class="r"><div>Transactions list ends in 2021</div><div>A deal record updated monthly, with tombstones</div></div>
-    <div class="r"><div>Award and listing news live on other sites</div><div>Your wins told first, on your own pages</div></div>
-    <div class="r"><div>Search results mix you up with similar names</div><div>A distinct search identity: titles, structured data, Google profile</div></div>
-    <div class="r"><div>Contact form for every kind of client</div><div>A wealth planner for families, a mandate desk for companies</div></div>
-    <div class="r"><div>Podcast and brief live on social only</div><div>An insights hub with episodes, transcripts and sign-ups</div></div>
-    <div class="r"><div>Enquiries without an owner</div><div>Every lead gets a reference, a named adviser and a response time</div></div>
-  </div>
-</div></section>
-
-<section style="padding-top:0"><div class="wrap"><div class="band"><h3>Recognition is in your vision. Let the market see it.</h3><a class="btn g" href="#mandate">Start a conversation</a></div></div></section>
-
-<footer><div class="wrap">
+<div class="drawer" id="dr" onclick="this.classList.remove('on')"><a href="#/wealth">Wealth</a><a href="#/plan">Plan your wealth</a><a href="#/banking">Investment banking</a><a href="#/mandate">Start a mandate</a><a href="#/treasury">Treasury</a><a href="#/insights">Insights</a><a href="#/about">About</a><a href="#/contact">Contact</a></div>
+<main id="app"></main>
+<footer><div class="w">
   <div class="cols">
-    <div><a class="logo" href="#top"><b style="color:#fff">Mainstreet Capital</b><small>LIMITED</small></a><p style="max-width:36ch;margin-top:14px">Licensed by the SEC as an Issuing House and Fund/Portfolio Manager. Victoria Island, Lagos and Abuja.</p></div>
-    <div><h6>Services</h6><ul><li>Asset management</li><li>Investment banking</li><li>Treasury management</li></ul></div>
-    <div><h6>Insights</h6><ul><li>The Market Lens</li><li>Morning Market Brief</li><li>Inside MCL</li></ul></div>
-    <div><h6>Get started</h6><ul><li>Plan your wealth</li><li>Start a mandate</li><li>Contact</li></ul></div>
+    <div><img src="https://mainstreetcapltd.com/storage/2025/11/mainstreetCapitalLogoWhite-02.svg" alt="Mainstreet Capital" style="height:40px;width:auto" onerror="this.remove()"><p style="max-width:36ch;margin-top:16px">Licensed and regulated by the Securities and Exchange Commission, Nigeria, as an Issuing House and Fund/Portfolio Manager.</p></div>
+    <div><h6>Services</h6><ul><li><a href="#/wealth">Asset management</a></li><li><a href="#/banking">Investment banking</a></li><li><a href="#/treasury">Treasury management</a></li></ul></div>
+    <div><h6>Clients</h6><ul><li><a href="https://mainstreetcapitalportal.com/ords/f?p=9400:LOGIN_DESKTOP" target="_blank" rel="noopener">Client login</a></li><li><a href="#/plan">Plan your wealth</a></li><li><a href="#/mandate">Start a mandate</a></li><li><a href="#/insights">The Market Lens</a></li></ul></div>
+    <div><h6>Offices</h6><ul><li>954A Idejo Street, off Adeola Odeku, Victoria Island, Lagos</li><li>6th Floor, Sterling Bank Building, CBD, Abuja</li><li>0201 229 6722 · WhatsApp 0805 588 8846</li></ul></div>
   </div>
-  <div class="base"><span>© <span id="yr"></span> Mainstreet Capital Limited. Concept for discussion.</span><span>Designed and built by YSIDRA · Strategy • Design • Books</span></div>
+  <div class="base"><span>© <span id="yr"></span> Mainstreet Capital Limited</span><span>Redesign concept by YSIDRA · Strategy • Design • Books</span></div>
 </div></footer>
 <div class="toast" id="toast" role="status"></div>
-
 <script>
-const $=s=>document.querySelector(s);$('#yr').textContent=new Date().getFullYear();
+const $=s=>document.querySelector(s);const app=$('#app');
 const naira=n=>n>=1e9?'₦'+(n/1e9).toFixed(2)+'bn':n>=1e6?'₦'+(n/1e6).toFixed(1)+'m':'₦'+Math.round(n).toLocaleString();
-const R={cons:11,bal:15,gro:20};
-function plan(){
-  const P=+$('#s0').value,M=+$('#s1').value,Y=+$('#s2').value,r=+$('#s3').value/100;
-  $('#s0v').textContent=naira(P);$('#s1v').textContent=naira(M);$('#s2v').textContent=Y+' yrs';$('#s3v').textContent=(+$('#s3').value).toFixed(1)+'%';
-  const mr=Math.pow(1+r,1/12)-1;let v=P,put=P,pts=[[0,v,put]];
-  for(let m=1;m<=Y*12;m++){v=v*(1+mr)+M;put+=M;if(m%12===0)pts.push([m/12,v,put])}
-  $('#fv').textContent=naira(v);$('#pi').textContent=naira(put);
-  const W=520,H=220,pad=10,max=Math.max(...pts.map(p=>p[1]))||1;
-  const x=t=>pad+t/Y*(W-2*pad),y=val=>H-pad-val/max*(H-2*pad-10);
-  const line=k=>pts.map((p,i)=>(i?'L':'M')+x(p[0]).toFixed(1)+' '+y(p[k]).toFixed(1)).join(' ');
-  const area=line(1)+` L${x(Y)} ${H-pad} L${x(0)} ${H-pad} Z`;
-  $('#chart').innerHTML=`<defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d2466" stop-opacity=".28"/><stop offset="1" stop-color="#3d2466" stop-opacity="0"/></linearGradient></defs>
-  ${[.25,.5,.75].map(f=>`<line x1="${pad}" x2="${W-pad}" y1="${y(max*f)}" y2="${y(max*f)}" stroke="#e4dfec"/>`).join('')}
-  <path d="${area}" fill="url(#ga)"/><path d="${line(2)}" stroke="#c9a24c" stroke-width="2" fill="none" stroke-dasharray="5 4"/><path d="${line(1)}" stroke="#3d2466" stroke-width="2.5" fill="none"/>
-  <text x="${W-pad}" y="${y(pts.at(-1)[1])-8}" text-anchor="end" font-size="12" fill="#3d2466" font-family="Inter,system-ui">Projected</text>
-  <text x="${W-pad}" y="${y(pts.at(-1)[2])+16}" text-anchor="end" font-size="12" fill="#a8842f" font-family="Inter,system-ui">Contributions</text>`;
-}
-['#s0','#s1','#s2','#s3'].forEach(s=>$(s).oninput=plan);
-document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-r]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#s3').value=R[b.dataset.r];plan()});
-let goal='Retirement';document.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{goal=b.dataset.g;document.querySelectorAll('[data-g]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
-function toast(h){const t=$('#toast');t.innerHTML=h;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),6000)}
-$('#book').onclick=()=>toast(`<b>Call requested.</b> In the live site you'd pick a time, and the adviser gets your ${goal.toLowerCase()} plan before the call.`);
-let ask='Raise capital';document.querySelectorAll('#chips button').forEach(b=>b.onclick=()=>{ask=b.textContent;document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
-let n=4100;$('#go').onclick=()=>{const ref='MCL-'+(++n);$('#ref').textContent=ref;const li=[...document.querySelectorAll('#steps li')];
- li.forEach(l=>l.classList.remove('done'));li[0].classList.add('done');setTimeout(()=>li[1].classList.add('done'),500);if($('#nda').checked)setTimeout(()=>li[2].classList.add('done'),1000);
- toast(`<b>${ref}: ${ask}${$('#co').value?' for '+$('#co').value.replace(/</g,''):''}.</b> In the live site a ${$('#sec').value.toLowerCase()} banker is assigned and the NDA goes out today.`)};
-$('#sub').onclick=()=>toast('<b>Subscribed.</b> In the live site this adds you to the Morning Market Brief list.');
-$('#wave').innerHTML=Array.from({length:64},(_,i)=>`<i style="height:${10+Math.abs(Math.sin(i*.55))*34}px;animation-delay:${(i%9)*.09}s"></i>`).join('');
-plan();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+const cta=()=>`<section style="padding-top:0"><div class="w"><div class="cta" style="background:#24123d"><h3>Recognition is in our vision. Let us help you build yours.</h3><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn bo" href="#/plan">Plan your wealth</a><a class="btn bw" href="#/mandate">Raise capital</a></div></div></div></section>`;
+const page=(c,t,s)=>`<div class="phero"><div class="w"><div class="crumb"><a href="#/">Home</a> / ${c}</div><h1>${t}</h1><p>${s}</p></div></div>`;
+const V={
+'':()=>`<section class="hero" style="padding:0;min-height:600px"><div class="w"><div class="hg"><div><div class="k">Investment banking · Asset management · Treasury</div><h1>Building sustainable wealth for the long term.</h1><p>Your trusted partner in financial advisory, capital markets and investment management. People, ideas and capital, committed to your growth.</p><div class="row"><a class="btn bo" href="#/plan">Plan your wealth</a><a class="btn bw" href="#/mandate">Raise capital</a></div></div>
+<div class="award"><small>NGX Made of Africa Awards 2026</small><h3>Issuing House with the Highest Number of Primary Market Equity Transactions</h3><p>Joint winner. Advisers on the Legend Internet listing, the first on NGX in 2025: 2bn shares, ₦11.28bn added to market capitalisation.</p></div></div></div></section>
+<div class="facts"><div class="w"><div><b>SEC</b><span>Licensed Issuing House and Fund/Portfolio Manager</span></div><div><b>₦11.28bn</b><span>Market cap added by the Legend Internet listing</span></div><div><b>2</b><span>Offices: Victoria Island and Abuja CBD</span></div><div><b>1 day</b><span>Our response time to every enquiry</span></div></div></div>
+<section><div class="w"><div class="k">What we do</div><h2 class="h2">Three businesses, one relationship</h2><p class="lead">Whether you're growing family wealth or taking a company to market, you deal with one team that knows your goals.</p>
+<div class="pg">${[['wealth','Asset management','Portfolio management, retirement planning, high net worth advisory and institutional mandates.'],['banking','Investment banking','M&A, capital raising, listings, restructuring, project finance and valuation.'],['treasury','Treasury management','Put idle cash to work with the right balance of safety, liquidity and return.']].map(([id,t,d],i)=>`<a class="pc" href="#/${id}"><div class="b" style="padding:30px"><span class="k">0${i+1}</span><h3 style="font-size:28px;margin-top:8px">${t}</h3><p style="font-size:15.5px">${d}</p><span class="more">Explore →</span></div></a>`).join('')}</div></div></section>
+<section class="sec" style="background:#24123d"><div class="w split"><div><div class="k">For families</div><h2 class="h2">See your goal before you invest</h2><p class="lead">Our planner shows where your savings could go, then books you with an adviser who builds the real plan with you.</p><a class="btn bo" style="margin-top:26px" href="#/plan">Try the planner</a></div>
+<div><div class="k">For companies</div><h2 class="h2">Start a mandate in confidence</h2><p class="lead">CFOs and founders get a reference, a named banker and an NDA the same day, ahead of the June 2027 recapitalisation deadline.</p><a class="btn bw" style="margin-top:26px" href="#/mandate">Start a mandate</a></div></div></section>
+<section><div class="w"><div class="k">Track record</div><h2 class="h2">Our deals, kept current</h2><div class="pg">
+<div class="tomb"><small>Listing · April 2025</small><h4>Legend Internet Plc</h4><b>2bn shares</b><span>First NGX listing of 2025</span></div>
+<div class="tomb"><small>Recognition · February 2026</small><h4>NGX Made of Africa Awards</h4><b>Issuing House</b><span>Most primary market equity transactions (joint)</span></div>
+<a class="tomb" href="#/mandate" style="text-decoration:none;background:#24123d;border-color:#24123d"><small>2027</small><h4 style="color:#fff">Your company</h4><b style="color:var(--o)">Next listing</b><span style="color:#cfc3e0">Start a confidential conversation →</span></a></div></div></section>
+<section style="padding-top:0"><div class="w"><a class="pod" href="#/insights"><img src="https://mainstreetcapltd.com/storage/2025/12/maxresdefault.webp" alt="The Market Lens podcast" onerror="this.remove()"><div class="t"><span class="k">Podcast</span><h3 style="font:500 34px var(--serif);margin:10px 0">The Market Lens</h3><p style="color:#ddd2ea;margin:0">Unlock Nigeria's investment edge with expert insights. Episodes, notes and the Morning Market Brief in one place.</p></div></a></div></section>${cta()}`,
+wealth:()=>`${page('Asset management','Building sustainable wealth for the long term','Portfolios built around your goals, managed by a licensed Fund/Portfolio Manager.')}
+<section><div class="w split"><div><ul class="svc"><li><b>Portfolio management</b><br><span style="color:var(--mute)">Diversified portfolios across equities, fixed income and money market.</span></li><li><b>Retirement planning</b><br><span style="color:var(--mute)">A plan that keeps your lifestyle after work.</span></li><li><b>High net worth advisory</b><br><span style="color:var(--mute)">Private, relationship-led advice for families and founders.</span></li><li><b>Institutional management</b><br><span style="color:var(--mute)">Mandates for pension, endowment and corporate funds.</span></li></ul></div>
+<div class="card"><div class="k">Start here</div><h3 style="font:500 28px var(--serif);color:var(--g2);margin:8px 0">Plan, then speak to an adviser</h3><p style="color:var(--mute)">See your projection in a minute, then book a consultation. Existing clients can log in to the portal.</p><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px"><a class="btn bg" href="#/plan">Open the planner</a><a class="btn bl" href="https://mainstreetcapitalportal.com/ords/f?p=9401:300" target="_blank" rel="noopener">Open an account</a></div></div></div></section>${cta()}`,
+banking:()=>`${page('Investment banking','Strategic capital solutions for growth','Advice and execution for companies at their biggest moments.')}
+<section><div class="w split"><div><ul class="svc">${['Mergers and acquisitions advisory','Capital raising: IPOs and private placements','Financial restructuring','Project finance','Valuation services','Corporate financial advisory','Alternative investments'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
+<div class="card"><div class="k">2027</div><h3 style="font:500 28px var(--serif);color:var(--g2);margin:8px 0">Recapitalisation is coming</h3><p style="color:var(--mute)">The SEC's new capital rules take effect in June 2027. If your company needs to raise, merge or list, start the conversation now.</p><a class="btn bg" style="margin-top:14px" href="#/mandate">Start a confidential mandate</a></div></div></section>${cta()}`,
+treasury:()=>`${page('Treasury management','Make idle cash work','Liquidity, safety and return in the right balance for your business.')}
+<section><div class="w"><div class="vm"><div><h3>Money market placements</h3><p>Short-term placements for cash you'll need soon.</p></div><div><h3>Fixed income</h3><p>Treasury bills and bonds for predictable returns.</p></div><div><h3>Liquidity planning</h3><p>Cash flow mapped to your payment calendar.</p></div><div><h3>Reporting</h3><p>Clear statements through the client portal.</p></div></div></div></section>${cta()}`,
+plan:()=>`${page('Plan your wealth','See your goal. Then meet the person who will help you reach it.','A planner for clients who would rather see the numbers first.')}
+<section><div class="w est"><div class="card"><div class="goal" id="goal">${['Retirement','Education','Property','Legacy'].map((g,i)=>`<button aria-pressed="${!i}">${g}</button>`).join('')}</div>
+<div class="sl"><div class="t"><span>Starting amount</span><b id="s0v"></b></div><input id="s0" type="range" min="0" max="100000000" step="500000" value="5000000"></div>
+<div class="sl"><div class="t"><span>Monthly contribution</span><b id="s1v"></b></div><input id="s1" type="range" min="0" max="5000000" step="50000" value="300000"></div>
+<div class="sl"><div class="t"><span>Years</span><b id="s2v"></b></div><input id="s2" type="range" min="1" max="30" value="10"></div>
+<div class="sl"><div class="t"><span>Assumed yearly return (illustration)</span><b id="s3v"></b></div><input id="s3" type="range" min="4" max="30" step="0.5" value="15"></div></div>
+<div class="res"><div class="two"><div class="kp"><small>Projected value</small><b id="fv"></b></div><div class="kp"><small>You put in</small><b id="pi"></b></div></div><svg class="chart" id="chart" viewBox="0 0 520 200" preserveAspectRatio="none"></svg><p class="n">Illustration only, in nominal naira, using the return you set. Not a forecast or advice.</p><button class="btn bo" id="book">Book a consultation</button></div></div></section>`,
+mandate:()=>`${page('Start a mandate','Open a confidential conversation','A reference, a named banker and an NDA the same day.')}
+<section><div class="w est"><div class="card"><div style="font-size:12.5px;font-weight:600;color:var(--mute);margin-bottom:8px">What do you need?</div><div class="chips" id="chips">${['Raise capital','List on NGX','Merger or acquisition','Restructuring','Project finance','Valuation'].map((c,i)=>`<button aria-pressed="${!i}">${c}</button>`).join('')}</div>
+<div class="fl" style="grid-template-columns:1fr 1fr;margin-top:16px"><label class="f">Company<input id="co" autocomplete="organization" placeholder="Company name"></label><label class="f">Sector<select id="sec">${['Financial services','Technology','Energy','Manufacturing','Real estate','Agriculture','Other'].map(s=>`<option>${s}</option>`).join('')}</select></label><label class="f">Size<select><option>Under ₦2bn</option><option>₦2bn – ₦10bn</option><option>₦10bn – ₦50bn</option><option>Above ₦50bn</option></select></label><label class="f">Timeline<select><option>Next 3 months</option><option>Before June 2027</option><option>Exploring</option></select></label></div>
+<button class="btn bg" id="go" style="margin-top:16px">Open a confidential conversation</button></div>
+<div class="res"><div style="display:flex;justify-content:space-between"><b style="font:500 22px var(--serif)">What happens next</b><span id="ref" style="font:600 13px ui-monospace,Menlo,monospace;color:var(--o)">—</span></div><ol class="steps" id="steps"><li>Your enquiry is logged with a reference</li><li>A named banker for your sector is assigned</li><li>NDA sent the same day</li><li>First call within one working day</li><li>A written view of your options within a week</li></ol></div></div></section>`,
+insights:()=>`${page('Insights','Unlock Nigeria\'s investment edge','The Market Lens podcast, the Morning Market Brief and Inside MCL.')}
+<section><div class="w"><a class="pod" href="https://www.youtube.com/@mainstreetcapitalltd" target="_blank" rel="noopener"><img src="https://mainstreetcapltd.com/storage/2025/12/maxresdefault.webp" alt="The Market Lens podcast" onerror="this.remove()"><div class="t"><span class="k">Podcast · Season 2</span><h3 style="font:500 34px var(--serif);margin:10px 0">The Market Lens</h3><p style="color:#ddd2ea;margin:0">Watch on YouTube →</p></div></a>
+<div class="pg">${['Question of the day: Why equities?','John\'s diversified January income portfolio','Inside MCL: Tombra Ebibai','Inside MCL: Feyisope Lawal','MCL Financial Dictionary','Morning Market Brief'].map(t=>`<div class="pc"><div class="b" style="padding:26px"><span class="k">${t.startsWith('Inside')?'Inside MCL':t.startsWith('MCL')?'Learn':'Insight'}</span><h3 style="font-size:22px;margin-top:8px">${t}</h3><span class="more">Read →</span></div></div>`).join('')}</div></div></section>${cta()}`,
+about:()=>`${page('About','People, ideas and capital','An investment banking firm offering financial advisory, capital raising and investment management, licensed by the SEC as an Issuing House and Fund/Portfolio Manager.')}
+<section><div class="w"><div class="vm"><div><h3>Vision</h3><p>To be recognised as an exceptional investment banking firm providing best-in-class financial services.</p></div><div><h3>Mission</h3><p>We commit people, ideas and capital to assist our clients and stakeholders maintain sustainable growth.</p></div></div>
+<h2 class="h2" style="margin-top:60px">Our values</h2><div class="pg">${['Commitment','Innovation','Professionalism','Teamwork','Leadership','Sustainability'].map(v=>`<div class="pc"><div class="b" style="padding:24px"><h3 style="font-size:24px">${v}</h3></div></div>`).join('')}</div></div></section>${cta()}`,
+contact:()=>`${page('Contact','Talk to us','We typically respond within one business day.')}
+<section><div class="w cg"><div class="ci"><div><span><b>Lagos</b>Plot 954A Idejo Street, off Adeola Odeku, Victoria Island</span></div><div><span><b>Abuja</b>6th Floor, Sterling Bank Building, Central Business District</span></div><div><span><b>Phone</b>0201 229 6722 · WhatsApp 0805 588 8846</span></div><div><span><b>Email</b>customerservice@mainstreetcapltd.com</span></div><div><span><b>Hours</b>Monday to Friday, 9am to 4pm</span></div></div>
+<div class="map"><iframe title="Map: Idejo Street, Victoria Island" loading="lazy" src="https://www.google.com/maps?q=954A+Idejo+Street,+Victoria+Island,+Lagos&output=embed"></iframe></div></div></section>`
+};
+function toast(h){const t=$('#toast');t.innerHTML=h;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),6500)}
+function plan(){const P=+$('#s0').value,M=+$('#s1').value,Y=+$('#s2').value,r=+$('#s3').value/100;$('#s0v').textContent=naira(P);$('#s1v').textContent=naira(M);$('#s2v').textContent=Y+' yrs';$('#s3v').textContent=(+$('#s3').value).toFixed(1)+'%';
+ const mr=Math.pow(1+r,1/12)-1;let v=P,put=P,pts=[[0,v,put]];for(let m=1;m<=Y*12;m++){v=v*(1+mr)+M;put+=M;if(m%12===0)pts.push([m/12,v,put])}$('#fv').textContent=naira(v);$('#pi').textContent=naira(put);
+ const W=520,H=200,p=8,mx=Math.max(...pts.map(q=>q[1]))||1,x=t=>p+t/Y*(W-2*p),y=q=>H-p-q/mx*(H-2*p-8),ln=k=>pts.map((q,i)=>(i?'L':'M')+x(q[0]).toFixed(1)+' '+y(q[k]).toFixed(1)).join(' ');
+ $('#chart').innerHTML=`<path d="${ln(1)} L${x(Y)} ${H-p} L${x(0)} ${H-p}Z" fill="rgba(201,162,76,.18)"/><path d="${ln(2)}" stroke="#cdbfe0" stroke-width="2" stroke-dasharray="5 4" fill="none"/><path d="${ln(1)}" stroke="#c9a24c" stroke-width="2.5" fill="none"/>`}
+function route(){const h=location.hash.replace(/^#\/?/,'').split('/');const k=h[0]||'';app.innerHTML=`<div class="page">${(V[k]||V[''])()}</div>`;scrollTo(0,0);
+ document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#/'+k));
+ if(k==='plan'){['#s0','#s1','#s2','#s3'].forEach(s=>$(s).oninput=plan);plan();$('#goal').onclick=e=>{const b=e.target.closest('button');if(b)document.querySelectorAll('#goal button').forEach(x=>x.setAttribute('aria-pressed',x===b))};$('#book').onclick=()=>toast('<b>Consultation requested.</b> You pick a time, and your adviser gets this plan before the call.')}
+ if(k==='mandate'){let ask='Raise capital',n=4100;$('#chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;ask=b.textContent;document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x===b))};
+  $('#go').onclick=()=>{const r='MCL-'+(++n);$('#ref').textContent=r;const li=[...document.querySelectorAll('#steps li')];li.forEach((l,i)=>setTimeout(()=>i<3&&l.classList.add('done'),i*450));toast(`<b>${r}: ${ask}.</b> A ${$('#sec').value.toLowerCase()} banker is assigned and the NDA goes out today.`)}}}
+addEventListener('hashchange',route);$('#yr').textContent=new Date().getFullYear();route();
 </script>
+
 </body>
 </html>

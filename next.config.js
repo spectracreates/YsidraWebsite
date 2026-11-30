@@ -12,7 +12,10 @@ module.exports = {
   },
   async rewrites() {
     // Client website concepts: clean, shareable links.
-    return ["vitapur", "batok", "mainstreet"].map((s) => ({ source: `/concepts/${s}`, destination: `/concepts/${s}/index.html` }));
+    return [
+      ...["vitapur", "batok", "mainstreet"].map((s) => ({ source: `/concepts/${s}`, destination: `/concepts/${s}/index.html` })),
+      { source: "/notebook-photos", destination: "/notebook-photos/index.html" },
+    ];
   },
   async redirects() {
     return [
