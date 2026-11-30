@@ -17,9 +17,12 @@ export default function Footer() {
             <Link href="/collections">All collections</Link>
             {solutions.map((s) => (<Link key={s.slug} href={`/solutions/${s.slug}`}>{s.short}</Link>))}
             <Link href="/customisation">Customisation</Link>
+            <Link href="/studio">Design your notebook</Link>
           </div>
           <div>
             <h4>Studio</h4>
+            <Link href="/services">Strategy &amp; Design</Link>
+            <Link href="/worldwide">Worldwide</Link>
             <Link href="/work">Our work</Link>
             <Link href="/gallery">Gallery</Link>
             <Link href="/about">About YSIDRA</Link>
