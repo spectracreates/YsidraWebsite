@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Batok Offshore website concept by YSIDRA</title>
+<style>
+:root{--n:#06182a;--n2:#0b2740;--n3:#12385a;--o:#f39a2b;--o2:#d97f10;--sea:#2b7bb0;--ink:#0d1b29;--mute:#5d6f80;--line:#dde5ec;--paper:#f5f7f9;--f:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 var(--f);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.concept{background:#000;color:#bbb;font-size:12.5px;text-align:center;padding:7px 12px}.concept b{color:#fff}.concept span{color:var(--o)}
+header.nav{position:sticky;top:0;z-index:20;background:rgba(6,24,42,.92);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;gap:30px;height:68px}
+.logo{font-weight:800;letter-spacing:.16em;font-size:16px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:26px;height:26px;border-radius:50%;border:3px solid var(--o);position:relative;display:inline-block}
+.logo i:after{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--o)}
+.logo small{font-weight:500;letter-spacing:.3em;color:#8fa6ba;font-size:10px;display:block;margin-top:-4px}
+.nav nav{display:flex;gap:24px;font-size:14px;color:#b8c7d4}.nav nav a{text-decoration:none}.nav nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:600 15px var(--f);padding:12px 20px;border-radius:8px;text-decoration:none;transition:transform .15s,background .2s}
+.btn:active{transform:scale(.97)}.btn.o{background:var(--o);color:#1a0f00}.btn.o:hover{background:#ffad45}
+.btn.line{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35);background:none}
+.nav .btn{margin-left:auto;padding:10px 16px;font-size:14px}
+@media(max-width:920px){.nav nav{display:none}}
+/* hero */
+.hero{background:radial-gradient(1200px 600px at 80% 10%,#123e63 0%,transparent 60%),var(--n);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding-top:80px;padding-bottom:40px;position:relative;z-index:2}
+.eyebrow{font:700 12.5px var(--f);letter-spacing:.16em;text-transform:uppercase;color:var(--o)}
+.hero h1{font-size:clamp(38px,5.6vw,70px);line-height:1.02;letter-spacing:-.03em;margin:16px 0 20px}
+.hero h1 span{color:var(--o)}
+.hero p{color:#b9cad8;font-size:18px;max-width:52ch;margin:0 0 28px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.hero svg.art{width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 72% 75% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 72% 75% at 50% 50%,#000 55%,transparent 100%)}
+.waves{display:block;width:100%;height:120px;margin-top:-10px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-top:56px}}
+.stats{background:var(--n);color:#fff;padding:0 0 70px}
+.stats .g{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.1)}
+.stats .s{padding:26px 22px 0;border-left:1px solid rgba(255,255,255,.1)}.stats .s:first-child{border-left:0;padding-left:0}
+.stats b{font-size:40px;letter-spacing:-.03em;display:block;line-height:1.1}.stats b em{font-style:normal;color:var(--o)}
+.stats small{color:#9fb3c4;font-size:14px}
+@media(max-width:760px){.stats .g{grid-template-columns:1fr 1fr}.stats .s:nth-child(3){border-left:0;padding-left:0}}
+section{padding:92px 0}
+.h2{font-size:clamp(30px,4vw,48px);line-height:1.05;letter-spacing:-.025em;margin:12px 0 14px;color:var(--n)}
+.lede{color:var(--mute);font-size:17.5px;max-width:62ch;margin:0}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.sv{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.sv svg{width:54px;height:54px}
+.sv h3{margin:0;font-size:21px;color:var(--n)}
+.sv ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:14.5px;color:#34495c}
+.sv li{display:flex;gap:9px}.sv li:before{content:"";flex:none;width:6px;height:6px;margin-top:9px;background:var(--o);border-radius:1px}
+.sv button{margin-top:auto;align-self:flex-start;background:none;border:0;font:700 14px var(--f);color:var(--o2);cursor:pointer;padding:6px 0 0}
+@media(max-width:900px){.svc{grid-template-columns:1fr}}
+/* local content */
+.lc{background:var(--n2);color:#fff;position:relative;overflow:hidden}
+.lc .h2{color:#fff}.lc .lede{color:#a9bccd}
+.lc .g{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.meter{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:28px}
+.bar{height:16px;border-radius:99px;background:rgba(255,255,255,.08);position:relative;overflow:hidden;margin:18px 0 10px}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:99px}
+.bar .a{background:#5d86a8;width:61%}.bar .b{background:var(--o);width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1);opacity:.9}
+.meter .lab{display:flex;justify-content:space-between;font-size:13.5px;color:#a9bccd}
+.meter .lab b{color:#fff}
+.meter input[type=range]{width:100%;accent-color:var(--o);margin-top:22px}
+.meter .out{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.meter .out div{background:rgba(255,255,255,.05);border-radius:12px;padding:14px}
+.meter .out small{color:#a9bccd;font-size:12.5px;display:block}
+.meter .out b{font-size:26px;letter-spacing:-.02em}
+@media(max-width:900px){.lc .g{grid-template-columns:1fr}}
+/* rfq */
+.rfq .g{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;margin-top:40px}
+@media(max-width:900px){.rfq .g{grid-template-columns:1fr}}
+.form{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;gap:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:600 13.5px var(--f);color:#34495c;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--n);border-color:var(--n);color:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label.f{display:flex;flex-direction:column;gap:6px;font-size:12.5px;font-weight:600;color:var(--mute)}
+label.f input,label.f select,label.f textarea{font:500 15px var(--f);padding:11px 12px;border:1.5px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);width:100%}
+label.f textarea{min-height:84px;resize:vertical}
+label.f :focus{outline:none;border-color:var(--sea)}
+.k{font-size:12.5px;font-weight:600;color:var(--mute);margin-bottom:6px}
+.pack{background:var(--n);color:#fff;border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.pack h4{margin:0;font-size:18px}
+.pack .ref{font:600 13px var(--mono);color:var(--o)}
+.doc{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;background:rgba(255,255,255,.05);font-size:14px}
+.doc svg{flex:none;width:20px;height:20px}
+.doc span{margin-left:auto;font-size:12px;color:#8fd19e;font-weight:700}
+.doc.off{opacity:.45}.doc.off span{color:#a9bccd}
+.sla{font-size:13.5px;color:#a9bccd;border-top:1px solid rgba(255,255,255,.1);padding-top:14px}
+.sla b{color:#fff}
+/* case studies */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.case{border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.case .top{background:var(--n2);color:#fff;padding:20px;min-height:150px;position:relative;overflow:hidden}
+.case .top svg{position:absolute;right:-10px;bottom:-10px;width:170px;opacity:.9}
+.case .top small{color:var(--o);font-weight:700;letter-spacing:.12em;font-size:11.5px;text-transform:uppercase}
+.case .top h4{margin:6px 0 0;font-size:19px;max-width:15ch;line-height:1.2;position:relative}
+.case dl{margin:0;padding:18px 20px;display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:14px}
+.case dt{color:var(--mute);font-weight:600}.case dd{margin:0;color:var(--ink)}
+.tpl{font-size:12.5px;color:var(--mute);margin-top:12px}
+@media(max-width:900px){.cases{grid-template-columns:1fr}}
+/* hse */
+.hse{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.cert{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.cert svg{width:40px;height:40px}.cert b{color:var(--n)}.cert span{color:var(--mute);font-size:14px}
+@media(max-width:900px){.hse{grid-template-columns:1fr 1fr}}
+.fix{margin-top:36px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.fix .r{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.fix .r:first-child{border-top:0;background:#eaf0f5;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--n)}
+.fix .r>div{padding:14px 20px;font-size:14.5px}.fix .r>div:first-child{border-right:1px solid var(--line);color:#8a3a10}
+.fix .r:first-child>div:first-child{color:var(--n)}
+@media(max-width:640px){.fix .r{grid-template-columns:1fr}.fix .r>div:first-child{border-right:0;padding-bottom:2px}.fix .r>div:last-child{padding-top:4px}}
+.band{background:var(--o);border-radius:22px;padding:50px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:#1a0f00}
+.band h3{margin:0;font-size:clamp(26px,3.4vw,40px);letter-spacing:-.02em;line-height:1.05;max-width:20ch}
+.band .btn{background:var(--n);color:#fff}
+footer{background:var(--n);color:#8fa6ba;padding:56px 0 28px;margin-top:92px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:26px}
+footer h6{color:#fff;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 12px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer .base{border-top:1px solid rgba(255,255,255,.08);margin-top:36px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr 1fr}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);visibility:hidden;background:#000;color:#fff;padding:14px 18px;border-radius:12px;font-size:14px;max-width:min(560px,92vw);box-shadow:0 10px 40px rgba(0,0,0,.35);transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:50}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+/* print capability statement */
+.cap{display:none}
+@media print{body>*:not(.cap){display:none!important}.cap{display:block;padding:30px;font:13px/1.5 var(--f)}.cap h1{font-size:24px;margin:0}.cap h2{font-size:14px;margin:18px 0 6px;color:#d97f10;text-transform:uppercase;letter-spacing:.1em}}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="concept"><b>Website upgrade concept</b> prepared by <span>YSIDRA</span> for Batok Offshore · Not the live site · Forms on this page are a working demo</div>
+
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top"><i></i><span>BATOK<small>OFFSHORE</small></span></a>
+  <nav><a href="#services">Services</a><a href="#local">Local content</a><a href="#projects">Projects</a><a href="#hse">HSE &amp; quality</a><a href="#rfq">Tender desk</a></nav>
+  <a class="btn o" href="#rfq">Request a quote</a>
+</div></header>
+
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Indigenous marine &amp; offshore engineering</div>
+      <h1>Nigerian hands on <span>every hose, buoy and line.</span></h1>
+      <p>Single point mooring operations, marine hose maintenance, subsea and terminal support for upstream and downstream operators, delivered by one of Nigeria's pioneer offshore engineering firms.</p>
+      <div class="row"><a class="btn o" href="#rfq">Open the tender desk</a><a class="btn line" href="#services">Our services</a></div>
+    </div>
+    <svg class="art" viewBox="0 0 520 420" fill="none" aria-label="Illustration of a tanker moored to a single point mooring buoy with floating hoses">
+      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b4a73" stop-opacity=".0"/><stop offset="1" stop-color="#1b4a73" stop-opacity=".55"/></linearGradient>
+      <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3a5e"/><stop offset="1" stop-color="#06182a"/></linearGradient></defs>
+      <circle cx="400" cy="90" r="46" fill="#f39a2b" opacity=".9"/><circle cx="400" cy="90" r="70" fill="#f39a2b" opacity=".12"/>
+      
+      <!-- tanker -->
+      <g transform="translate(40,170)"><path d="M0 52 L240 52 L226 80 L18 80 Z" fill="#0f2f4c" stroke="#5b86ab" stroke-width="1.5"/><rect x="170" y="22" width="44" height="30" fill="#14395c" stroke="#5b86ab" stroke-width="1.5"/><rect x="182" y="8" width="20" height="14" fill="#14395c" stroke="#5b86ab" stroke-width="1.5"/><path d="M20 52v-10h140v10" stroke="#5b86ab" stroke-width="1.5"/><path d="M40 42v-8M70 42v-8M100 42v-8M130 42v-8" stroke="#5b86ab" stroke-width="1.5"/></g>
+      <!-- hawser + hose -->
+      <path d="M270 238 C320 236 350 240 380 246" stroke="#cbd9e5" stroke-width="2" stroke-dasharray="5 5"/>
+      <path d="M262 250 C300 262 330 258 360 256 C372 255 380 254 392 252" stroke="#f39a2b" stroke-width="5" stroke-linecap="round"/>
+      <!-- buoy -->
+      <g transform="translate(390,228)"><ellipse cx="22" cy="22" rx="30" ry="10" fill="#f39a2b"/><rect x="-8" y="4" width="60" height="18" fill="#f39a2b"/><ellipse cx="22" cy="4" rx="30" ry="10" fill="#ffb760"/><rect x="16" y="-26" width="12" height="26" fill="#e6edf3"/><circle cx="22" cy="-30" r="4" fill="#fff"/></g>
+      <!-- sea -->
+      <rect x="0" y="250" width="520" height="170" fill="url(#deep)"/>
+      <g stroke="#2b7bb0" stroke-width="1.4" opacity=".55"><path d="M0 262 Q30 256 60 262 T120 262 T180 262 T240 262 T300 262 T360 262 T420 262 T480 262 T540 262"/><path d="M0 282 Q30 276 60 282 T120 282 T180 282 T240 282 T300 282 T360 282 T420 282 T480 282 T540 282" opacity=".7"/></g>
+      <!-- chains + PLEM -->
+      <path d="M402 260 L372 400 M440 260 L470 400" stroke="#5b86ab" stroke-width="1.5" stroke-dasharray="3 4"/>
+      <path d="M420 262 C418 300 400 340 360 380 L230 380" stroke="#f39a2b" stroke-width="4" opacity=".75" fill="none"/>
+      <rect x="196" y="370" width="36" height="20" rx="2" fill="#12385a" stroke="#5b86ab"/>
+      <path d="M196 380 L0 380" stroke="#5b86ab" stroke-width="3"/>
+      <text x="200" y="406" fill="#7e9bb4" font-family="ui-monospace,Menlo,monospace" font-size="10">PLEM · seabed pipeline</text>
+      <text x="438" y="214" fill="#cbd9e5" font-family="ui-monospace,Menlo,monospace" font-size="10">SPM</text>
+    </svg>
+  </div>
+  <svg class="waves" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 60 C240 20 480 100 720 60 C960 20 1200 100 1440 60 L1440 120 L0 120Z" fill="#06182a"/></svg>
+</section>
+
+<div class="stats"><div class="wrap"><div class="g">
+  <div class="s"><b>70<em>%</em></b><small>Nigerian content target operators are moving to, from 61%</small></div>
+  <div class="s"><b>22</b><small>major offshore projects expected in Nigeria by 2030</small></div>
+  <div class="s"><b>3</b><small>service lines, from mooring to terminal</small></div>
+  <div class="s"><b>1</b><small>desk for every tender, quote and document</small></div>
+</div></div></div>
+
+<section id="services"><div class="wrap">
+  <div class="eyebrow">Services</div>
+  <h2 class="h2 reveal">Ten services, grouped so buyers find them fast</h2>
+  <p class="lede reveal">Your site lists ten services in one long column. Procurement teams search by job, so here they're three lines, each with its own page and its own quote form.</p>
+  <div class="svc">
+    <article class="sv reveal"><svg viewBox="0 0 54 54" fill="none" stroke="#06182a" stroke-width="2"><ellipse cx="27" cy="30" rx="16" ry="6" fill="#f39a2b" stroke="none"/><path d="M27 8v16M20 16h14"/><path d="M4 44q6-4 12 0t12 0 12 0 12 0"/></svg><h3>Marine &amp; Mooring</h3><ul><li>Single point mooring operations</li><li>Marine hose maintenance, installation and assembly</li><li>Hose connection and disconnection</li><li>Vessel procurement and inspection</li></ul><button data-svc="Marine & Mooring">Quote this service →</button></article>
+    <article class="sv reveal"><svg viewBox="0 0 54 54" fill="none" stroke="#06182a" stroke-width="2"><path d="M4 30h46M4 22h46"/><circle cx="27" cy="26" r="8" fill="#f39a2b" stroke="none"/><path d="M27 18V6M22 6h10"/></svg><h3>Pipeline &amp; Hot Tap</h3><ul><li>Hot tapping and line stopping</li><li>Pipeline repair and maintenance</li><li>Subsea and underwater support</li><li>Equipment for lease</li></ul><button data-svc="Pipeline & Hot Tap">Quote this service →</button></article>
+    <article class="sv reveal"><svg viewBox="0 0 54 54" fill="none" stroke="#06182a" stroke-width="2"><rect x="8" y="18" width="38" height="26"/><path d="M8 18l19-10 19 10"/><path d="M20 44V32h14v12" stroke="#f39a2b" stroke-width="3"/></svg><h3>Terminal, HSE &amp; Manpower</h3><ul><li>Oil and waste control</li><li>Marine maintenance at terminals</li><li>Technical manpower supply</li><li>HSE support on site</li></ul><button data-svc="Terminal, HSE & Manpower">Quote this service →</button></article>
+  </div>
+</div></section>
+
+<section class="lc" id="local"><div class="wrap g">
+  <div>
+    <div class="eyebrow">Nigerian content</div>
+    <h2 class="h2 reveal">Every contract to us counts toward 70%</h2>
+    <p class="lede reveal">Operators have to raise their Nigerian content from 61% to 70%. An indigenous contractor with proven offshore skills makes that target easier to hit. The site should say so in the operator's language, with a tool their contracts team will actually use.</p>
+  </div>
+  <div class="meter reveal" aria-live="polite">
+    <div class="lab"><span>Your campaign's Nigerian content</span><b id="lcpct">61%</b></div>
+    <div class="bar"><i class="a"></i><i class="b" id="lcb"></i></div>
+    <div class="lab"><span>Today 61%</span><span>Target 70%</span></div>
+    <label class="k" for="val" style="display:block;margin-top:20px">Contract value you could award to Batok (US$ millions)</label>
+    <input id="val" type="range" min="0" max="40" step="0.5" value="6" aria-label="Contract value in US dollars, millions">
+    <label class="k" for="tot" style="display:block;margin-top:10px">Total campaign spend (US$ millions)</label>
+    <input id="tot" type="range" min="20" max="400" step="5" value="120" aria-label="Total campaign spend in US dollars, millions">
+    <div class="out"><div><small>Contract to Batok</small><b id="o1">$6.0m</b></div><div><small>Nigerian content after</small><b id="o2">66.0%</b></div></div>
+    <p style="font-size:12px;color:#8fa6ba;margin:14px 0 0">Illustration: assumes the contract value counts fully as Nigerian content. Real figures follow NCDMB rules for each scope.</p>
+  </div>
+</div></section>
+
+<section class="rfq" id="rfq"><div class="wrap">
+  <div class="eyebrow">Tender desk</div>
+  <h2 class="h2 reveal">Request a quote. Get the bid pack with it.</h2>
+  <p class="lede reveal">Operators ask for the same documents on every tender. The tender desk takes the scope, gives it a reference, and puts the right certificates together automatically, so your team answers in hours, not days.</p>
+  <div class="g">
+    <form class="form" id="form" onsubmit="return false">
+      <div><div class="k">Service line</div><div class="chips" id="chips">
+        <button type="button" aria-pressed="true">Marine &amp; Mooring</button><button type="button" aria-pressed="false">Pipeline &amp; Hot Tap</button><button type="button" aria-pressed="false">Terminal, HSE &amp; Manpower</button></div></div>
+      <div class="row2">
+        <label class="f">Operator / company<input id="co" placeholder="Company name" autocomplete="organization"></label>
+        <label class="f">Location<select id="loc"><option>Offshore terminal / SPM</option><option>Nearshore / swamp</option><option>Onshore terminal</option><option>Shipyard / jetty</option></select></label>
+      </div>
+      <div class="row2">
+        <label class="f">Mobilisation window<select id="win"><option>Within 2 weeks</option><option>December – January</option><option>February – March</option><option>Planning for later in 2027</option></select></label>
+        <label class="f">Tender type<select id="tt"><option>Request for quote</option><option>Expression of interest</option><option>Full tender (ITT)</option><option>Emergency call-out</option></select></label>
+      </div>
+      <label class="f">Scope in a few lines<textarea id="sc" placeholder="E.g. Annual change-out of floating hose strings at SPM, 2 × 12-inch strings, diver support required."></textarea></label>
+      <label class="f">Contact email<input id="em" type="email" placeholder="name@company.com" autocomplete="email"></label>
+      <button class="btn o" id="go" type="button" style="justify-self:start">Submit to tender desk</button>
+    </form>
+    <aside class="pack" aria-live="polite">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><h4>Bid pack</h4><span class="ref" id="ref">Draft</span></div>
+      <div id="docs"></div>
+      <div class="sla" id="sla">Pick a service line and the documents operators usually ask for appear here.</div>
+      <button class="btn line" id="cap" type="button" style="align-self:flex-start">Print capability statement</button>
+    </aside>
+  </div>
+</div></section>
+
+<section id="projects" style="padding-top:0"><div class="wrap">
+  <div class="eyebrow">Projects</div>
+  <h2 class="h2 reveal">Case studies an engineer can check</h2>
+  <p class="lede reveal">Logos alone don't win offshore work. Each project gets a one-page story with scope, location, crew, duration and safety record, plus site photos from your team.</p>
+  <div class="cases">
+    <article class="case reveal"><div class="top"><small>Marine &amp; Mooring</small><h4>SPM hose string change-out</h4><svg viewBox="0 0 170 100" fill="none"><path d="M0 70 Q40 62 80 70 T170 70" stroke="#2b7bb0"/><ellipse cx="120" cy="64" rx="22" ry="7" fill="#f39a2b"/><path d="M10 74 C50 84 80 76 100 68" stroke="#f39a2b" stroke-width="4"/></svg></div><dl><dt>Scope</dt><dd>Floating and subsea hose replacement</dd><dt>Where</dt><dd>Offshore terminal</dd><dt>Crew</dt><dd>Divers, riggers, marine supervisor</dd><dt>Safety</dt><dd>Recorded LTI-free days</dd></dl></article>
+    <article class="case reveal"><div class="top"><small>Pipeline &amp; Hot Tap</small><h4>Live line hot tap without shutdown</h4><svg viewBox="0 0 170 100" fill="none"><path d="M0 60h170M0 76h170" stroke="#2b7bb0" stroke-width="2"/><circle cx="110" cy="68" r="14" fill="#f39a2b"/><path d="M110 54V20" stroke="#cbd9e5" stroke-width="2"/></svg></div><dl><dt>Scope</dt><dd>Branch connection on live line</dd><dt>Where</dt><dd>Onshore terminal</dd><dt>Result</dt><dd>Production kept running</dd><dt>Safety</dt><dd>Permit-to-work record</dd></dl></article>
+    <article class="case reveal"><div class="top"><small>Terminal &amp; HSE</small><h4>Oil spill and waste control</h4><svg viewBox="0 0 170 100" fill="none"><path d="M0 70 Q40 62 80 70 T170 70" stroke="#2b7bb0"/><path d="M40 66 Q90 40 140 66" stroke="#f39a2b" stroke-width="5" stroke-dasharray="2 6" stroke-linecap="round"/></svg></div><dl><dt>Scope</dt><dd>Containment boom and recovery</dd><dt>Where</dt><dd>Terminal waters</dd><dt>Response</dt><dd>Mobilisation time logged</dd><dt>Safety</dt><dd>Waste manifests on file</dd></dl></article>
+  </div>
+  <p class="tpl">These three are the template. We fill them with your real jobs, figures and site photos once your team shares them.</p>
+</div></section>
+
+<section id="hse" style="padding-top:0"><div class="wrap">
+  <div class="eyebrow">HSE &amp; quality</div>
+  <h2 class="h2 reveal">Certificates, not percentage bars</h2>
+  <p class="lede reveal">“Health and Safety 99%” doesn't mean anything to a contracts engineer. Show the certificate, the expiry date and the safety record instead.</p>
+  <div class="hse">
+    <div class="cert reveal"><svg viewBox="0 0 40 40" fill="none" stroke="#06182a" stroke-width="2"><circle cx="20" cy="16" r="10"/><path d="M14 25l-3 11 9-4 9 4-3-11" stroke="#f39a2b"/></svg><b>ISO 9001:2015</b><span>Certificate shown with its number and expiry date</span></div>
+    <div class="cert reveal"><svg viewBox="0 0 40 40" fill="none" stroke="#06182a" stroke-width="2"><rect x="7" y="5" width="26" height="30" rx="2"/><path d="M13 14h14M13 20h14M13 26h8" stroke="#f39a2b"/></svg><b>NCDMB &amp; NUPRC</b><span>Registration and permits, always current</span></div>
+    <div class="cert reveal"><svg viewBox="0 0 40 40" fill="none" stroke="#06182a" stroke-width="2"><path d="M20 4l13 5v10c0 9-6 15-13 17C13 34 7 28 7 19V9z"/><path d="M14 20l4 4 8-9" stroke="#f39a2b"/></svg><b>Safety record</b><span>LTI-free days and man-hours, updated monthly</span></div>
+    <div class="cert reveal"><svg viewBox="0 0 40 40" fill="none" stroke="#06182a" stroke-width="2"><circle cx="20" cy="20" r="15"/><path d="M20 11v9l6 4" stroke="#f39a2b"/></svg><b>Response time</b><span>Call-out to mobilisation, measured per job</span></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="eyebrow">What the upgrade delivers</div>
+  <h2 class="h2 reveal">From batokoffshore.com today to this</h2>
+  <div class="fix reveal">
+    <div class="r"><div>Today</div><div>After the YSIDRA upgrade</div></div>
+    <div class="r"><div>“100+ Projects done!” and “30+ Completed Project” on the same page</div><div>One verified figure</div></div>
+    <div class="r"><div>Operator logos with no case studies</div><div>One-page case studies with scope, location, crew and safety record</div></div>
+    <div class="r"><div>ISO 9001:2015 claimed but not shown; HSE shown as % bars</div><div>Certificate badges, permits and a monthly safety record</div></div>
+    <div class="r"><div>Company profile and quality policy as 2018–2021 PDFs</div><div>Live pages, plus a capability statement that prints on demand</div></div>
+    <div class="r"><div>Generic quote button</div><div>A tender desk with references and auto-built bid packs</div></div>
+    <div class="r"><div>© 2020, last blog post August 2018, Google+ link</div><div>A monthly field note, current links, a footer year that updates itself</div></div>
+    <div class="r"><div>“Slide 1aa”, “We offers”, two versions of the address</div><div>Clean copy and one address with a map pin</div></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="band"><h3>Built for the next 22 offshore projects.</h3><a class="btn" href="#rfq">Open the tender desk</a></div></div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#top" style="color:#fff"><i></i><span>BATOK<small>OFFSHORE</small></span></a><p style="max-width:34ch;margin-top:14px">Indigenous marine and offshore engineering for upstream and downstream operators.</p></div>
+    <div><h6>Services</h6><ul><li>Marine &amp; Mooring</li><li>Pipeline &amp; Hot Tap</li><li>Terminal, HSE &amp; Manpower</li></ul></div>
+    <div><h6>Company</h6><ul><li>About</li><li>Projects</li><li>HSE &amp; quality</li><li>Careers</li></ul></div>
+    <div><h6>Work with us</h6><ul><li>Tender desk</li><li>Equipment for lease</li><li>Capability statement</li></ul></div>
+  </div>
+  <div class="base"><span>© <span id="yr"></span> Batok Offshore. Concept for discussion.</span><span>Designed and built by YSIDRA · Strategy • Design • Books</span></div>
+</div></footer>
+
+<div class="cap" id="capdoc"></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const $=s=>document.querySelector(s);$('#yr').textContent=new Date().getFullYear();
+// local content
+function lc(){const v=+$('#val').value,t=+$('#tot').value;const now=.61*t;const after=Math.min(100,(now+v*(1-.61))/t*100);
+$('#o1').textContent='$'+v.toFixed(1)+'m';$('#o2').textContent=after.toFixed(1)+'%';$('#lcpct').textContent=after.toFixed(1)+'%';$('#lcb').style.width=after+'%'}
+$('#val').oninput=lc;$('#tot').oninput=lc;
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){lc();o.disconnect()}}).observe($('.meter'));
+// tender desk
+const DOCS={
+ 'Marine & Mooring':['ISO 9001:2015 certificate','NCDMB NOGICJQS registration','HSE plan: marine operations','Diver and rigger certifications','Marine hose handling procedure','Insurance: P&I and workmen\'s comp'],
+ 'Pipeline & Hot Tap':['ISO 9001:2015 certificate','NCDMB NOGICJQS registration','Hot tap method statement','Welder and NDT certifications','Permit-to-work procedure','Equipment calibration records'],
+ 'Terminal, HSE & Manpower':['ISO 9001:2015 certificate','NCDMB NOGICJQS registration','Oil spill response plan','Waste management permits','Manpower CV pack','Insurance: public liability']};
+const OFF={'Emergency call-out':[3,5]};
+let svc='Marine & Mooring',n=2026113;
+function pack(ref){
+  const tt=$('#tt').value;const list=DOCS[svc];
+  $('#docs').innerHTML=list.map((d,i)=>`<div class="doc ${ref&&tt==='Emergency call-out'&&i>3?'off':''}"><svg viewBox="0 0 20 20" fill="none" stroke="#f39a2b" stroke-width="1.6"><path d="M5 2h7l4 4v12H5z"/><path d="M12 2v4h4"/></svg>${d}<span>${ref?(tt==='Emergency call-out'&&i>3?'after award':'attached'):'ready'}</span></div>`).join('');
+  const sla={'Request for quote':'Quote within <b>48 hours</b>','Expression of interest':'EOI pack within <b>24 hours</b>','Full tender (ITT)':'Clarifications within <b>3 working days</b>','Emergency call-out':'Call back within <b>1 hour</b>, crew mobilised same day where possible'}[tt];
+  $('#sla').innerHTML=ref?`${sla}. Owner: <b>${svc==='Marine & Mooring'?'Marine operations lead':svc==='Pipeline & Hot Tap'?'Pipeline engineering lead':'Terminal & HSE lead'}</b>. Window: <b>${$('#win').value}</b>.`:'These documents are pulled from the company vault and attached to the reference when you submit.';
+}
+document.querySelectorAll('#chips button').forEach(b=>b.onclick=()=>{svc=b.textContent.replace('&amp;','&');document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));pack()});
+document.querySelectorAll('[data-svc]').forEach(b=>b.onclick=()=>{const t=[...document.querySelectorAll('#chips button')].find(x=>x.textContent===b.dataset.svc);t&&t.click();$('#rfq').scrollIntoView({behavior:'smooth'})});
+$('#tt').onchange=()=>pack();
+$('#go').onclick=()=>{const ref='BTK-RFQ-'+(++n);$('#ref').textContent=ref;pack(ref);const co=$('#co').value.trim()||'Your company';
+ const t=$('#toast');t.innerHTML=`<b>${ref} logged for ${co}.</b> In the live site the owner gets an alert and the bid pack goes out by email with the reference.`;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),6000)};
+// capability statement
+$('#cap').onclick=()=>{$('#capdoc').innerHTML=`<h1>Batok Offshore · Capability statement</h1><p>Indigenous marine and offshore engineering for upstream and downstream operators.</p><h2>Service lines</h2>${Object.keys(DOCS).map(k=>`<p><b>${k}</b></p>`).join('')}<h2>Quality and compliance</h2><p>${DOCS[svc].join(' · ')}</p><h2>Contact</h2><p>Tender desk · ${$('#ref').textContent}</p><p style="color:#888;font-size:11px">Concept by YSIDRA. Generated ${new Date().toDateString()}.</p>`;window.print()};
+pack();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+</script>
+</body>
+</html>

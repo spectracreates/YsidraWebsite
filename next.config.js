@@ -10,6 +10,10 @@ module.exports = {
       { source: "/og.jpg", headers: [{ key: "Cache-Control", value: "public, max-age=86400" }] },
     ];
   },
+  async rewrites() {
+    // Client website concepts: clean, shareable links.
+    return ["vitapur", "batok", "mainstreet"].map((s) => ({ source: `/concepts/${s}`, destination: `/concepts/${s}/index.html` }));
+  },
   async redirects() {
     return [
       { source: "/p/our-portfolio.html", destination: "/gallery", permanent: true },
