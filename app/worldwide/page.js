@@ -30,7 +30,7 @@ export default function Worldwide() {
   const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
   return (
     <>
-      <PageHero title="Made in Lagos. Made for the world." crumbs={[[null, "Worldwide"]]} image="vp-wall-cal-2"
+      <PageHero title="Made in Lagos. Made for the world." crumbs={[[null, "Worldwide"]]} image="vp-wall-a"
         lede="Wherever your teams, clients and guests are, we work like we are next door: strategy and design on a call, prototypes by courier, finished work at your door.">
         <div className="btn-row" style={{ marginTop: 28 }}><Link href="/quote" className="btn btn-o">Brief us</Link><a href={`https://wa.me/${site.whatsapp}`} className="btn btn-ghost">WhatsApp us</a></div>
       </PageHero>

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Pic from "@/components/Pic";
 import { PageHero, CtaBand } from "@/components/Blocks";
 import { work } from "@/lib/content";
+import CaseStudy from "@/components/CaseStudy";
 
 export function generateStaticParams() {
   return work.map((w) => ({ slug: w.slug }));
@@ -10,7 +11,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const w = work.find((x) => x.slug === params.slug);
   if (!w) return {};
-  return { title: `${w.client}: ${w.title}`, description: w.text, alternates: { canonical: `/work/${w.slug}` } };
+  return { title: `${w.client}: ${w.title}`, description: w.text, openGraph: { images: [`/img/w/${w.images[0]}-1280.webp`] }, alternates: { canonical: `/work/${w.slug}` } };
 }
 
 export default function Project({ params }) {
@@ -18,6 +19,7 @@ export default function Project({ params }) {
   if (i < 0) notFound();
   const w = work[i];
   const nxt = work[(i + 1) % work.length];
+  if (w.story) return <CaseStudy w={w} next={nxt} />;
   return (
     <>
       <PageHero title={w.title} crumbs={[["/work", "Our work"], [null, w.client]]} lede={w.text} image={w.images[0]}>

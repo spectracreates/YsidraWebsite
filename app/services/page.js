@@ -24,7 +24,7 @@ const DESIGN = [
 export default function Services() {
   return (
     <>
-      <PageHero title="Strategy and design for brands going further" crumbs={[[null, "Strategy & Design"]]} image="vp-wall-cal"
+      <PageHero title="Strategy and design for brands going further" crumbs={[[null, "Strategy & Design"]]} image="vp-desk-b"
         lede="Strategy finds the position. Design gives it a face. Our books carry it into boardrooms and homes. One studio in Lagos, working with organisations wherever they are.">
         <div className="btn-row" style={{ marginTop: 28 }}><Link href="/quote" className="btn btn-o">Request an audit</Link><Link href="/work" className="btn btn-ghost">See the work</Link></div>
       </PageHero>
@@ -53,7 +53,7 @@ export default function Services() {
             </div>
             <div className="btn-row" style={{ marginTop: 30 }}><Link href="/work/vitafoam-vitapur" className="btn btn-n">Case study: Vitafoam / Vitapur</Link></div>
           </div>
-          <figure className="bound" data-reveal style={{ margin: 0 }}><Pic name="vp-wall-cal-p" alt="Vitapur 2027 wall calendar designed by YSIDRA" sizes="(max-width: 760px) 100vw, 50vw" style={{ borderRadius: 8, width: "100%" }} /></figure>
+          <figure className="bound" data-reveal style={{ margin: 0 }}><Pic name="vp-nb-green" alt="Vitapur notebook with an architectural insulation cutaway, designed by YSIDRA" sizes="(max-width: 760px) 100vw, 50vw" style={{ borderRadius: 8, width: "100%" }} /></figure>
         </div>
       </section>
 
