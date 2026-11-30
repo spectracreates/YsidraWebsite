@@ -4,401 +4,349 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vitapur website concept by YSIDRA</title>
+<title>Vitapur Nigeria · Website redesign by YSIDRA</title>
 <style>
-:root{
-  --g:#0f5132;--g2:#0a3a24;--g3:#e8f1ec;--o:#ef7d22;--o2:#c9620f;
-  --ink:#14201a;--mute:#5b6b62;--line:#dfe7e2;--paper:#fbfaf6;
-  --r:14px;--sh:0 1px 2px rgba(0,0,0,.05),0 10px 30px rgba(15,81,50,.08);
-  --f:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font:16px/1.6 var(--f);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-.concept{background:#111;color:#cfcfcf;font-size:12.5px;text-align:center;padding:7px 12px;letter-spacing:.02em}
-.concept b{color:#fff}
-.concept span{color:var(--o)}
-/* nav */
-header.nav{position:sticky;top:0;z-index:20;background:rgba(251,250,246,.9);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:28px;height:68px}
-.logo{display:inline-flex;align-items:center;background:var(--g);color:#fff;font-weight:800;letter-spacing:.04em;padding:6px 16px;border-radius:999px;font-size:15px;text-decoration:none;box-shadow:inset 0 -3px 0 var(--o)}
-.nav nav{display:flex;gap:22px;font-size:14.5px;font-weight:500}
-.nav nav a{text-decoration:none;color:#33433a}
-.nav nav a:hover{color:var(--g)}
-.nav .cta{margin-left:auto}
-.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:600 15px var(--f);padding:12px 20px;border-radius:999px;text-decoration:none;transition:transform .15s,background .2s}
+:root{--g:#0c4a2e;--g2:#06301d;--gl:#e9f1ec;--o:#ee7a1f;--o2:#c9600c;--ink:#101a14;--mute:#58665d;--line:#dde5df;--bg:#fafaf7;--f:"Inter","Helvetica Neue",Arial,system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 var(--f);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 24px}
+.cbar{background:#0b0b0b;color:#aaa;font-size:12px;padding:6px 12px;text-align:center}.cbar b{color:#fff}.cbar i{font-style:normal;color:var(--o)}
+/* header */
+.top{background:var(--g2);color:#bcd0c4;font-size:13px}.top .w{display:flex;gap:22px;height:36px;align-items:center}.top .w span:last-child{margin-left:auto}
+header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:34px;height:74px}
+.logo img{height:38px;width:auto}
+.logo .fb{display:none;font-weight:800;color:#fff;background:var(--g);padding:6px 14px;border-radius:99px}
+nav.main{display:flex;gap:4px;font-size:14.5px;font-weight:500}
+nav.main a{text-decoration:none;padding:8px 12px;border-radius:8px;color:#2c3a31}
+nav.main a:hover,nav.main a.on{background:var(--gl);color:var(--g)}
+.hbtn{margin-left:auto;display:flex;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:600 15px var(--f);padding:12px 20px;border-radius:8px;text-decoration:none;transition:background .2s,transform .12s;white-space:nowrap}
 .btn:active{transform:scale(.97)}
-.btn.o{background:var(--o);color:#fff}.btn.o:hover{background:var(--o2)}
-.btn.g{background:var(--g);color:#fff}.btn.g:hover{background:var(--g2)}
-.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
-@media(max-width:900px){.nav nav{display:none}}
+.bo{background:var(--o);color:#fff}.bo:hover{background:var(--o2)}
+.bg{background:var(--g);color:#fff}.bg:hover{background:var(--g2)}
+.bl{background:#fff;color:var(--g);box-shadow:inset 0 0 0 1.5px var(--g)}
+.bw{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.burger{display:none;margin-left:auto;background:none;border:0;padding:8px;cursor:pointer}
+@media(max-width:1000px){nav.main,.hbtn .bl{display:none}.burger{display:block}.hbtn{margin-left:0}.top .w span:not(:first-child){display:none}}
+.drawer{display:none;position:fixed;inset:110px 0 0 0;background:#fff;z-index:29;padding:16px 24px;overflow:auto}
+.drawer.on{display:block}.drawer a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:18px;font-weight:600}
+/* common */
+section{padding:88px 0}
+.k{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--o)}
+h1,h2,h3{letter-spacing:-.02em;margin:0}
+.h2{font-size:clamp(30px,3.8vw,46px);line-height:1.06;color:var(--g2);margin:10px 0 14px}
+.lead{font-size:18px;color:var(--mute);max-width:60ch;margin:0}
+.crumb{font-size:13px;color:#9db6a8}.crumb a{text-decoration:none}
+.ph{background:#dfe8e2 center/cover no-repeat;position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
 /* hero */
-.hero{position:relative;color:#fff;overflow:hidden;background:var(--g2)}
-.hero .bg{position:absolute;inset:0;background:url(/concepts/vitapur/img/vp-concept-2.jpg) right center/cover}
-.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,40,25,.96) 0%,rgba(7,40,25,.82) 38%,rgba(7,40,25,.15) 75%)}
-.hero .wrap{position:relative;padding:96px 22px 120px;display:grid;grid-template-columns:minmax(0,640px);}
-.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--o)}
-.hero h1{font-size:clamp(40px,6.2vw,76px);line-height:1.0;letter-spacing:-.03em;margin:14px 0 20px;font-weight:800}
-.hero h1 em{font-style:normal;color:var(--o)}
-.hero p{font-size:clamp(17px,1.6vw,19px);color:#d9e7df;max-width:52ch;margin:0 0 30px}
+.hero{position:relative;min-height:640px;display:flex;align-items:flex-end;color:#fff;background:var(--g2)}
+.hero .bgi{position:absolute;inset:0}
+.hero .bgi img{width:100%;height:100%;object-fit:cover}
+.hero .bgi:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,30,17,.94) 8%,rgba(4,30,17,.55) 55%,rgba(4,30,17,.25))}
+.hero .w{position:relative;padding-bottom:70px;padding-top:120px;width:100%}
+.hero h1{font-size:clamp(42px,6.4vw,84px);line-height:.98;max-width:13ch;letter-spacing:-.035em}
+.hero p{font-size:19px;color:#d3e2d9;max-width:54ch;margin:22px 0 30px}
 .hero .row{display:flex;gap:12px;flex-wrap:wrap}
-@media(max-width:700px){.hero .bg{background-position:70% center}.hero .bg:after{background:linear-gradient(180deg,rgba(7,40,25,.78) 0%,rgba(7,40,25,.9) 60%,rgba(7,40,25,.97) 100%)}.hero .wrap{padding:64px 22px 100px}}
-.trust{position:relative;margin-top:-54px;z-index:2}
-.trust .card{background:#fff;border-radius:var(--r);box-shadow:var(--sh);display:grid;grid-template-columns:repeat(4,1fr)}
-.trust .t{padding:22px 24px;border-left:1px solid var(--line)}
-.trust .t:first-child{border-left:0}
-.trust b{display:block;font-size:15px;color:var(--g)}
-.trust small{color:var(--mute);font-size:13.5px}
-@media(max-width:820px){.trust .card{grid-template-columns:1fr 1fr}.trust .t:nth-child(3){border-left:0}.trust .t{border-top:1px solid var(--line)}.trust .t:nth-child(-n+2){border-top:0}}
-section{padding:96px 0}
-.h2{font-size:clamp(30px,4vw,48px);line-height:1.05;letter-spacing:-.025em;margin:10px 0 14px;font-weight:800;color:var(--g2)}
-.lede{color:var(--mute);max-width:60ch;font-size:17.5px;margin:0}
-/* products */
-.prod{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-.p{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
-.p:hover{transform:translateY(-3px);box-shadow:var(--sh)}
-.p .im{aspect-ratio:16/10;background:var(--g3);overflow:hidden;position:relative}
-.p .im img{width:100%;height:100%;object-fit:cover}
-.p .im svg{position:absolute;inset:0;margin:auto;width:62%;height:62%}
-.p .b{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
-.p h3{margin:0;font-size:19px;color:var(--g2)}
-.p p{margin:0;color:var(--mute);font-size:14.5px}
-.p .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
-.tag{font-size:12px;font-weight:600;color:var(--g);background:var(--g3);border-radius:999px;padding:4px 10px}
-.p button{margin-top:10px;align-self:flex-start;background:none;border:0;color:var(--o2);font:700 14px var(--f);cursor:pointer;padding:0}
-@media(max-width:900px){.prod{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.prod{grid-template-columns:1fr}}
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:26px 22px;border-left:1px solid var(--line)}.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font-size:30px;letter-spacing:-.03em;color:var(--g)}.facts span{font-size:14px;color:var(--mute)}
+@media(max-width:800px){.facts .w{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-left:0;padding-left:0}.facts div{border-top:1px solid var(--line)}}
+/* product grid */
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.pc{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+.pc:hover{box-shadow:0 18px 40px rgba(6,48,29,.12);transform:translateY(-3px)}
+.pc .ph{aspect-ratio:4/3}
+.pc .b{padding:20px 22px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc h3{font-size:20px;color:var(--g2)}.pc p{margin:0;color:var(--mute);font-size:14.5px}
+.pc .more{margin-top:auto;padding-top:10px;font-weight:700;font-size:14px;color:var(--o2)}
+@media(max-width:900px){.pg{grid-template-columns:1fr 1fr}}@media(max-width:560px){.pg{grid-template-columns:1fr}}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split .ph{aspect-ratio:5/4;border-radius:16px}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:30px}}
+.ticks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;font-size:16px}.ticks li:before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--o) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10l3 3 7-7' stroke='white' stroke-width='2' fill='none'/%3E%3C/svg%3E")}
+/* sectors */
+.sec{background:var(--g2);color:#fff}
+.sec .h2{color:#fff}.sec .lead{color:#a9c2b4}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.1);margin-top:44px;border-radius:14px;overflow:hidden}
+.sg div{background:var(--g2);padding:28px 24px}
+.sg b{font-size:18px;display:block;margin-bottom:6px}.sg span{font-size:14.5px;color:#a9c2b4}
+@media(max-width:900px){.sg{grid-template-columns:1fr 1fr}}
+/* logos */
+.logos{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.logos .tr{display:flex;gap:56px;align-items:center;width:max-content;animation:mq 40s linear infinite}
+.logos img{height:46px;width:auto;filter:grayscale(1);opacity:.75;transition:.2s}.logos img:hover{filter:none;opacity:1}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.logos .tr{animation:none;flex-wrap:wrap}}
+/* page hero */
+.phero{background:var(--g2);color:#fff;padding:70px 0 60px}
+.phero h1{font-size:clamp(36px,5vw,62px);line-height:1.02;max-width:18ch;margin-top:12px}
+.phero p{color:#b6cdbf;font-size:18px;max-width:60ch;margin:16px 0 0}
+/* product page */
+.pp{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.pp .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.pp .gal .ph{border-radius:10px;aspect-ratio:1;cursor:zoom-in}
+.pp .gal .ph:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.spec{width:100%;border-collapse:collapse;margin:22px 0;font-size:15px}
+.spec th,.spec td{text-align:left;padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.spec th{width:42%;color:var(--mute);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.tag{background:var(--gl);color:var(--g);border-radius:99px;padding:5px 12px;font-size:13px;font-weight:600}
+.qbox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;position:sticky;top:96px}
+@media(max-width:900px){.pp{grid-template-columns:1fr}.qbox{position:static}}
 /* estimator */
-.est{background:var(--g2);color:#fff;position:relative;overflow:hidden}
-.est:before{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(239,125,34,.35),transparent 65%)}
-.est .h2{color:#fff}
-.est .lede{color:#b9d0c3}
-.grid2{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;margin-top:40px;position:relative}
-@media(max-width:900px){.grid2{grid-template-columns:1fr}}
-.panel{background:#fff;color:var(--ink);border-radius:18px;padding:26px;box-shadow:0 20px 60px rgba(0,0,0,.25)}
-.types{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:20px}
-.types button{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:12px 6px;font:600 12.5px var(--f);color:#33433a;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;transition:.2s}
-.types button svg{width:26px;height:26px;stroke:currentColor}
-.types button[aria-pressed=true]{border-color:var(--g);background:var(--g3);color:var(--g)}
-@media(max-width:560px){.types{grid-template-columns:repeat(3,1fr)}}
-.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.fields .full{grid-column:1/-1}
+.est{display:grid;grid-template-columns:1.05fr .95fr;gap:24px}
+@media(max-width:900px){.est{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.types{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px}
+.types button{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:11px 8px;font:600 13.5px var(--f);color:#2c3a31;cursor:pointer;text-align:left}
+.types button[aria-pressed=true]{border-color:var(--g);background:var(--gl);color:var(--g)}
+.fl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.fl .full{grid-column:1/-1}
+@media(max-width:560px){.types{grid-template-columns:1fr 1fr}.fl{grid-template-columns:1fr 1fr}}
 label.f{display:flex;flex-direction:column;gap:6px;font-size:12.5px;font-weight:600;color:var(--mute)}
-label.f input,label.f select{font:500 15.5px var(--f);padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
-label.f input:focus,label.f select:focus{outline:none;border-color:var(--g)}
-.seg{display:flex;background:var(--g3);border-radius:10px;padding:4px;gap:4px}
-.seg button{flex:1;border:0;background:none;padding:9px 6px;border-radius:7px;font:600 13px var(--f);color:var(--g);cursor:pointer}
-.seg button[aria-pressed=true]{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.1)}
-.result{background:linear-gradient(160deg,#123d29,#0a2c1c);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:18px}
-.result .big{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.kpi{background:rgba(255,255,255,.06);border-radius:12px;padding:16px}
-.kpi small{display:block;color:#9fbcae;font-size:12.5px;font-weight:600}
-.kpi b{font-size:30px;letter-spacing:-.02em;font-weight:800}
-.kpi b span{font-size:15px;font-weight:600;color:#9fbcae;margin-left:4px}
-.spec{list-style:none;margin:0;padding:0;font-size:14.5px;color:#d8e6de}
-.spec li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.12)}
-.spec li b{color:#fff;text-align:right}
-.note{font-size:12.5px;color:#8fb09f}
-.ref{font:600 12.5px ui-monospace,Menlo,monospace;color:var(--o)}
-/* workflow */
-.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;counter-reset:s}
-.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;position:relative}
-.step:before{counter-increment:s;content:"0" counter(s);font-weight:800;color:var(--o);font-size:14px;letter-spacing:.08em}
-.step h4{margin:8px 0 6px;font-size:17px;color:var(--g2)}
-.step p{margin:0;color:var(--mute);font-size:14.5px}
-@media(max-width:900px){.flow{grid-template-columns:1fr 1fr}}
-.board{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--sh);overflow-x:auto}
-.board .cols{display:grid;grid-template-columns:repeat(4,minmax(220px,1fr));gap:14px}
-.col h5{margin:4px 4px 10px;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}
-.lead{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 13px;margin-bottom:10px;font-size:13.5px}
-.lead b{display:block;color:var(--g2);font-size:14px}
-.lead .m{display:flex;justify-content:space-between;color:var(--mute);font-size:12px;margin-top:6px}
-.lead.new{border-color:var(--o);box-shadow:0 0 0 3px rgba(239,125,34,.15);animation:pop .5s}
-@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:none;opacity:1}}
-.demo{font-size:11.5px;color:var(--mute);text-align:right;margin-top:8px}
-/* proof */
-.proof{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:240px 240px;gap:14px;margin-top:40px}
-.proof figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative}
-.proof figure:first-child{grid-row:span 2}
-.proof img{width:100%;height:100%;object-fit:cover}
-.proof figcaption{position:absolute;left:12px;bottom:12px;background:rgba(10,44,28,.82);color:#fff;font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;backdrop-filter:blur(6px)}
-@media(max-width:800px){.proof{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}.proof figure:first-child{grid-column:span 2;grid-row:auto}}
-/* sustain */
-.sus{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.sus .badge{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--line)}
-.sus .badge svg{flex:none;width:42px;height:42px}
-.sus .badge b{display:block;color:var(--g2)}
-.sus .badge span{color:var(--mute);font-size:14.5px}
-@media(max-width:860px){.sus{grid-template-columns:1fr}}
-/* fixes */
-.fix{margin-top:36px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
-.fix .r{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
-.fix .r:first-child{border-top:0;background:var(--g3);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--g)}
-.fix .r>div{padding:15px 20px;font-size:14.5px}
-.fix .r>div:first-child{color:#7a3b12;border-right:1px solid var(--line)}
-.fix .r:first-child>div:first-child{color:var(--g)}
-@media(max-width:640px){.fix .r{grid-template-columns:1fr}.fix .r>div:first-child{border-right:0;padding-bottom:4px}.fix .r>div:last-child{padding-top:4px}}
-/* cta */
-.cta-band{background:var(--o);color:#fff;border-radius:24px;padding:54px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.cta-band h3{font-size:clamp(26px,3.4vw,40px);line-height:1.05;margin:0;letter-spacing:-.02em;max-width:18ch}
-footer{background:var(--g2);color:#a9c3b6;padding:56px 0 30px;margin-top:96px;font-size:14px}
-footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}
-footer h6{color:#fff;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-footer .base{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px}
-@media(max-width:760px){footer .cols{grid-template-columns:1fr 1fr}}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:#111;color:#fff;padding:14px 18px;border-radius:12px;font-size:14px;max-width:min(560px,92vw);box-shadow:0 10px 40px rgba(0,0,0,.3);transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:50}
-.toast{visibility:hidden}.toast.on{transform:translate(-50%,0);visibility:visible}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
-.reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+label.f input,label.f select,label.f textarea{font:500 15.5px var(--f);padding:11px 12px;border:1.5px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);width:100%}
+label.f :focus{outline:none;border-color:var(--g)}
+.seg{display:flex;background:var(--gl);border-radius:10px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:none;padding:9px 4px;border-radius:7px;font:600 13px var(--f);color:var(--g);cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.res{background:var(--g2);color:#fff;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:16px}
+.res .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.res .kp{background:rgba(255,255,255,.07);border-radius:12px;padding:16px}
+.res small{display:block;color:#9fbcae;font-size:12.5px;font-weight:600}.res .kp b{font-size:30px;letter-spacing:-.02em}
+.res ul{list-style:none;margin:0;padding:0;font-size:14.5px}.res li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.14)}.res li b{text-align:right}
+.res .n{font-size:12.5px;color:#9fbcae;margin:0}
+/* desk */
+.board{display:grid;grid-template-columns:repeat(4,minmax(230px,1fr));gap:14px;overflow-x:auto;padding-bottom:6px}
+.col{background:#f1f4f2;border-radius:12px;padding:12px}
+.col h5{margin:2px 4px 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}
+.lc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px;font-size:13.5px}
+.lc b{display:block;color:var(--g2)}.lc .m{display:flex;justify-content:space-between;color:var(--mute);font-size:12px;margin-top:6px}
+.lc .due{color:#b42318;font-weight:700}
+.lc.new{border-color:var(--o);box-shadow:0 0 0 3px rgba(238,122,31,.16)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kpis div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.kpis b{font-size:26px;color:var(--g)}.kpis span{display:block;font-size:13px;color:var(--mute)}
+@media(max-width:800px){.kpis{grid-template-columns:1fr 1fr}}
+/* about */
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.tl div{border-top:3px solid var(--o);padding-top:16px}.tl b{font-size:28px;color:var(--g)}.tl p{margin:6px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:800px){.tl{grid-template-columns:1fr 1fr}}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.vm div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}.vm h3{color:var(--g2);font-size:22px;margin-bottom:8px}.vm p{margin:0;color:var(--mute)}
+@media(max-width:700px){.vm{grid-template-columns:1fr}}
+/* contact */
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:800px){.cg{grid-template-columns:1fr}}
+.ci{display:grid;gap:18px}.ci div{display:flex;gap:14px}.ci b{display:block;color:var(--g2)}
+.ci svg{flex:none;width:22px;height:22px;stroke:var(--o);margin-top:3px}
+.map{border-radius:14px;overflow:hidden;border:1px solid var(--line);min-height:320px;background:#e7ede9}
+.map iframe{width:100%;height:100%;min-height:320px;border:0}
+/* cta + footer */
+.cta{background:var(--o);color:#fff;border-radius:20px;padding:52px;display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.cta h3{font-size:clamp(26px,3.2vw,40px);line-height:1.05;max-width:20ch}
+footer{background:var(--g2);color:#a7bfb1;padding:64px 0 28px;font-size:14px;margin-top:88px}
+footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:28px}
+footer h6{color:#fff;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 14px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}footer a{text-decoration:none}footer a:hover{color:#fff}
+footer .base{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12.5px}
+@media(max-width:800px){footer .cols{grid-template-columns:1fr 1fr}}
+.wa{position:fixed;right:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,150%);visibility:hidden;background:#101a14;color:#fff;padding:14px 18px;border-radius:12px;font-size:14px;max-width:min(560px,92vw);transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:50}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;place-items:center;z-index:60;cursor:zoom-out}.lb.on{display:grid}.lb img{max-width:94vw;max-height:90vh}
+.page{animation:fi .35s ease}@keyframes fi{from{opacity:0;transform:translateY(8px)}}
 </style>
 </head>
 <body>
-<div class="concept"><b>Website upgrade concept</b> prepared by <span>YSIDRA</span> for Vitapur Nigeria · Not the live site · Quotes and leads on this page are a working demo</div>
-
-<header class="nav"><div class="wrap">
-  <a class="logo" href="#top">VITAPUR</a>
-  <nav><a href="#products">Products</a><a href="#estimate">Get an estimate</a><a href="#projects">Projects</a><a href="#sustainability">Sustainability</a><a href="#system">For your team</a></nav>
-  <a class="btn o cta" href="#estimate">Get a quote</a>
+<div class="cbar"><b>Website redesign concept</b> by <i>YSIDRA</i> for Vitapur Nigeria Limited · Photos and copy are Vitapur's own · Not the live site</div>
+<div class="top"><div class="w"><span>326 Agege Motor Road, Mushin, Lagos</span><span>Mon–Fri, 8am–5pm</span><span>+234 817 458 9722</span><span>info@vitapurinsulation.com</span></div></div>
+<header><div class="w">
+  <a class="logo" href="#/"><img src="https://www.vitapurinsulation.com/wp-content/uploads/2024/05/Vitapur-Logo-1.svg" alt="Vitapur" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-block'"><span class="fb">VITAPUR</span></a>
+  <nav class="main" id="nav"><a href="#/products">Products</a><a href="#/sectors">Sectors</a><a href="#/estimate">Estimate</a><a href="#/about">About</a><a href="#/sustainability">Sustainability</a><a href="#/contact">Contact</a></nav>
+  <div class="hbtn"><a class="btn bl" href="#/desk">Sales desk</a><a class="btn bo" href="#/estimate">Get a quote</a></div>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('dr').classList.toggle('on')"><svg width="26" height="26" viewBox="0 0 24 24" stroke="#0c4a2e" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 </div></header>
+<div class="drawer" id="dr" onclick="this.classList.remove('on')"><a href="#/products">Products</a><a href="#/sectors">Sectors</a><a href="#/estimate">Get an estimate</a><a href="#/about">About</a><a href="#/sustainability">Sustainability</a><a href="#/contact">Contact</a><a href="#/desk">Sales desk (team)</a></div>
 
-<section class="hero" id="top" style="padding:0">
-  <div class="bg" role="img" aria-label="A family relaxing on the shaded terrace of a well-insulated home"></div>
-  <div class="wrap">
-    <div class="eyebrow">Insulation made in Nigeria</div>
-    <h1>Keep the cold in.<br><em>Keep the heat out.</em></h1>
-    <p>Cold rooms, insulated roofing sheets, sandwich panels and spray foam for homes, farms, supermarkets and factories. Size your project in a minute and get a quote the same day.</p>
-    <div class="row"><a class="btn o" href="#estimate">Size my project</a><a class="btn ghost" href="#products">See products</a></div>
-  </div>
-</section>
+<main id="app"></main>
 
-<div class="wrap trust">
-  <div class="card">
-    <div class="t"><b>SON certified</b><small>Quality system certified by the Standards Organisation of Nigeria</small></div>
-    <div class="t"><b>HCFC-free systems house</b><small>Backed by UNDP under the Montreal Protocol</small></div>
-    <div class="t"><b>Part of Vitafoam Nigeria</b><small>A name Nigerian homes have trusted for decades</small></div>
-    <div class="t"><b>Same-day quotes</b><small>Every request gets a reference and an owner</small></div>
-  </div>
-</div>
-
-<section id="products"><div class="wrap">
-  <div class="eyebrow">Products</div>
-  <h2 class="h2 reveal">Named the way you search for them</h2>
-  <p class="lede reveal">Pick what you're building. Each product opens the estimator already set up for it.</p>
-  <div class="prod">
-    <article class="p reveal"><div class="im"><img src="/concepts/vitapur/img/coldroom.jpg" alt="A walk-in cold room stocked with fresh produce" loading="lazy"></div><div class="b"><h3>Cold rooms</h3><p>Chillers and freezers built from PU panels, for supermarkets, farms, pharma and food processing.</p><div class="tags"><span class="tag">+2 to +8°C</span><span class="tag">−18 to −25°C</span></div><button data-go="coldroom">Size a cold room →</button></div></article>
-    <article class="p reveal"><div class="im"><svg viewBox="0 0 120 80" fill="none" stroke="#0f5132" stroke-width="2"><path d="M8 58 L60 22 L112 58"/><path d="M14 54 L60 23 L106 54" stroke="#ef7d22"/><path d="M20 58v14h80V58"/><path d="M28 50l32-22 32 22" stroke-dasharray="3 4"/></svg></div><div class="b"><h3>Insulated roofing sheets</h3><p>PU sandwich roofing that keeps homes, halls and poultry houses cooler under the sun and quieter in the rain.</p><div class="tags"><span class="tag">Homes</span><span class="tag">Poultry</span><span class="tag">Warehouses</span></div><button data-go="roof">Size a roof →</button></div></article>
-    <article class="p reveal"><div class="im"><svg viewBox="0 0 120 80" fill="none" stroke="#0f5132" stroke-width="2"><rect x="16" y="14" width="88" height="52" rx="2"/><path d="M16 26h88M16 40h88M16 54h88"/><rect x="16" y="14" width="88" height="6" fill="#ef7d22" stroke="none" opacity=".85"/></svg></div><div class="b"><h3>Sandwich wall panels</h3><p>Fast, clean walls for factories, offices, clinics and cold stores, with insulation built in.</p><div class="tags"><span class="tag">50–150 mm</span><span class="tag">Fast build</span></div><button data-go="wall">Size walls →</button></div></article>
-    <article class="p reveal"><div class="im"><img src="/concepts/vitapur/img/pipes.jpg" alt="Insulated industrial pipework in a processing plant" loading="lazy"></div><div class="b"><h3>Spray foam insulation</h3><p>Sprayed PU foam for roofs, tanks and pipework. Seals gaps and cuts heat gain where panels can't go.</p><div class="tags"><span class="tag">Roofs</span><span class="tag">Tanks</span><span class="tag">Pipes</span></div><button data-go="spray">Size spray foam →</button></div></article>
-    <article class="p reveal"><div class="im"><img src="/concepts/vitapur/img/retail.jpg" alt="A shopper choosing fresh vegetables from a supermarket chiller" loading="lazy"></div><div class="b"><h3>Prefab buildings</h3><p>Shops, site offices and clinics made from insulated panels, ready in weeks rather than months.</p><div class="tags"><span class="tag">Shops</span><span class="tag">Site offices</span></div><button data-go="prefab">Size a building →</button></div></article>
-    <article class="p reveal"><div class="im"><img src="/concepts/vitapur/img/home.jpg" alt="A family at home, comfortable in a cool living room" loading="lazy"></div><div class="b"><h3>Systems and chemicals</h3><p>PU systems from our HCFC-free systems house, supplied to manufacturers, including rebonded foam for furniture.</p><div class="tags"><span class="tag">B2B supply</span></div><a class="btn g" style="margin-top:12px;align-self:flex-start;padding:9px 16px;font-size:13.5px" href="#estimate">Talk to sales</a></div></article>
-  </div>
-</div></section>
-
-<section class="est" id="estimate"><div class="wrap">
-  <div class="eyebrow">Project estimator</div>
-  <h2 class="h2">Size it in a minute. Quote the same day.</h2>
-  <p class="lede">Tell us what you're building. You'll see the panel spec and quantities straight away, and our team gets a complete brief instead of a "please call me".</p>
-  <div class="grid2">
-    <div class="panel">
-      <div class="types" role="group" aria-label="Project type">
-        <button data-t="coldroom" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M15 10v4M12 3v18"/></svg>Cold room</button>
-        <button data-t="roof" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M3 12l9-7 9 7M6 10v10h12V10"/></svg>Roof</button>
-        <button data-t="wall" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><rect x="3" y="5" width="18" height="14"/><path d="M3 10h18M3 15h18"/></svg>Walls</button>
-        <button data-t="spray" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M8 8h6v12H8zM14 11h3l3-3M17 14l3 0M17 8l3-2"/></svg>Spray foam</button>
-        <button data-t="prefab" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M3 20h18M5 20V9h14v11M9 20v-6h6v6"/></svg>Prefab</button>
-      </div>
-      <div class="fields" id="fields"></div>
-      <div class="fields" style="margin-top:12px">
-        <label class="f">State<select id="state"><option>Lagos</option><option>Ogun</option><option>Oyo</option><option>FCT Abuja</option><option>Rivers</option><option>Kano</option><option>Kaduna</option><option>Enugu</option><option>Delta</option><option>Other</option></select></label>
-        <label class="f">Your name<input id="nm" placeholder="Full name" autocomplete="name"></label>
-        <label class="f">Phone / WhatsApp<input id="ph" placeholder="080…" inputmode="tel" autocomplete="tel"></label>
-      </div>
-    </div>
-    <div class="result" aria-live="polite">
-      <div class="big">
-        <div class="kpi"><small id="k1l">Panel area</small><b id="k1">0<span>m²</span></b></div>
-        <div class="kpi"><small id="k2l">Panels (1 m wide)</small><b id="k2">0<span>pcs</span></b></div>
-      </div>
-      <ul class="spec" id="spec"></ul>
-      <p class="note" id="nt"></p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
-        <button class="btn o" id="send">Send to Vitapur sales</button>
-        <span class="ref" id="ref"></span>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<section id="system"><div class="wrap">
-  <div class="eyebrow">For the Vitapur team</div>
-  <h2 class="h2 reveal">Every enquiry becomes a tracked job</h2>
-  <p class="lede reveal">The website feeds a simple sales desk, so no enquiry sits in an inbox and every quote has an owner and a deadline. Try the estimator above and watch your request land here.</p>
-  <div class="flow">
-    <div class="step reveal"><h4>Brief arrives complete</h4><p>Project type, sizes, spec and location come in from the estimator, with a reference number.</p></div>
-    <div class="step reveal"><h4>Routed in seconds</h4><p>Lagos cold rooms to one rep, northern roofing to another. WhatsApp alert to the owner.</p></div>
-    <div class="step reveal"><h4>Quote within 24 hours</h4><p>The rep prices from the brief. Overdue quotes turn red for the sales manager.</p></div>
-    <div class="step reveal"><h4>Project goes live</h4><p>Site photos from installers become project stories on the website, with the client's permission.</p></div>
-  </div>
-  <div class="board" aria-label="Sales desk demo">
-    <div class="cols">
-      <div class="col" id="c-new"><h5>New <span id="n-new">0</span></h5></div>
-      <div class="col" id="c-q"><h5>Quoting <span id="n-q">0</span></h5></div>
-      <div class="col" id="c-s"><h5>Quote sent <span id="n-s">0</span></h5></div>
-      <div class="col" id="c-w"><h5>Won · installing <span id="n-w">0</span></h5></div>
-    </div>
-  </div>
-  <p class="demo">Demo board with sample enquiries. In production this links to your CRM or a shared dashboard.</p>
-</div></section>
-
-<section id="projects" style="padding-top:0"><div class="wrap">
-  <div class="eyebrow">Projects</div>
-  <h2 class="h2 reveal">Proof, not just logos</h2>
-  <p class="lede reveal">Your site lists clients but shows no work. Here, every installation becomes a short story: what was built, where, and what changed for the client.</p>
-  <div class="proof reveal">
-    <figure><img src="/concepts/vitapur/img/coldroom.jpg" alt="Walk-in cold room" loading="lazy"><figcaption>Cold rooms · Supermarkets and farms</figcaption></figure>
-    <figure><img src="/concepts/vitapur/img/retail.jpg" alt="Supermarket chiller aisle" loading="lazy"><figcaption>Retail chillers</figcaption></figure>
-    <figure><img src="/concepts/vitapur/img/pipes.jpg" alt="Insulated pipework" loading="lazy"><figcaption>Industrial pipework</figcaption></figure>
-    <figure style="grid-column:span 2"><img src="/concepts/vitapur/img/home.jpg" alt="Family in a cool home" loading="lazy" style="object-position:center 30%"><figcaption>Cooler homes, lower bills</figcaption></figure>
-  </div>
-</div></section>
-
-<section id="sustainability" style="background:#fff"><div class="wrap sus">
-  <div>
-    <div class="eyebrow">Sustainability</div>
-    <h2 class="h2 reveal">Insulation that protects more than the building</h2>
-    <p class="lede reveal">Good insulation means smaller generators, lower diesel bills and food that lasts longer. Vitapur's systems house makes PU without ozone-depleting HCFCs. That story has had national press coverage, but your website doesn't tell it yet.</p>
-  </div>
-  <div>
-    <div class="badge reveal"><svg viewBox="0 0 42 42" fill="none" stroke="#0f5132" stroke-width="2"><circle cx="21" cy="21" r="18"/><path d="M13 21l6 6 10-12" stroke="#ef7d22"/></svg><div><b>SON-certified quality</b><span>Shown as a badge with the certificate, not just a claim.</span></div></div>
-    <div class="badge reveal"><svg viewBox="0 0 42 42" fill="none" stroke="#0f5132" stroke-width="2"><circle cx="21" cy="21" r="18"/><path d="M21 9c6 6 6 18 0 24M21 9c-6 6-6 18 0 24M4 21h34"/></svg><div><b>HCFC-free, UNDP-backed</b><span>A page on the systems house and what it means for clients.</span></div></div>
-    <div class="badge reveal"><svg viewBox="0 0 42 42" fill="none" stroke="#0f5132" stroke-width="2"><path d="M8 34V14l13-8 13 8v20z"/><path d="M15 34V22h12v12" stroke="#ef7d22"/></svg><div><b>Energy saved, shown in numbers</b><span>A savings note on every estimate, based on figures your engineers sign off.</span></div></div>
-  </div>
-</div></section>
-
-<section><div class="wrap">
-  <div class="eyebrow">What the upgrade delivers</div>
-  <h2 class="h2 reveal">From the site today to this one</h2>
-  <div class="fix reveal">
-    <div class="r"><div>On vitapurinsulation.com today</div><div>After the YSIDRA upgrade</div></div>
-    <div class="r"><div>“100+ clients” and “12,000+ brands”, “a decade” and “20+ years” on the same page</div><div>One verified set of figures, agreed with your team</div></div>
-    <div class="r"><div>Client logos only, no project photos or case studies</div><div>A projects section fed by installers' site photos every month</div></div>
-    <div class="r"><div>Quote form on a separate page</div><div>An estimator on every product, with spec, quantities and a reference number</div></div>
-    <div class="r"><div>Enquiries land in an inbox</div><div>A sales desk that routes, tracks and flags overdue quotes</div></div>
-    <div class="r"><div>“Insulated Roof”, not “roofing sheets”</div><div>Products named the way buyers search for them</div></div>
-    <div class="r"><div>Spray Foam card links to prefab; YouTube icon opens Facebook</div><div>Every link checked</div></div>
-    <div class="r"><div>Newest blog post February 2025; footer says © 2025</div><div>Monthly project posts and a footer year that updates itself</div></div>
-    <div class="r"><div>Two autoplaying videos and heavy images</div><div>Compressed images, videos that play on tap, fast on mobile data</div></div>
-  </div>
-</div></section>
-
-<section style="padding-top:0"><div class="wrap">
-  <div class="cta-band">
-    <h3>Ready to build cooler, for less?</h3>
-    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn g" href="#estimate">Size my project</a></div>
-  </div>
-</div></section>
-
-<footer><div class="wrap">
+<footer><div class="w">
   <div class="cols">
-    <div><a class="logo" href="#top">VITAPUR</a><p style="max-width:34ch;margin-top:14px">Insulation for homes, farms, retail and industry. A Vitafoam Nigeria company.</p></div>
-    <div><h6>Products</h6><ul><li>Cold rooms</li><li>Roofing sheets</li><li>Wall panels</li><li>Spray foam</li><li>Prefab buildings</li></ul></div>
-    <div><h6>Company</h6><ul><li>About</li><li>Projects</li><li>Sustainability</li><li>Careers</li></ul></div>
-    <div><h6>Talk to us</h6><ul><li>Sales desk</li><li>WhatsApp</li><li>Find a distributor</li></ul></div>
+    <div><img src="https://www.vitapurinsulation.com/wp-content/uploads/elementor/thumbs/Vitapur-Logo-No-Background-qvlows0lx0v8qz15k85mj1sk04pqn4av1z2a04oe3y.png" alt="Vitapur" style="height:40px;width:auto;background:#fff;border-radius:8px;padding:4px 8px" onerror="this.remove()"><p style="max-width:36ch;margin-top:16px">Rigid polyurethane insulation, panels and chemical systems, made in Lagos since 2010. A subsidiary of Vitafoam Nigeria Plc.</p></div>
+    <div><h6>Products</h6><ul id="fp"></ul></div>
+    <div><h6>Company</h6><ul><li><a href="#/about">About</a></li><li><a href="#/sectors">Sectors</a></li><li><a href="#/sustainability">Sustainability</a></li><li><a href="https://www.vitapurinsulation.com/wp-content/uploads/2026/05/Vitapur-QEOHS-Policy-updated.pdf" target="_blank" rel="noopener">QEOH&amp;S Policy</a></li></ul></div>
+    <div><h6>Talk to us</h6><ul><li>+234 817 458 9722</li><li>+234 817 458 9726</li><li>info@vitapurinsulation.com</li><li>326 Agege Motor Road, Mushin, Lagos</li></ul></div>
   </div>
-  <div class="base"><span>© <span id="yr"></span> Vitapur Nigeria. Concept for discussion.</span><span>Designed and built by YSIDRA · Strategy • Design • Books</span></div>
+  <div class="base"><span>© <span id="yr"></span> Vitapur Nigeria Limited</span><span>Redesign concept by YSIDRA · Strategy • Design • Books</span></div>
 </div></footer>
-
+<a class="wa" href="#/contact" aria-label="WhatsApp sales"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.2.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
 <div class="toast" id="toast" role="status"></div>
+<div class="lb" id="lb" onclick="this.classList.remove('on')"><img alt=""></div>
 
 <script>
-const $=s=>document.querySelector(s);
-$('#yr').textContent=new Date().getFullYear();
-const T={
-  coldroom:{f:[['L','Length (m)',4],['W','Width (m)',3],['H','Height (m)',2.8]],temp:true,label:'Cold room'},
-  roof:{f:[['L','Building length (m)',20],['W','Building width (m)',10],['P','Roof pitch (°)',15]],label:'Roofing sheets'},
-  wall:{f:[['L','Total wall length (m)',40],['H','Wall height (m)',3.5],['O','Doors/windows (m²)',8]],label:'Wall panels'},
-  spray:{f:[['A','Area to spray (m²)',120],['D','Thickness (mm)',50],['S','Surface',null]],label:'Spray foam'},
-  prefab:{f:[['L','Length (m)',8],['W','Width (m)',5],['H','Wall height (m)',3]],label:'Prefab building'}
-};
-let type='coldroom',temp='chill';
-function field(k,lab,v){
-  if(k==='S')return `<label class="f">${lab}<select id="f-S"><option>Roof underside</option><option>Tank</option><option>Pipework</option><option>Wall</option></select></label>`;
-  return `<label class="f">${lab}<input id="f-${k}" type="number" inputmode="decimal" min="0" step="0.1" value="${v}"></label>`;
-}
-function renderFields(){
-  const t=T[type];let h=t.f.map(x=>field(...x)).join('');
-  if(t.temp)h+=`<div class="full"><div class="f" style="font-size:12.5px;font-weight:600;color:var(--mute);margin-bottom:6px">Storage temperature</div><div class="seg" role="group"><button data-temp="chill" aria-pressed="${temp==='chill'}">Chiller +2 to +8°C</button><button data-temp="freeze" aria-pressed="${temp==='freeze'}">Freezer −18 to −25°C</button><button data-temp="blast" aria-pressed="${temp==='blast'}">Blast −35°C</button></div></div>`;
-  $('#fields').innerHTML=h;
-  $('#fields').querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc));
-  $('#fields').querySelectorAll('[data-temp]').forEach(b=>b.onclick=()=>{temp=b.dataset.temp;renderFields();calc()});
-}
-const v=k=>Math.max(0,parseFloat(($('#f-'+k)||{}).value)||0);
-const r1=n=>Math.round(n*10)/10;
-let last=null;
-function calc(){
-  let area=0,panels=0,spec=[],note='',k1l='Panel area',k2l='Panels (1 m wide)',unit2='pcs';
-  if(type==='coldroom'){
-    const L=v('L'),W=v('W'),H=v('H');const fl=temp!=='chill';area=2*(L+W)*H+L*W*(fl?2:1);
-    const th={chill:100,freeze:150,blast:200}[temp];
-    panels=Math.ceil(2*(L+W))+Math.ceil(Math.min(L,W))*(fl?2:1);
-    spec=[['Panel',`PU sandwich, ${th} mm`],['Room volume',`${r1(L*W*H)} m³`],['Floor',temp==='chill'?'Insulated floor panel optional':'Insulated floor required'],['Door',temp==='chill'?'Hinged cold room door':'Sliding freezer door with heater strip'],['Refrigeration',`Sized by engineer for ${r1(L*W*H)} m³`]];
-    note='Panel count assumes 1 m wide panels cut to size: walls, ceiling, and the floor for freezers. Your engineer confirms the final spec on site.';
-  }else if(type==='roof'){
-    const L=v('L'),W=v('W'),P=v('P');const slope=W/Math.cos(P*Math.PI/180);area=L*slope*1.08;
-    panels=Math.ceil(L/1)*2;spec=[['Sheet','PU insulated roofing sheet, 50 mm'],['Sheet length',`about ${r1(slope/2)} m per side`],['Overhang allowance','8% included'],['Accessories','Ridge cap, flashings, fixings']];
-    k2l='Sheets (1 m cover)';note='Sheet length is cut to your rafter length. Pitch under 5° needs a different profile, so tell us.';
-  }else if(type==='wall'){
-    const L=v('L'),H=v('H'),O=v('O');area=Math.max(0,L*H-O);panels=Math.ceil(L/1.15);
-    spec=[['Panel','PU wall panel, 75 mm'],['Panel width','1.15 m cover'],['Panel length',`${r1(H)} m`],['Openings deducted',`${r1(O)} m²`]];
-    k2l='Panels (1.15 m wide)';note='Choose 50 mm for partitions and 100 mm or more for walls next to cold areas.';
-  }else if(type==='spray'){
-    const A=v('A'),D=v('D');area=A;const vol=A*D/1000;panels=r1(vol);
-    spec=[['System','Closed-cell PU spray foam'],['Thickness',`${D} mm`],['Surface',($('#f-S')||{}).value||''],['Foam volume',`${r1(vol)} m³`]];
-    k1l='Spray area';k2l='Foam volume';unit2='m³';note='Volume is before over-spray allowance. Our applicators survey the surface before the final quote.';
-  }else{
-    const L=v('L'),W=v('W'),H=v('H');const walls=2*(L+W)*H,roof=L*W*1.1;area=walls+roof;panels=Math.ceil(2*(L+W)/1.15)+Math.ceil(L)*2;
-    spec=[['Walls',`${r1(walls)} m², 75 mm panel`],['Roof',`${r1(roof)} m², 50 mm sheet`],['Floor area',`${r1(L*W)} m²`],['Typical build time','2 to 4 weeks after approval']];
-    k2l='Panels and sheets';note='A door, two windows and electrical points are standard. Tell us what the building is for.';
-  }
-  $('#k1l').textContent=k1l;$('#k2l').textContent=k2l;
-  $('#k1').innerHTML=`${Math.round(area).toLocaleString()}<span>m²</span>`;
-  $('#k2').innerHTML=`${(typeof panels==='number'?panels:0).toLocaleString()}<span>${unit2}</span>`;
-  $('#spec').innerHTML=spec.map(([a,b])=>`<li><span>${a}</span><b>${b}</b></li>`).join('')+`<li><span>Delivery to</span><b>${$('#state').value}</b></li>`;
-  $('#nt').textContent=note;
-  last={type:T[type].label,area:Math.round(area),qty:panels,unit:unit2,spec,state:$('#state').value};
-}
-document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{type=b.dataset.t;document.querySelectorAll('[data-t]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderFields();calc()});
-document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{document.querySelector(`[data-t="${b.dataset.go}"]`).click();$('#estimate').scrollIntoView({behavior:'smooth'})});
-$('#state').oninput=calc;
-// board
-const owners={Lagos:'Tunde (Lagos)',Ogun:'Tunde (Lagos)',Oyo:'Tunde (Lagos)','FCT Abuja':'Amina (North)',Kano:'Amina (North)',Kaduna:'Amina (North)',Rivers:'Ese (South)',Delta:'Ese (South)',Enugu:'Ese (South)',Other:'Sales desk'};
-const seed=[
- ['c-q','Cold room 6×4×3 m','Freezer · Ogun','Due today'],
- ['c-q','Roofing sheets, 1,200 m²','Poultry · Oyo','Due tomorrow'],
- ['c-s','Prefab clinic 10×6 m','FCT Abuja','Sent 2d ago'],
- ['c-s','Wall panels, 640 m²','Factory · Lagos','Sent 1d ago'],
- ['c-w','Cold room 4×3×2.8 m','Supermarket · Lagos','Installing'],
- ['c-new','Spray foam, 300 m²','Tank · Rivers','Just now']
+const U='https://www.vitapurinsulation.com/wp-content/uploads/';
+const P=[
+ {id:'sandwich-panels',name:'Sandwich Panels',short:'Insulated wall and roof panels with a PUF or PIR core between colour-coated steel.',img:U+'2024/07/Sandwich-Panels-11-scaled.jpg',gal:['2024/07/Sandwich-Panels-11-scaled.jpg','2024/07/Sandwich-Panels-13-scaled.jpg','2024/07/Sandwich-Panels-12-scaled.jpg','2024/07/Sandwich-Panels-10-scaled.jpg','2024/07/Sandwich-Panels-8-scaled.jpg','2024/07/Sandwich-Panels-7-scaled.jpg','2024/07/Sandwich-Panels-9-scaled.jpg'],
+  body:'Prefabricated panels with an insulating core of polyurethane (PUF) or polyisocyanurate (PIR) between two colour-coated steel sheets. One product gives you the wall, the insulation and the finish, and goes up fast.',
+  spec:[['Core','PUF or PIR foam'],['Maximum width','1,200 mm'],['Average density','PUF 40–42 kg/m³ · PIR 48–50 kg/m³'],['Facings','Colour-coated steel'],['Service','Design to installation, full envelope']],
+  uses:['Facades','Partition walls and ceilings','Warehouses and factories','Food and beverage plants','Clean rooms','Cold and freezer rooms','Schools, clinics, site accommodation'],est:'wall'},
+ {id:'insulated-roof',name:'Insulated Roofing Sheets',short:'Roof, insulation and ceiling in one panel. Cooler buildings, quieter rain.',img:U+'2024/07/Insulated-Roof-2-scaled.jpg',gal:['2024/07/Insulated-Roof-2-scaled.jpg','2024/07/Pre-Insulated-Roofing-Panels-scaled-1.jpg'],
+  body:'A top metal sheet bonded to a polyurethane foam core. One composite panel works as the roofing sheet, the insulation and the internal ceiling, with strong air-tightness, moisture control and a high R-value. Panels span further than conventional roofing.',
+  spec:[['Construction','Metal facing over polyurethane foam core'],['Function','Roofing, insulation and ceiling in one'],['Joints','Interlocking, air-tight'],['Thickness and colours','Confirmed with your quote']],
+  uses:['Homes and estates','Poultry and livestock houses','Warehouses','Churches and halls','Green buildings'],est:'roof'},
+ {id:'spray-foam',name:'Spray Foam Insulation',short:'Sprayed on site, it expands into every gap and becomes a seamless air barrier.',img:U+'2024/07/Sprayfoam-Application-2.png',gal:['2024/07/Sprayfoam-Application-2.png','2024/07/vitapur-insulation-home-slider-3.jpg'],
+  body:'MDI and polyol are mixed on site and sprayed as a liquid. The foam expands to fill gaps and cracks, takes the exact shape of the surface and hardens into a continuous air seal, so there are no weak points in the insulation.',
+  spec:[['Chemistry','MDI + polyol, mixed on site'],['Finish','Seamless, conforms to the surface'],['Applied by','Vitapur spray crews']],
+  uses:['Roof undersides','Tanks and vessels','Pipework','Doors, windows and cavities'],est:'spray'},
+ {id:'pipe-insulation',name:'Pipe Insulation',short:'Pre-cut PUF and PIR pipe sections from 25 mm pipes, rated −180°C to +140°C.',img:U+'2024/07/Pipe-Insulation-scaled.jpg',gal:['2024/07/Pipe-Insulation-scaled.jpg'],
+  body:'Pre-cut sections supplied as two one-metre halves, cut from foam blocks to your pipe diameter and insulation thickness. Also available as pipe-in-pipe systems bonded with rigid foam for fast installation.',
+  spec:[['Variants','PUF and PIR'],['Pipe diameter','From 25 mm'],['Insulation thickness','From 20 mm'],['Average density','35–48 kg/m³'],['Temperature range','−180°C to +140°C'],['Service life','More than 25 years']],
+  uses:['Offshore oil and gas pipelines','Refineries','Power stations','Food and beverage process lines','Municipal heating'],est:'pipe'},
+ {id:'rockwool-panels',name:'Rockwool Panels',short:'Non-combustible A1 fire-rated panels for the highest fire-safety projects.',img:U+'2024/07/Rockwood-Panels-scaled.jpg',gal:['2024/07/Rockwood-Panels-scaled.jpg','2024/08/Rockwool-New-1.jpg'],
+  body:'A high-density Rockwool core bonded between two Chromadek pre-painted galvanised steel sheets. Non-combustible, quiet and tough, for buildings where fire safety comes first.',
+  spec:[['Core','High-density Rockwool'],['Fire rating','A1 non-combustible (EN 13501)'],['Facings','Chromadek, frost white RAL 9002, 50-micron peel coat'],['Widths','1,200 mm and 950 mm'],['Lengths','2.4 m to 12 m, up to 14.5 m on request'],['Thicknesses','50, 75, 100, 125, 150 mm']],
+  uses:['Power plants','Data and server rooms','Industrial plants','Hospitals and schools','Fire walls'],est:'wall'},
+ {id:'iso-boards',name:'ISO Boards',short:'Rigid PU slabs cut to size, with five facing options.',img:U+'2024/10/ISO-Board-New.jpg',gal:['2024/10/ISO-Board-New.jpg'],
+  body:'Rigid foam slabs cut and shaped from polyurethane blocks to the size your project needs. Durable, low-maintenance insulation with strong thermal performance at a low installed cost.',
+  spec:[['Core','Polyurethane foam'],['Facings','Kraft paper, naked, mineral-coated glass tissue, embossed aluminium foil, bituminised paper'],['Sizes','Cut to your dimensions']],
+  uses:['Cavity walls','Floors','Roofs','Commercial and domestic buildings'],est:'board'},
+ {id:'prefab',name:'Prefabricated Buildings',short:'Shops, offices, clinics and site camps from insulated panels, ready in weeks.',img:U+'2024/07/Prefabricated-Buildings-3.jpg',gal:['2024/07/Prefabricated-Buildings-3.jpg'],
+  body:'Complete buildings fabricated from Vitapur insulated panels: cool inside, quick to put up and easy to relocate.',
+  spec:[['Structure','Insulated sandwich panels'],['Build time','Weeks, not months'],['Fit-out','Doors, windows and electrics to brief']],
+  uses:['Site offices and camps','Shops and kiosks','Clinics','Schools','Equipment shelters'],est:'prefab'},
+ {id:'chemical-systems',name:'Chemical Systems',short:'Polyol systems and pre-polymer binder from our own Systems House.',img:U+'2024/07/chemical-systems-vitapur-insulation-products.jpg',gal:['2024/07/chemical-systems-vitapur-insulation-products.jpg'],
+  body:'Our Systems House formulates polyurethane systems in the lab and blends them at commercial scale. We supply blended rigid foam polyols for injection, block moulding and spray, and pre-polymer binder to foam manufacturers across Nigeria.',
+  spec:[['Rigid foam polyols','For injection, block moulding and spray'],['Pre-polymer binder','For reconstituted (rebonded) foam'],['Partnership','UNDP and Federal Ministry of Environment HCFC phase-out']],
+  uses:['Foam manufacturers','Panel makers','Refrigeration and appliance makers'],est:null}
 ];
-function card(col,t,m,s,isNew){const d=document.createElement('div');d.className='lead'+(isNew?' new':'');d.innerHTML=`<b>${t}</b>${m}<div class="m"><span>${s}</span><span>${isNew?'You':''}</span></div>`;document.getElementById(col).insertBefore(d,document.getElementById(col).children[1]||null);count()}
-function count(){['new','q','s','w'].forEach(k=>$('#n-'+k).textContent=document.getElementById('c-'+k).querySelectorAll('.lead').length)}
-seed.forEach(s=>card(...s));
-let n=1041;
-$('#send').onclick=()=>{
-  calc();const ref='VP-'+(++n);const nm=$('#nm').value.trim()||'Website visitor';
-  const owner=owners[last.state]||'Sales desk';
-  card('c-new',`${last.type}, ${last.area.toLocaleString()} m²`,`${nm} · ${last.state} · ${owner}`,`${ref} · just now`,true);
-  $('#ref').textContent=`Reference ${ref}`;
-  const t=$('#toast');t.innerHTML=`<b>${ref} sent.</b> In the live site this goes to ${owner} on WhatsApp with the full brief, and appears on the sales desk below. <a href="#system" style="color:#ef7d22">See it →</a>`;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),6000);
+const LOGOS=['2024/07/vitapur-insulation-client-1-is-guiness.png','2024/07/vitapur-insulation-client-3-is-nestle.png','2024/07/vitapur-insulation-client-4-friesland-campina.png','2024/07/vitapur-insulation-client-6-it-mtn.png','2024/07/vitapur-insulation-client-8-is-nigerian-brewries.png','2024/07/vitapur-insulation-client-10-is-perfetti.png','2024/08/dufil-prima-foods-plc.jpg','2024/08/Ladol_Logo.png','2024/08/winco_web-logo.png','2024/08/csm_Eja-Ice_small_logo_55bd261e8e.png','2024/07/vitapur-insulation-client-5-is-etisalat.png'];
+const $=s=>document.querySelector(s);const app=$('#app');
+const img=(src,alt,cls='')=>`<div class="ph ${cls}"><img src="${src}" alt="${alt}" loading="lazy" onerror="this.remove()"></div>`;
+const logos=()=>{const l=LOGOS.map(s=>`<img src="${U+s}" alt="" loading="lazy" onerror="this.remove()">`).join('');return `<div class="logos"><div class="tr">${l}${l}</div></div>`};
+const cta=()=>`<section style="padding-top:0"><div class="w"><div class="cta"><h3>Tell us what you're building. We'll size it today.</h3><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn bg" href="#/estimate">Get an estimate</a><a class="btn bw" href="#/contact">Talk to sales</a></div></div></div></section>`;
+const card=p=>`<a class="pc" href="#/products/${p.id}">${img(p.img,p.name)}<div class="b"><h3>${p.name}</h3><p>${p.short}</p><span class="more">View product →</span></div></a>`;
+
+const V={
+'':()=>`
+<section class="hero" style="padding:0"><div class="bgi"><img src="${U}2024/07/Sandwich-Panels-11-scaled.jpg" alt="Vitapur sandwich panels" onerror="this.src='${U}2024/07/Insulated-Roof-2-scaled.jpg'"></div>
+ <div class="w"><div class="k">Made in Lagos since 2010</div><h1>Insulation that pays for itself.</h1><p>Sandwich panels, insulated roofing, spray foam, pipe insulation and polyurethane systems for Nigeria's factories, farms, cold stores and homes.</p>
+ <div class="row"><a class="btn bo" href="#/estimate">Size your project</a><a class="btn bw" href="#/products">Explore products</a></div></div></section>
+<div class="facts"><div class="w"><div><b>2010</b><span>Manufacturing in Nigeria since</span></div><div><b>−180° to +140°C</b><span>Rated range of our pipe insulation</span></div><div><b>A1</b><span>Non-combustible Rockwool panels</span></div><div><b>Vitafoam</b><span>Backed by the Vitafoam Nigeria Plc group</span></div></div></div>
+<section><div class="w"><div class="k">Products</div><h2 class="h2">One manufacturer for the whole building envelope</h2><p class="lead">From the roof to the walls, pipes and cold rooms, every product is made, cut and installed by our own team.</p>
+ <div class="pg">${P.slice(0,6).map(card).join('')}</div></div></section>
+<section style="background:#fff"><div class="w split">${img(U+'2024/07/Pre-Insulated-Roofing-Panels-scaled-1.jpg','Pre-insulated roofing panels')}
+ <div><div class="k">Why Vitapur</div><h2 class="h2">Cooler buildings, smaller diesel bills</h2><p class="lead">Under the Nigerian sun, insulation is the cheapest energy you'll ever buy. Our panels keep heat out, cold in, and generators running less.</p>
+ <ul class="ticks"><li>Made and cut to size in our Mushin factory, so lead times stay short</li><li>Design, supply and installation by one team</li><li>Specs you can check: densities, ratings and service life on every product</li><li>Part of the Vitafoam group, trusted by Nigerian homes for decades</li></ul>
+ <div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn bg" href="#/about">About Vitapur</a><a class="btn bl" href="#/sustainability">Our sustainability work</a></div></div></div></section>
+<section class="sec"><div class="w"><div class="k">Sectors</div><h2 class="h2">Built for how Nigeria works</h2><p class="lead">The same panels protect a supermarket's produce, a refinery's pipelines and a family's afternoon.</p>
+ <div class="sg"><div><b>Food and beverage</b><span>Cold rooms, clean rooms, process-line pipe insulation</span></div><div><b>Agriculture</b><span>Poultry houses and farm stores that stay cool in a heatwave</span></div><div><b>Oil, gas and power</b><span>Pipe insulation from −180°C, A1 fire-rated panels</span></div><div><b>Homes and estates</b><span>Insulated roofing that cuts heat and rain noise</span></div><div><b>Retail</b><span>Chillers, freezers and prefab shops</span></div><div><b>Healthcare and schools</b><span>Prefab clinics and classrooms, fast</span></div><div><b>Industry</b><span>Warehouses and factory walls that go up in weeks</span></div><div><b>Manufacturers</b><span>Polyol systems and binder from our Systems House</span></div></div></div></section>
+<section><div class="w"><div class="k">Trusted by</div><h2 class="h2" style="margin-bottom:34px">Nigeria's biggest brands build with us</h2>${logos()}</div></section>
+${cta()}`,
+
+products:()=>`<div class="phero"><div class="w"><div class="crumb"><a href="#/">Home</a> / Products</div><h1>Products and services</h1><p>Every product is manufactured in Lagos and can be supplied, or supplied and installed, by our own crews.</p></div></div>
+<section><div class="w"><div class="pg" style="margin-top:0">${P.map(card).join('')}</div></div></section>${cta()}`,
+
+product:(id)=>{const p=P.find(x=>x.id===id);if(!p)return V.products();
+ return `<div class="phero"><div class="w"><div class="crumb"><a href="#/">Home</a> / <a href="#/products">Products</a> / ${p.name}</div><h1>${p.name}</h1><p>${p.short}</p></div></div>
+<section><div class="w pp"><div><div class="gal">${p.gal.map(g=>img(U+g,p.name)).join('')}</div>
+ <h2 class="h2" style="font-size:30px;margin-top:36px">Overview</h2><p class="lead">${p.body}</p>
+ <table class="spec">${p.spec.map(([a,b])=>`<tr><th>${a}</th><td>${b}</td></tr>`).join('')}</table>
+ <h3 style="color:var(--g2);font-size:20px">Where it's used</h3><div class="tags">${p.uses.map(u=>`<span class="tag">${u}</span>`).join('')}</div></div>
+ <aside class="qbox"><div class="k">Quote</div><h3 style="font-size:24px;color:var(--g2);margin:8px 0">Price your ${p.name.toLowerCase()}</h3><p style="color:var(--mute);margin:0 0 18px;font-size:15px">Enter your sizes and get the spec, quantities and a reference number. Sales replies the same working day.</p>
+ ${p.est?`<a class="btn bo" style="width:100%;justify-content:center" href="#/estimate/${p.est}">Open the estimator</a>`:`<a class="btn bo" style="width:100%;justify-content:center" href="#/contact">Talk to the Systems House</a>`}
+ <a class="btn bl" style="width:100%;justify-content:center;margin-top:10px" href="#/contact">Call +234 817 458 9722</a>
+ <hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><p style="font-size:13.5px;color:var(--mute);margin:0">Other products</p><ul style="padding:0;list-style:none;margin:8px 0 0;display:grid;gap:6px;font-size:14.5px">${P.filter(x=>x.id!==p.id).slice(0,5).map(x=>`<li><a href="#/products/${x.id}" style="color:var(--g)">${x.name}</a></li>`).join('')}</ul></aside></div></section>${cta()}`},
+
+sectors:()=>`<div class="phero"><div class="w"><div class="crumb"><a href="#/">Home</a> / Sectors</div><h1>Insulation for every sector</h1><p>Find the products your industry relies on.</p></div></div>
+<section><div class="w"><div class="pg" style="margin-top:0">${[
+ ['Food and beverage','Cold rooms, clean rooms and process pipework that keep product safe and power bills down.','sandwich-panels'],
+ ['Agriculture and poultry','Insulated roofing that keeps birds alive through heatwaves and stores cool without diesel.','insulated-roof'],
+ ['Oil, gas and power','Pipe insulation rated −180°C to +140°C and A1 fire-rated panels for plants and terminals.','pipe-insulation'],
+ ['Homes and real estate','Cooler, quieter homes with roofing that doubles as insulation and ceiling.','insulated-roof'],
+ ['Retail and cold chain','Chillers, freezer rooms and prefab shops, built and installed by one team.','prefab'],
+ ['Foam and panel manufacturers','Rigid foam polyols and pre-polymer binder from our Systems House.','chemical-systems']
+].map(([t,d,pid])=>{const p=P.find(x=>x.id===pid);return `<a class="pc" href="#/products/${pid}">${img(p.img,t)}<div class="b"><h3>${t}</h3><p>${d}</p><span class="more">${p.name} →</span></div></a>`}).join('')}</div></div></section>${cta()}`,
+
+about:()=>`<div class="phero"><div class="w"><div class="crumb"><a href="#/">Home</a> / About</div><h1>Nigeria's polyurethane insulation specialist</h1><p>Vitapur Nigeria Limited is a wholly Nigerian-owned subsidiary of Vitafoam Nigeria Plc, manufacturing rigid PUF and PIR insulation since 2010.</p></div></div>
+<section><div class="w"><div class="tl"><div><b>2009</b><p>Incorporated on 30 March as a Vitafoam subsidiary</p></div><div><b>2010</b><p>Began manufacturing on 1 October in Lagos</p></div><div><b>Systems House</b><p>Formulating and blending our own polyurethane systems</p></div><div><b>UNDP</b><p>Partner in phasing out ozone-depleting HCFCs</p></div></div>
+<div class="vm"><div><h3>Vision</h3><p>To become the leading provider of polyurethane chemicals and rigid polyurethane insulation products across West Africa.</p></div><div><h3>Mission</h3><p>To be a highly customer-focused, innovative organisation that supplies eco-friendly, high-quality polyurethanes in West Africa.</p></div></div></div></section>
+<section style="background:#fff"><div class="w split"><div><div class="k">What we do</div><h2 class="h2">Manufacture, fabricate, install</h2><p class="lead">We make prefabricated buildings, sandwich panels, insulation boards, chemical systems and pre-cut pipe sections, and we spray foam insulation on site.</p>
+<ul class="ticks"><li>Leadership with integrity</li><li>Innovative engineering</li><li>Focus on clients</li><li>High-quality professionals</li></ul>
+<div style="margin-top:26px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn bl" target="_blank" rel="noopener" href="${U}2026/05/Vitapur-QEOHS-Policy-updated.pdf">QEOH&amp;S Policy (PDF)</a><a class="btn bl" target="_blank" rel="noopener" href="${U}2026/04/IMS-Scope.pdf">IMS Scope (PDF)</a></div></div>${img(U+'2024/07/chemical-systems-vitapur-insulation-products.jpg','Vitapur chemical systems')}</div></section>
+<section><div class="w"><div class="k">Clients</div><h2 class="h2" style="margin-bottom:34px">Who we work with</h2>${logos()}</div></section>${cta()}`,
+
+sustainability:()=>`<div class="phero"><div class="w"><div class="crumb"><a href="#/">Home</a> / Sustainability</div><h1>Protecting the building and the ozone layer</h1><p>Insulation is energy efficiency you install once. Our chemistry is getting cleaner too.</p></div></div>
+<section><div class="w split"><div><div class="k">HCFC phase-out</div><h2 class="h2">Working with UNDP and the Federal Ministry of Environment</h2><p class="lead">Vitapur partnered with the United Nations Development Programme and the Federal Ministry of Environment to introduce ozone-friendly polyol systems and phase ozone-depleting HCFC gases out of Nigeria's thermal insulation industry.</p>
+<ul class="ticks"><li>Ozone-friendly polyol systems formulated in our Systems House</li><li>Supplied to manufacturers across Nigeria</li><li>Insulation that cuts generator and cooling energy for decades</li></ul></div>${img(U+'2024/07/chemical-systems-vitapur-insulation-products.jpg','Systems House')}</div></section>${cta()}`,
+
+estimate:(t)=>`<div class="phero"><div class="w"><div class="crumb"><a href="#/">Home</a> / Estimate</div><h1>Size your project in a minute</h1><p>See the spec and quantities straight away. Send it and you get a reference number, and the right salesperson gets the full brief.</p></div></div>
+<section><div class="w est"><div class="card"><div class="types" id="types">${[['coldroom','Cold room'],['roof','Roofing sheets'],['wall','Wall panels'],['spray','Spray foam'],['pipe','Pipe insulation'],['prefab','Prefab building']].map(([k,l])=>`<button data-t="${k}" aria-pressed="false">${l}</button>`).join('')}</div>
+<div class="fl" id="fields"></div>
+<div class="fl" style="margin-top:12px"><label class="f">State<select id="st">${['Lagos','Ogun','Oyo','FCT Abuja','Rivers','Delta','Kano','Kaduna','Enugu','Other'].map(s=>`<option>${s}</option>`).join('')}</select></label><label class="f">Name<input id="nm" autocomplete="name" placeholder="Full name"></label><label class="f">Phone / WhatsApp<input id="ph" inputmode="tel" autocomplete="tel" placeholder="080…"></label></div></div>
+<div class="res" aria-live="polite"><div class="two"><div class="kp"><small id="l1">Area</small><b id="v1">0</b></div><div class="kp"><small id="l2">Quantity</small><b id="v2">0</b></div></div><ul id="sp"></ul><p class="n" id="nt"></p><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><button class="btn bo" id="send">Send to Vitapur sales</button><span id="rf" style="font:600 13px ui-monospace,Menlo,monospace;color:var(--o)"></span></div></div></div></section>`,
+
+desk:()=>`<div class="phero"><div class="w"><div class="crumb"><a href="#/">Home</a> / Sales desk</div><h1>Sales desk</h1><p>The team's side of the website. Every quote request from the site lands here with an owner and a deadline, so no enquiry sits in an inbox.</p></div></div>
+<section><div class="w"><div class="kpis"><div><b id="kn">0</b><span>New today</span></div><div><b id="kq">0</b><span>Quoting</span></div><div><b id="ko">0</b><span>Overdue quotes</span></div><div><b id="kw">0</b><span>Won this month</span></div></div>
+<div class="board"><div class="col" id="c0"><h5>New <span></span></h5></div><div class="col" id="c1"><h5>Quoting <span></span></h5></div><div class="col" id="c2"><h5>Quote sent <span></span></h5></div><div class="col" id="c3"><h5>Won · installing <span></span></h5></div></div>
+<p style="font-size:12.5px;color:var(--mute);margin-top:12px">Demo board with sample enquiries. Requests you send from the estimator appear in “New”. In the live build this runs on a shared database, with WhatsApp alerts to each rep.</p></div></section>`,
+
+contact:()=>`<div class="phero"><div class="w"><div class="crumb"><a href="#/">Home</a> / Contact</div><h1>Talk to Vitapur</h1><p>Sales, technical questions and site visits.</p></div></div>
+<section><div class="w cg"><div><div class="ci">
+<div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22s7-6 7-12a7 7 0 1 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Factory and office</b>326 Agege Motor Road, Mushin, Lagos</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><b>Sales</b>+234 817 458 9722 · +234 817 458 9726 · +234 817 458 9724</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span><b>Email</b>info@vitapurinsulation.com</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><b>Hours</b>Monday to Friday, 8am to 5pm</span></div></div>
+<div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn bo" href="#/estimate">Get an estimate</a></div></div>
+<div class="map"><iframe title="Map: 326 Agege Motor Road, Mushin" loading="lazy" src="https://www.google.com/maps?q=326+Agege+Motor+Road,+Mushin,+Lagos&output=embed"></iframe></div></div></section>`
 };
-renderFields();calc();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+
+/* estimator */
+const T={coldroom:{l:'Cold room',f:[['L','Length (m)',4],['W','Width (m)',3],['H','Height (m)',2.8]],temp:1},roof:{l:'Roofing sheets',f:[['L','Building length (m)',20],['W','Building width (m)',10],['P','Roof pitch (°)',15]]},wall:{l:'Wall panels',f:[['L','Total wall length (m)',40],['H','Wall height (m)',3.5],['O','Doors and windows (m²)',8]]},spray:{l:'Spray foam',f:[['A','Area (m²)',120],['D','Thickness (mm)',50],['S','Surface',0]]},pipe:{l:'Pipe insulation',f:[['N','Pipe run (m)',200],['D','Pipe diameter (mm)',100],['T','Insulation thickness (mm)',50]]},prefab:{l:'Prefab building',f:[['L','Length (m)',8],['W','Width (m)',5],['H','Wall height (m)',3]]}};
+let et='coldroom',tp='chill',last=null;
+const r1=n=>Math.round(n*10)/10,fmt=n=>Math.round(n).toLocaleString();
+function fields(){const t=T[et];let h=t.f.map(([k,l,v])=>k==='S'?`<label class="f">${l}<select id="f-S"><option>Roof underside</option><option>Tank</option><option>Wall</option></select></label>`:`<label class="f">${l}<input id="f-${k}" type="number" min="0" step="0.1" inputmode="decimal" value="${v}"></label>`).join('');
+ if(t.temp)h+=`<div class="full"><div style="font-size:12.5px;font-weight:600;color:var(--mute);margin-bottom:6px">Storage temperature</div><div class="seg">${[['chill','Chiller +2 to +8°C'],['freeze','Freezer −18 to −25°C'],['blast','Blast −35°C']].map(([k,l])=>`<button data-tp="${k}" aria-pressed="${tp===k}">${l}</button>`).join('')}</div></div>`;
+ $('#fields').innerHTML=h;$('#fields').querySelectorAll('input,select').forEach(e=>e.oninput=calc);$('#fields').querySelectorAll('[data-tp]').forEach(b=>b.onclick=()=>{tp=b.dataset.tp;fields();calc()});
+ document.querySelectorAll('#types button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===et));}
+const v=k=>Math.max(0,parseFloat(($('#f-'+k)||{}).value)||0);
+function calc(){let a=0,q=0,u='pcs',l1='Panel area',l2='Panels',s=[],n='';
+ if(et==='coldroom'){const L=v('L'),W=v('W'),H=v('H'),fl=tp!=='chill';a=2*(L+W)*H+L*W*(fl?2:1);q=Math.ceil(2*(L+W)/1.2)+Math.ceil(Math.min(L,W)/1.2)*(fl?2:1);const th={chill:100,freeze:150,blast:200}[tp];
+  s=[['Panel','PUF/PIR sandwich panel, '+th+' mm'],['Panel width','1,200 mm'],['Room volume',r1(L*W*H)+' m³'],['Floor',fl?'Insulated floor required':'Insulated floor optional'],['Door',tp==='chill'?'Hinged cold room door':'Sliding freezer door with heater']];n='Walls, ceiling'+(tp!=='chill'?' and floor':'')+' at 1.2 m panel width. Refrigeration is sized by our engineer.';}
+ else if(et==='roof'){const L=v('L'),W=v('W'),P=v('P'),sl=W/Math.cos(P*Math.PI/180);a=L*sl*1.08;q=Math.ceil(L/1)*2;l2='Sheets (1 m cover)';s=[['Sheet','Insulated roofing panel'],['Sheet length','about '+r1(sl/2)+' m each side'],['Overhang','8% included'],['Accessories','Ridge, flashings, fixings']];n='Final thickness and colour are confirmed in the quote.';}
+ else if(et==='wall'){const L=v('L'),H=v('H'),O=v('O');a=Math.max(0,L*H-O);q=Math.ceil(L/1.2);s=[['Panel','PUF/PIR or Rockwool sandwich panel'],['Width','1,200 mm'],['Length',r1(H)+' m'],['Openings deducted',r1(O)+' m²']];n='Choose Rockwool (A1) where fire rating matters.';}
+ else if(et==='spray'){const A=v('A'),D=v('D');a=A;q=r1(A*D/1000);u='m³';l2='Foam volume';l1='Spray area';s=[['System','PU spray foam, MDI + polyol'],['Thickness',D+' mm'],['Surface',($('#f-S')||{}).value]];n='Our crew surveys the surface before final pricing.';}
+ else if(et==='pipe'){const N=v('N'),D=v('D'),Tt=v('T');a=Math.PI*((D/1000)+(Tt/1000))*N;q=Math.ceil(N/1)*2;u='halves';l1='Insulated surface';l2='Sections (1 m halves)';s=[['Variant',D>300?'PIR recommended':'PUF or PIR'],['Pipe diameter',D+' mm'],['Insulation',Tt+' mm'],['Range','−180°C to +140°C']];n='Sections are cut to your exact pipe size.';}
+ else{const L=v('L'),W=v('W'),H=v('H');const wl=2*(L+W)*H,rf=L*W*1.1;a=wl+rf;q=Math.ceil(2*(L+W)/1.2)+Math.ceil(L)*2;l2='Panels and sheets';s=[['Walls',r1(wl)+' m² sandwich panel'],['Roof',r1(rf)+' m² insulated roofing'],['Floor area',r1(L*W)+' m²'],['Build time','Weeks after approval']];n='Doors, windows and electrics are added to your brief.';}
+ $('#l1').textContent=l1;$('#l2').textContent=l2;$('#v1').innerHTML=fmt(a)+' <small style="display:inline;font-size:15px">m²</small>';$('#v2').innerHTML=(typeof q==='number'?q.toLocaleString():q)+' <small style="display:inline;font-size:15px">'+u+'</small>';
+ $('#sp').innerHTML=s.map(([x,y])=>`<li><span>${x}</span><b>${y}</b></li>`).join('')+`<li><span>Deliver to</span><b>${$('#st').value}</b></li>`;$('#nt').textContent=n;last={t:T[et].l,a:Math.round(a),st:$('#st').value};}
+/* desk data */
+const OWN={Lagos:'Tunde · Lagos',Ogun:'Tunde · Lagos',Oyo:'Tunde · Lagos','FCT Abuja':'Amina · North',Kano:'Amina · North',Kaduna:'Amina · North',Rivers:'Ese · South',Delta:'Ese · South',Enugu:'Ese · South',Other:'Sales desk'};
+let D=null;try{D=JSON.parse(localStorage.getItem('vp-desk')||'null')}catch(e){}
+if(!D)D=[[1,'Cold room 6×4×3 m','Freezer · Ogun','Tunde · Lagos','Due today',1],[1,'Roofing sheets, 1,200 m²','Poultry · Oyo','Tunde · Lagos','Due tomorrow',0],[2,'Prefab clinic 10×6 m','FCT Abuja','Amina · North','Sent 2 days ago',0],[2,'Rockwool panels, 640 m²','Power plant · Rivers','Ese · South','Sent yesterday',0],[3,'Cold room 4×3×2.8 m','Supermarket · Lagos','Tunde · Lagos','Installing',0],[0,'Pipe insulation, 800 m','Refinery · Delta','Ese · South','Just in',0]];
+const save=()=>{try{localStorage.setItem('vp-desk',JSON.stringify(D))}catch(e){}};
+function desk(){[0,1,2,3].forEach(c=>{const col=$('#c'+c);if(!col)return;col.querySelectorAll('.lc').forEach(x=>x.remove());const it=D.filter(d=>d[0]===c);col.querySelector('h5 span').textContent=it.length;
+ it.forEach((d,i)=>{const e=document.createElement('div');e.className='lc'+(d[6]?' new':'');e.innerHTML=`<b>${d[1]}</b>${d[2]}<div class="m"><span>${d[3]}</span><span class="${d[5]?'due':''}">${d[4]}</span></div>`;col.appendChild(e)})});
+ $('#kn').textContent=D.filter(d=>d[0]===0).length;$('#kq').textContent=D.filter(d=>d[0]===1).length;$('#ko').textContent=D.filter(d=>d[5]).length;$('#kw').textContent=D.filter(d=>d[0]===3).length;}
+function toast(h){const t=$('#toast');t.innerHTML=h;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),6500)}
+/* router */
+function route(){const h=location.hash.replace(/^#\/?/,'').split('/');const k=h[0]||'';let html;
+ if(k==='products'&&h[1])html=V.product(h[1]);else if(V[k])html=V[k](h[1]);else html=V[''];
+ app.innerHTML=`<div class="page">${html}</div>`;window.scrollTo(0,0);
+ document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#/'+k));
+ document.title=(k?(k[0].toUpperCase()+k.slice(1))+' · ':'')+'Vitapur Nigeria · Redesign by YSIDRA';
+ if(k==='estimate'){if(h[1]&&T[h[1]])et=h[1];fields();calc();document.querySelectorAll('#types button').forEach(b=>b.onclick=()=>{et=b.dataset.t;fields();calc()});$('#st').oninput=calc;
+  $('#send').onclick=()=>{calc();const ref='VP-'+(1040+D.length);const nm=($('#nm').value||'Website visitor').replace(/</g,'');const o=OWN[last.st]||'Sales desk';D.forEach(d=>d[6]=0);D.push([0,`${last.t}, ${last.a.toLocaleString()} m²`,`${nm} · ${last.st}`,o,ref+' · just now',0,1]);save();$('#rf').textContent='Reference '+ref;
+   toast(`<b>${ref} sent to ${o}.</b> They get a WhatsApp alert with your brief. <a href="#/desk" style="color:#ee7a1f">See it on the sales desk →</a>`)}}
+ if(k==='desk')desk();
+ app.querySelectorAll('.gal .ph').forEach(p=>p.onclick=()=>{const i=p.querySelector('img');if(i){$('#lb img').src=i.src;$('#lb').classList.add('on')}});}
+addEventListener('hashchange',route);
+$('#yr').textContent=new Date().getFullYear();
+$('#fp').innerHTML=P.slice(0,6).map(p=>`<li><a href="#/products/${p.id}">${p.name}</a></li>`).join('');
+route();
 </script>
 </body>
 </html>
